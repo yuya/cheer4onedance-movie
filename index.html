@@ -325,6 +325,8 @@ mark,.take b{color:light-dark(#0E1D4A,#FFFFFF);font-weight:700;text-decoration:n
 :where(input:not([type="button" i],[type="submit" i],[type="reset" i]),textarea,[contenteditable]){text-autospace:no-autospace}
 :where(h1,h2,h3,h4,h5,h6){text-wrap:balance}
 :where(h1,h2,h3){word-break:auto-phrase}
+/* 大見出しは行の長さをそろえず、幅いっぱいまで使って折り返す */
+h2{text-wrap:pretty}
 /* マーカー：ピンク */
 mark,.take b,.night mark{color:light-dark(#0E1D4A,#FFFFFF);background:linear-gradient(transparent 62%,light-dark(#FFB3D6,#C2185B) 62%)}
 /* 展開部：もっとできること と同じ幅にそろえる */
@@ -427,7 +429,7 @@ h2 .no{font-size:.62em;vertical-align:.18em}
  </div>
 </header>
 
-<nav class="scroll" aria-label="ページ内リンク"><div class="sx fade"><a href="#plan"><svg class="ic" aria-hidden="true"><use href="#i-send"/></svg>3つの提案</a><a href="#why"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg>なぜこの3つ</a><a href="#ex1"><svg class="ic" aria-hidden="true"><use href="#i-pencil"/></svg>1 感想を書く</a><a href="#ex2"><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg>2 誘って観に行く</a><a href="#ex3"><svg class="ic" aria-hidden="true"><use href="#i-seat"/></svg>3 映画館に声を</a><a href="#sum"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>まとめ</a></div>
+<nav class="scroll" aria-label="ページ内リンク"><div class="sx fade"><a href="#plan"><svg class="ic" aria-hidden="true"><use href="#i-send"/></svg>3つの提案</a><a href="#why"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg>なぜこの3つ</a><a href="#ex1"><svg class="ic" aria-hidden="true"><use href="#i-pencil"/></svg>①感想を書く</a><a href="#ex2"><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg>②誘って観に行く</a><a href="#ex3"><svg class="ic" aria-hidden="true"><use href="#i-seat"/></svg>③映画館に声を</a><a href="#sum"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>まとめ</a></div>
 </nav>
 
 <section class="band" id="plan">
