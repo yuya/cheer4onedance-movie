@@ -200,8 +200,9 @@ h1,h2,h3,.meter b,.facts b,.ev .d,.rule i,.steps li::before,.hero p.slogan{font-
 .facts a{color:inherit;text-underline-offset:3px}
 @media(max-width:520px){.hero .facts{grid-template-columns:minmax(0,1fr)}}
 [hidden]{display:none !important}
+.pb{display:block;height:.55em}
 .hero{position:relative}
-.stage .tag{display:none}@media(min-width:821px){.hero .in>div:not(.stage)>.tag{display:none}.stage .tag{display:inline-block;position:absolute;bottom:calc(100% + 10px);right:0}.hero h1{margin-top:0}}
+.hero .htag{display:none}@media(min-width:821px){.hero .in>div:not(.stage)>.tag{display:none}.hero .in>div:not(.stage){grid-column:1;grid-row:1}.hero .htag{display:block;grid-column:2;grid-row:1;align-self:start;justify-self:end;margin-top:.3em}.hero .stage{grid-column:2;grid-row:1;align-self:center}.hero h1{margin-top:0}}
 mark{color:inherit;background:linear-gradient(transparent 60%,light-dark(#FCF150,#6B5F00) 60%);padding:0 .05em}
 @media(max-width:700px){.ct td[data-l="X"]::before{content:"Xアカウント"}}
 .btn.f{background:var(--card);color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
@@ -282,14 +283,14 @@ footer li{font-size:14px;margin:.2em 0}
    <h1>年明けも、<br>スクリーンで<br><em>ワンダンス</em>を。</h1>
    <p class="slogan">この熱を、もっと遠くまで。</p>
    <p class="tags">ファンからの提案タグ（公式ではありません）<br><b>#ワンダンス広めよう</b><b>#ワンダンス応援上映希望</b></p>
-   <p>公開からここまで劇場がにぎわっているのは、出演者を応援するファンの熱量がとても大きいと思います。その熱を、映画好きやダンス好き、まだこの作品に出会っていない人にもつないでいけたら、上映はより長く続くかもしれません。今日からできることを、ここにまとめました。</p>
+   <p>公開からここまで劇場がにぎわっているのは、出演者を応援するファンの熱量がとても大きいと思います。<span class="pb"></span>その熱を、映画好きやダンス好き、まだこの作品に出会っていない人にもつないでいけたら、上映はより長く続くかもしれません。<span class="pb"></span>今日からできることを、ここにまとめました。</p>
    <div class="cta">
     <a class="btn y" href="#reach">広げ方のヒントを見る</a>
     <a class="btn w" href="https://movie.jorudan.co.jp/film/103111/schedule/">上映館を探す</a>
    </div>
   </div>
+  <span class="tag htag">いちファンが作った非公式ガイド</span>
   <div class="stage">
-   <span class="tag">いちファンが作った非公式ガイド</span>
    <svg id="hall" viewBox="0 0 600 430" role="img" aria-label="ダンスの軌跡が流れるスクリーンと、客席のイラスト">
     <defs>
      <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".5"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
@@ -369,7 +370,7 @@ footer li{font-size:14px;margin:.2em 0}
 <section class="band" id="reach">
  <div class="in">
   <h2 data-en="REACH">この熱を、まだ観ていない人へ</h2>
-  <p class="lead">ここまで上映が続いているのは、<mark>出演者を応援するファンの熱量がとても大きいと思います</mark>。もう一段先へ進むには、その熱を、<mark>まだこの映画を知らない映画好きやダンス好きにもつないでいくことが大切</mark>になります。そのとき入口になりやすいのが、物語やダンスといった作品そのものの話です。</p>
+  <p class="lead">ここまで上映が続いているのは、<mark>出演者を応援するファンの熱量がとても大きいと思います</mark>。<span class="pb"></span>もう一段先へ進むには、その熱を、<mark>まだこの映画を知らない映画好きやダンス好きにもつないでいくことが大切</mark>になります。<span class="pb"></span>そのとき入口になりやすいのが、物語やダンスといった作品そのものの話です。</p>
   <div class="aud">
    <section><h3>映画好き</h3><p>監督は草場尚也さん。前作『雪子 a.k.a.』は1館から口コミで広がった作品です。映画.comの評価は4.5点。</p><q>『雪子 a.k.a.』の監督の新作</q></section>
    <section><h3>ダンス好き・ダンサー</h3><p>本気の即興バトルを、大きなスクリーンと劇場の音で浴びる体験。配信では半分も伝わりません。</p><q>バトルは映画館の音で観てこそ</q></section>
@@ -410,16 +411,16 @@ footer li{font-size:14px;margin:.2em 0}
 <section class="band" id="request">
  <div class="in">
   <h2 data-en="提案｜REQUEST">拍手・声出しOK回を、劇場にお願いする</h2>
-  <p class="lead">応援上映の実現を目指すなら、いちばん届くのは各劇場と配給のお問い合わせフォームです。Xは「行きたい人がこれだけいる」を見せるために使い、劇場アカウントへのメンションは控えめにします。</p>
+  <p class="lead">応援上映の実現を目指すなら、いちばん届くのは各劇場と配給のお問い合わせフォームです。<span class="pb"></span>Xは「行きたい人がこれだけいる」を見せるために使い、劇場アカウントへのメンションは控えめにします。</p>
   <div class="req">
    <div>
     <h3>フォームをおすすめする理由</h3>
     <ul>
-     <li>応援上映は、通常の上映とは違うルールで開かれます。劇場ごとの追加ルールや、静かに観たい人との分け方、スタッフの声がけや中止の判断まで決めたうえで行われています。スタンディング応援上映の例では、本社の番組編成と劇場支配人の承諾、両隣のスクリーンに音が響かないことが条件として語られています。SNSの盛り上がりだけで決まるものではないと思います。</li>
-     <li>劇場のXは館ごとに運用されているものもありますが、担当の方に届くかどうかは分かりません。お問い合わせフォームは意見を受け付ける公式の窓口で、<a href="https://help.tohotheater.jp/helpdesk?category_id=2&amp;site_domain=default" target="_blank" rel="noopener">TOHOシネマズのフォーム</a>には劇場名を書く欄もあります。希望を記録として残すなら、フォームや劇場宛てのメールがいちばん確かだと思います。</li>
+     <li>応援上映は、通常の上映とは違うルールで開かれます。<span class="pb"></span>劇場ごとの追加ルールや、静かに観たい人との分け方、スタッフの声がけや中止の判断まで決めたうえで行われています。<span class="pb"></span>スタンディング応援上映の例では、本社の番組編成と劇場支配人の承諾、両隣のスクリーンに音が響かないことが条件として語られています。<span class="pb"></span>SNSの盛り上がりだけで決まるものではないと思います。</li>
+     <li>劇場のXは館ごとに運用されているものもありますが、担当の方に届くかどうかは分かりません。<span class="pb"></span>お問い合わせフォームは意見を受け付ける公式の窓口で、<a href="https://help.tohotheater.jp/helpdesk?category_id=2&amp;site_domain=default" target="_blank" rel="noopener">TOHOシネマズのフォーム</a>には劇場名を書く欄もあります。<span class="pb"></span>希望を記録として残すなら、フォームや劇場宛てのメールがいちばん確かだと思います。</li>
      <li>同じ文面の大量送信やメンションの連打は、圧力やスパムに見えて、作品とファンの印象を下げてしまいます。</li>
     </ul>
-    <p class="note">参考：<a href="https://www.soundhouse.co.jp/contents/feature/index?post=690" target="_blank" rel="noopener">スタンディング応援上映の実施条件</a>／<a href="https://uruwashi.toho-movie.jp/news/20261129001.html" target="_blank" rel="noopener">応援上映のルールの例（東宝）</a>／<a href="https://news.aniplex.co.jp/detail.html?id=71768" target="_blank" rel="noopener">応援上映のルールの例（アニプレックス）</a>／<a href="https://www.uplink.co.jp/info/map/" target="_blank" rel="noopener">アップリンク吉祥寺のお問い合わせ先</a>。どの応援上映にも配給の許可が必要か、フォームが必ず編成担当に届くかまでは確かめられていません。</p>
+    <p class="note">参考：<a href="https://www.soundhouse.co.jp/contents/feature/index?post=690" target="_blank" rel="noopener">スタンディング応援上映の実施条件</a>／<a href="https://uruwashi.toho-movie.jp/news/20261129001.html" target="_blank" rel="noopener">応援上映のルールの例（東宝）</a>／<a href="https://news.aniplex.co.jp/detail.html?id=71768" target="_blank" rel="noopener">応援上映のルールの例（アニプレックス）</a>／<a href="https://www.uplink.co.jp/info/map/" target="_blank" rel="noopener">アップリンク吉祥寺のお問い合わせ先</a>。<span class="pb"></span>どの応援上映にも配給の許可が必要か、フォームが必ず編成担当に届くかまでは確かめられていません。</p>
     <h3>進め方</h3>
     <ol class="flow">
      <li>満席の回を作り、日付と時刻を事実として記録する</li>
@@ -439,7 +440,7 @@ footer li{font-size:14px;margin:.2em 0}
    </div>
   </div>
   <h3 style="margin-top:24px">満席の報告（12/12以降、通常上映の回）</h3>
-  <p class="note">12/13 14:20〜14:28にXで12/12以降の満席報告を探し、上映回まで確認できたのは次の3件でした。いずれも通常の上映回です。舞台挨拶などイベント回の満席は、通常回の需要とは分けて考えています。</p>
+  <p class="note">12/13 14:20〜14:28にXで12/12以降の満席報告を探し、上映回まで確認できたのは次の3件でした。<span class="pb"></span>いずれも通常の上映回です。舞台挨拶などイベント回の満席は、通常回の需要とは分けて考えています。</p>
   <ul class="pri">
    <li><b>アップリンク吉祥寺</b>：12/12 16:10の回が満席。劇場の公式アカウントが「満席」「劇場での販売も終了」と投稿（<a href="https://x.com/uplink_joji/status/2131640549644128315">投稿</a>）</li>
    <li><b>TOHOシネマズ渋谷</b>：12/12 16:45の回が完売（<a href="https://x.com/rietnk7/status/2131658280699351498">投稿</a>）</li>
@@ -447,11 +448,11 @@ footer li{font-size:14px;margin:.2em 0}
   </ul>
   <h3 style="margin-top:20px">相談先の優先順位</h3>
   <ol class="pri">
-   <li><b>アップリンク吉祥寺</b>：12/12の通常回が劇場の公式発表で満席、12/16のティーチイン回も実質満席。ミニシアターでイベント編成の実績があり、監督の登壇とも相性がよい。最優先の候補です</li>
-   <li><b>TOHOシネマズ梅田</b>：12/12 18:45の回が完売・満員で、証拠がいちばん厚い劇場です。ただしチェーンの本部が判断することが多く、この劇場のフォームだけでは決まらないかもしれません</li>
+   <li><b>アップリンク吉祥寺</b>：12/12の通常回が劇場の公式発表で満席、12/16のティーチイン回も実質満席。<span class="pb"></span>ミニシアターでイベント編成の実績があり、監督の登壇とも相性がよい。最優先の候補です</li>
+   <li><b>TOHOシネマズ梅田</b>：12/12 18:45の回が完売・満員で、証拠がいちばん厚い劇場です。<span class="pb"></span>ただしチェーンの本部が判断することが多く、この劇場のフォームだけでは決まらないかもしれません</li>
    <li><b>TOHOシネマズ渋谷</b>：12/12 16:45の回が完売。都心で観たい人が集まっている場所として考えます</li>
-   <li><b>立川シネマシティ</b>：12/15に監督と脚本家のトーク回。満席の証拠は未確認ですが、イベント上映に積極的な劇場なので、拍手OK回の相談先に向いています</li>
-   <li><b>ローソン・ユナイテッドシネマ STYLE-S みなとみらい</b>：12/12の公開御礼イベントの会場で、通常回も比較的健闘しています。シネコンでの試し開催の候補です</li>
+   <li><b>立川シネマシティ</b>：12/15に監督と脚本家のトーク回。<span class="pb"></span>満席の証拠は未確認ですが、イベント上映に積極的な劇場なので、拍手OK回の相談先に向いています</li>
+   <li><b>ローソン・ユナイテッドシネマ STYLE-S みなとみらい</b>：12/12の公開御礼イベントの会場で、通常回も比較的健闘しています。<span class="pb"></span>シネコンでの試し開催の候補です</li>
   </ol>
   <div class="paper" style="margin-top:20px">
    <div>
@@ -487,7 +488,7 @@ footer li{font-size:14px;margin:.2em 0}
 <section class="band" id="contact">
  <div class="in">
   <h2 data-en="提案｜CONTACT">じゃあ、要望を送ろう</h2>
-  <p class="lead">実際に通う劇場を1つ選んで、自分の言葉で1回だけ送ります。本命はフォームやメール。Xは「行きたい人がいる」を見せたり、劇場の情報を確かめたりするために使います。</p>
+  <p class="lead">実際に通う劇場を1つ選んで、自分の言葉で1回だけ送ります。本命はフォームやメール。<span class="pb"></span>Xは「行きたい人がいる」を見せたり、劇場の情報を確かめたりするために使います。</p>
   <div id="ctx"><p class="note">劇場リストを読み込んでいます…</p></div>
   <div hidden>
   <h3 style="margin-top:20px">上映中の劇場</h3>
@@ -546,7 +547,7 @@ footer li{font-size:14px;margin:.2em 0}
     <li>チェーンの公式Xアカウント：109シネマズ <a href="https://x.com/109CINEMAS_O" target="_blank" rel="noopener">@109CINEMAS_O</a>、イオンシネマ <a href="https://x.com/AEON_CINEMA" target="_blank" rel="noopener">@AEON_CINEMA</a>、ヒューマックスシネマ <a href="https://x.com/HUMAX_CINEMA" target="_blank" rel="noopener">@HUMAX_CINEMA</a></li>
    </ul>
   </div>
-  <p class="note">2026年12月13日に確認した情報です。窓口は変わることがあるので、送る前に劇場のサイトで確かめてください。電話での要望は劇場の負担になるので、フォームやメールを使います。</p>
+  <p class="note">2026年12月13日に確認した情報です。窓口は変わることがあるので、送る前に劇場のサイトで確かめてください。<span class="pb"></span>電話での要望は劇場の負担になるので、フォームやメールを使います。</p>
  </div>
 </section>
 
@@ -579,11 +580,11 @@ footer li{font-size:14px;margin:.2em 0}
  <div class="in group">
   <div>
    <h2 data-en="WITH FRIENDS">ダンス仲間と、誘い合って観に行く</h2>
-   <p class="lead">ワンダンスは、大学のダンスサークルが舞台の青春映画です。区分はG（だれでも観られる）なので、レッスン仲間や同じチームの友だちと一緒に観に行きやすい作品です。</p>
+   <p class="lead">ワンダンスは、大学のダンスサークルが舞台の青春映画です。<span class="pb"></span>区分はG（だれでも観られる）なので、レッスン仲間や同じチームの友だちと一緒に観に行きやすい作品です。</p>
    <ol class="steps">
     <li><div><b>行く劇場と回を決めてから誘う</b><br>「今度観に行かない？」より「土曜の○時、○○で観ない？」のほうが、返事をもらいやすくなります。</div></li>
     <li><div><b>身近な仲間に声をかける</b><br>レッスンやチームの友だち、昔一緒に踊っていた人など。グループLINEで一声かけるくらいで十分です。</div></li>
-    <li><div><b>観たあとに話す</b><br>「言葉で言えないことを、どう体で表す？」は、ダンスをする人ならみんな話せるテーマです。感想を投稿するなら #映画ワンダンス感想 #ワンダンス で。</div></li>
+    <li><div><b>観たあとに話す</b><br>「言葉で言えないことを、どう体で表す？」は、ダンスをする人ならみんな話せるテーマです。<span class="pb"></span>感想を投稿するなら #映画ワンダンス感想 #ワンダンス で。</div></li>
    </ol>
   </div>
   <div>
@@ -606,7 +607,7 @@ footer li{font-size:14px;margin:.2em 0}
   <h2 data-en="SCHEDULE">これからの節目カレンダー</h2>
   <p class="lead">話題が戻ってくる日に合わせて、もう一度「観よう」と声をかけます。</p>
   <div class="cal" id="calx"></div>
-  <p class="note" style="margin-top:16px">うまくいっているかの目安：#ワンダンス応援上映希望 の投稿数と、劇場名が書かれた投稿の割合。フォームを送ったという投稿の数。劇場や配給からの返事。開催されなくても、上映を続けるかどうかの判断材料として残ります。</p>
+  <p class="note" style="margin-top:16px">うまくいっているかの目安：#ワンダンス応援上映希望 の投稿数と、劇場名が書かれた投稿の割合。<span class="pb"></span>フォームを送ったという投稿の数。劇場や配給からの返事。開催されなくても、上映を続けるかどうかの判断材料として残ります。</p>
  </div>
 </section>
 
@@ -638,7 +639,7 @@ footer li{font-size:14px;margin:.2em 0}
 
 <footer class="band">
  <div class="in">
-  <p><b>このページについて</b><br>映画『ワンダンス』を好きなファンが作った非公式の応援ガイドです。配給会社・製作委員会・劇場とは関係ありません。情報は2026年12月13日時点で確認したもので、上映時間や劇場は変わります。最新の情報は公式サイトと各劇場のサイトで確認してください。</p>
+  <p><b>このページについて</b><br>映画『ワンダンス』を好きなファン（<a href="https://twitter.com/yuya" target="_blank" rel="noopener">@yuya</a>）が作った非公式の応援ガイドです。<span class="pb"></span>配給会社・製作委員会・劇場とは関係ありません。<span class="pb"></span>情報は2026年12月13日時点で確認したもので、上映時間や劇場は変わります。<span class="pb"></span>最新の情報は公式サイトと各劇場のサイトで確認してください。</p>
   <p><b>出典</b></p>
   <ul>
    <li><a href="https://happinet-phantom.com/wandance/">映画『ワンダンス』公式サイト</a>（特典第2弾、Filmarks初日満足度2位）／ 公式X <a href="https://x.com/wandance_movie">@wandance_movie</a></li>
@@ -801,7 +802,7 @@ function table(rs,showPref){
 function render({rows,date}){
  const regs=[...new Set(rows.map(r=>r.reg))];
  const on=rows.filter(r=>r.on),off=rows.filter(r=>!r.on);
- let h=`<p class="note">全国${rows.length}館（上映中${on.length}館・まだ上映していない${off.length}館）。${date?date+'時点、':''}ジョルダンの上映館一覧などをもとに確認したリストです。上映は毎週変わるので、送る前に劇場のサイトで確かめてください。チェーンの劇場は共通の窓口から送り、本文に劇場名を書きます。</p>`;
+ let h=`<p class="note">全国${rows.length}館（上映中${on.length}館・まだ上映していない${off.length}館）。${date?date+'時点、':''}ジョルダンの上映館一覧などをもとに確認したリストです。<span class="pb"></span>上映は毎週変わるので、送る前に劇場のサイトで確かめてください。<span class="pb"></span>チェーンの劇場は共通の窓口から送り、本文に劇場名を書きます。</p>`;
  const bar=(id,list)=>`<div class="ctf"><label>地方<select id="${id}R">${regs.filter(g=>list.some(r=>r.reg===g)).map(g=>`<option>${esc(g)}</option>`).join('')}</select></label><label>都道府県<select id="${id}P"></select></label></div><div class="ct" id="${id}"></div>`;
  h+=`<h3 style="margin-top:20px">上映中の劇場（${on.length}館）</h3>`+bar('ctOn',on);
  h+=`<h3 style="margin-top:24px">まだ上映していない劇場（${off.length}館）</h3><p class="note">「ここでも上映してほしい」という声を届ける先です。拍手OK回より前に、まず上映そのものをお願いする内容で送ります。</p>`+bar('ctOff',off);
