@@ -339,6 +339,7 @@ details.mo .alert,details.mo .take,details.mo .paper,details.mo .vs{margin-left:
 details.mo>section.night,details.mo>section.cases{padding-left:16px!important;padding-right:16px!important}
 details.mo>section{padding-top:24px;padding-bottom:40px}
 nav.scroll .sx>a:first-child{margin-left:auto}nav.scroll .sx>a:last-child{margin-right:auto}
+#ctx .ctw.open .ct{max-height:none;overflow:visible}
 </style>
 </head>
 <body>
@@ -811,8 +812,7 @@ const tp=[
   tips:['ジャンルや技の名前を入れると、ダンサーに届きやすい','「劇場で観てほしい」は、決めつけず自分の感想として書く']},
  {t:'2回目',x:`#ワンダンス 2回目。\n1回目は話を追うのに夢中で、2回目はやっとダンスを見られました。（2回目で気づいたことを一言）\n12/11から入場者特典の第2弾も始まっています。\n#映画ワンダンス感想`,
   tips:['特典は数に限りがあるので、ある・なしは断定しない','何回目かを書くと、リピートしたくなる映画だと伝わる']},
- {t:'友だちを誘う',x:`今度の週末、映画『ワンダンス』行かない？\n吃音のある大学生が、ダンスとその仲間達に出会って殻を破っていく話で、ダンスシーンが本当にすごかった。\n上映が減ってきてるから、観られるうちに一緒に行きたい。`,
-  tips:['LINEやDM用の文です','ファンではない友だちほど、誘う価値があります','劇場と時間をこちらで決めて誘うと、返事がもらいやすい'],dm:true}
+
 ];
 const tabs=document.getElementById('tabs'),txt=document.getElementById('txt'),post=document.getElementById('post'),cnt=document.getElementById('cnt'),tips=document.getElementById('tips'),tlabel=document.getElementById('tlabel');
 tabs.innerHTML=tp.map((t,i)=>`<button type="button" role="tab" id="tab${i}" aria-selected="${i===0}" data-i="${i}">${t.t}</button>`).join('');
