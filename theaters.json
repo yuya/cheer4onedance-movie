@@ -1198,7 +1198,9 @@
       "site": "https://tjoy.jp/t-joy_emiterrace_tokorozawa",
       "chain": "T・ジョイ系（東映）",
       "x": [],
-      "contact": []
+      "contact": [
+        "https://help.tjoy.jp/helpdesk?category_id=38&site_domain=default"
+      ]
     },
     {
       "name": "ローソン・ユナイテッドシネマ入間",
@@ -1230,7 +1232,7 @@
         "https://x.com/kounosucinema"
       ],
       "contact": [
-        "https://help.tjoy.jp/?site_domain=default"
+        "https://help.tjoy.jp/helpdesk?category_id=39&site_domain=default"
       ],
       "note": "T・ジョイ共通の問い合わせ窓口"
     },
@@ -1393,7 +1395,9 @@
       "site": "https://tjoy.jp/t-joy_soga",
       "chain": "T・ジョイ系（東映）",
       "x": [],
-      "contact": []
+      "contact": [
+        "https://help.tjoy.jp/helpdesk?category_id=37&site_domain=default"
+      ]
     },
     {
       "name": "ユナイテッド・シネマ幕張",
@@ -1736,7 +1740,9 @@
       "x": [
         "https://x.com/TPShinagawa"
       ],
-      "contact": []
+      "contact": [
+        "https://help.tjoy.jp/helpdesk?category_id=34&site_domain=default"
+      ]
     },
     {
       "name": "TOHOシネマズ大井町",
@@ -1825,7 +1831,9 @@
       "site": "https://tjoy.jp/t-joy_seibu_oizumi",
       "chain": "T・ジョイ系（東映）",
       "x": [],
-      "contact": []
+      "contact": [
+        "https://help.tjoy.jp/helpdesk?category_id=33&site_domain=default"
+      ]
     },
     {
       "name": "ユナイテッド・シネマとしまえん",
@@ -2098,7 +2106,9 @@
       "x": [
         "https://x.com/wald_9"
       ],
-      "contact": []
+      "contact": [
+        "https://help.tjoy.jp/helpdesk?category_id=32&site_domain=default"
+      ]
     },
     {
       "name": "シネマート新宿",
@@ -2601,7 +2611,9 @@
       "site": "https://tjoy.jp/yokohama_burg13",
       "chain": "T・ジョイ系（東映）",
       "x": [],
-      "contact": [],
+      "contact": [
+        "https://help.tjoy.jp/helpdesk?category_id=36&site_domain=default"
+      ],
       "note": "個別Xハンドル未特定。劇場公式サイトの「劇場公式X」リンクから辿ること"
     },
     {
@@ -2740,7 +2752,9 @@
       "x": [
         "https://x.com/TjoyYokohama"
       ],
-      "contact": []
+      "contact": [
+        "https://help.tjoy.jp/helpdesk?category_id=35&site_domain=default"
+      ]
     },
     {
       "name": "kino cinema 横浜みなとみらい",
@@ -2926,7 +2940,9 @@
       "site": "https://tjoy.jp/t-joy_nagaoka",
       "chain": "T・ジョイ系（東映）",
       "x": [],
-      "contact": []
+      "contact": [
+        "https://help.tjoy.jp/helpdesk?category_id=31&site_domain=default"
+      ]
     },
     {
       "name": "T・ジョイ新潟万代",
@@ -2935,7 +2951,9 @@
       "site": "https://tjoy.jp/t-joy_niigatabandai",
       "chain": "T・ジョイ系（東映）",
       "x": [],
-      "contact": []
+      "contact": [
+        "https://help.tjoy.jp/helpdesk?category_id=30&site_domain=default"
+      ]
     },
     {
       "name": "新潟・市民映画館シネ・ウインド",
@@ -4064,7 +4082,9 @@
       "site": "https://tjoy.jp/t-joy_kyoto",
       "chain": "T・ジョイ系（東映）",
       "x": [],
-      "contact": []
+      "contact": [
+        "https://help.tjoy.jp/helpdesk?category_id=41&site_domain=default"
+      ]
     },
     {
       "name": "TOHOシネマズ二条",
@@ -4386,7 +4406,9 @@
       "x": [
         "https://x.com/tjoy_umeda"
       ],
-      "contact": []
+      "contact": [
+        "https://help.tjoy.jp/helpdesk?category_id=40&site_domain=default"
+      ]
     },
     {
       "name": "テアトル梅田",
@@ -4869,7 +4891,9 @@
       "site": "https://tjoy.jp/t-joy_izumo",
       "chain": "T・ジョイ系（東映）",
       "x": [],
-      "contact": []
+      "contact": [
+        "https://help.tjoy.jp/helpdesk?category_id=44&site_domain=default"
+      ]
     },
     {
       "name": "イオンシネマ松江",
@@ -5000,7 +5024,9 @@
       "site": "https://tjoy.jp/t-joy_higashihiroshima",
       "chain": "T・ジョイ系（東映）",
       "x": [],
-      "contact": []
+      "contact": [
+        "https://help.tjoy.jp/helpdesk?category_id=43&site_domain=default"
+      ]
     },
     {
       "name": "MOVIX広島駅",
@@ -5018,7 +5044,9 @@
       "site": "https://tjoy.jp/hiroshima_wald11",
       "chain": "T・ジョイ系（東映）",
       "x": [],
-      "contact": []
+      "contact": [
+        "https://help.tjoy.jp/helpdesk?category_id=42&site_domain=default"
+      ]
     },
     {
       "name": "八丁座 壱・弐",
@@ -5299,7 +5327,9 @@
       "site": "https://tjoy.jp/t-joy_hakata",
       "chain": "T・ジョイ系（東映）",
       "x": [],
-      "contact": []
+      "contact": [
+        "https://help.tjoy.jp/helpdesk?category_id=45&site_domain=default"
+      ]
     },
     {
       "name": "TOHOシネマズららぽーと福岡",
@@ -5368,7 +5398,9 @@
       "site": "https://tjoy.jp/t-joy_kurume",
       "chain": "T・ジョイ系（東映）",
       "x": [],
-      "contact": []
+      "contact": [
+        "https://help.tjoy.jp/helpdesk?category_id=46&site_domain=default"
+      ]
     },
     {
       "name": "イオンシネマ大野城",
@@ -5478,7 +5510,9 @@
       "site": "https://tjoy.jp/t-joy_riverwalk_kitakyusyu",
       "chain": "T・ジョイ系（東映）",
       "x": [],
-      "contact": []
+      "contact": [
+        "https://help.tjoy.jp/helpdesk?category_id=47&site_domain=default"
+      ]
     },
     {
       "name": "小倉昭和館",
@@ -5703,7 +5737,9 @@
       "site": "https://tjoy.jp/t-joy_parkplace_oita",
       "chain": "T・ジョイ系（東映）",
       "x": [],
-      "contact": []
+      "contact": [
+        "https://help.tjoy.jp/helpdesk?category_id=48&site_domain=default"
+      ]
     },
     {
       "name": "TOHOシネマズアミュプラザおおいた",
@@ -5851,7 +5887,7 @@
         "https://x.com/Mitte_10"
       ],
       "contact": [
-        "https://help.tjoy.jp/?site_domain=default"
+        "https://help.tjoy.jp/helpdesk?category_id=49&site_domain=default"
       ],
       "note": "問い合わせはT・ジョイ共通窓口"
     },
