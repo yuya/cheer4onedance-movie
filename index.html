@@ -298,6 +298,13 @@ details.mo>summary .in::after{content:"＋";font-size:20px;color:var(--primary-s
 details.mo[open]>summary .in::after{content:"－"}
 #more{padding-bottom:40px}#more>.in{padding-bottom:8px}
 .aud{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+nav.scroll{display:block;padding:8px 0;overflow:visible}
+nav.scroll .sx{display:flex;gap:6px;overflow-x:auto;white-space:nowrap;padding:0 max(5vw,16px);scrollbar-width:none}
+nav.scroll .sx::-webkit-scrollbar{display:none}
+.fade{--fl:0px;--fr:0px;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 var(--fl),#000 calc(100% - var(--fr)),transparent 100%);mask-image:linear-gradient(to right,transparent 0,#000 var(--fl),#000 calc(100% - var(--fr)),transparent 100%)}
+.fade.l{--fl:32px}.fade.r{--fr:32px}
+#ctx .ctw .ct{width:calc(100vw - 24px);max-width:none;margin-left:calc(50% - 50vw + 12px)}
+#ctx .ctw .more{display:block;margin-left:auto;margin-right:auto}
 </style>
 </head>
 <body>
@@ -362,8 +369,7 @@ details.mo[open]>summary .in::after{content:"－"}
  </div>
 </header>
 
-<nav class="scroll" aria-label="ページ内リンク">
- <a href="#reach"><svg class="ic" aria-hidden="true"><use href="#i-send"/></svg>届け方</a><a href="#posts"><svg class="ic" aria-hidden="true"><use href="#i-pencil"/></svg>感想を書く</a><a href="#group"><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg>友だちを誘う</a><a href="#manner"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg>マナー</a><a href="#more"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>もっとできること</a>
+<nav class="scroll" aria-label="ページ内リンク"><div class="sx fade"><a href="#reach"><svg class="ic" aria-hidden="true"><use href="#i-send"/></svg>届け方</a><a href="#posts"><svg class="ic" aria-hidden="true"><use href="#i-pencil"/></svg>感想を書く</a><a href="#group"><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg>友だちを誘う</a><a href="#manner"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg>マナー</a><a href="#more"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>もっとできること</a></div>
 </nav>
 
 <section class="band" id="reach">
@@ -863,7 +869,7 @@ function render({rows,date}){
   sr.addEventListener('change',()=>{fillP();show()});sp.addEventListener('change',show);
   const kanto=[...sr.options].findIndex(o=>o.value==='関東');if(kanto>=0)sr.selectedIndex=kanto;
   fillP();const tk=[...sp.options].findIndex(o=>o.value==='東京都');if(tk>=0)sp.selectedIndex=tk;show();
-  const w=document.getElementById(id+'W'),mb=document.getElementById(id+'M');mb.addEventListener('click',()=>{const o=w.classList.toggle('open');mb.textContent=o?'リストを閉じる':'リストを全部ひらく';if(!o)w.scrollIntoView({block:'start'})})};
+  const w=document.getElementById(id+'W'),mb=document.getElementById(id+'M');mb.addEventListener('click',()=>{const o=w.classList.toggle('open');mb.textContent=o?'もとに戻す':'リストを全部ひらく';if(!o)w.scrollIntoView({block:'start'})})};
  wire('ctOn',on);wire('ctOff',off);
 }
 
@@ -884,7 +890,7 @@ links.forEach(a=>{const s=document.getElementById(a.getAttribute('href').slice(1
 let cur=null;const vis=new Set();
 const pick=()=>{let best=null;for(const s of map.keys()){if(vis.has(s)){best=s;break}}
  const a=best?map.get(best):null;if(a===cur)return;if(cur)cur.classList.remove('on');cur=a;
- if(a){a.classList.add('on');a.setAttribute('aria-current','location');const l=a.offsetLeft-nav.clientWidth/2+a.clientWidth/2;nav.scrollTo({left:l,behavior:'smooth'})}
+ if(a){a.classList.add('on');a.setAttribute('aria-current','location');const sx=nav.querySelector('.sx')||nav;const l=a.offsetLeft-sx.clientWidth/2+a.clientWidth/2;sx.scrollTo({left:l,behavior:'smooth'})}
  links.forEach(x=>{if(x!==a)x.removeAttribute('aria-current')})};
 const io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?vis.add(e.target):vis.delete(e.target));pick()},{rootMargin:'-30% 0px -60% 0px'});
 map.forEach((a,s)=>io.observe(s))})();
@@ -893,6 +899,12 @@ map.forEach((a,s)=>io.observe(s))})();
 (()=>{const open=id=>{const t=id&&document.getElementById(id);if(!t)return;const d=t.closest('details');if(d&&!d.open)d.open=true;};
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const id=a.getAttribute('href').slice(1);const t=document.getElementById(id);if(t&&t.closest('details')){open(id);setTimeout(()=>t.scrollIntoView({block:'start'}),0)}});
 if(location.hash)open(location.hash.slice(1));})();
+</script>
+<script>
+(()=>{const upd=el=>{const m=el.scrollWidth-el.clientWidth;el.classList.toggle('l',el.scrollLeft>2);el.classList.toggle('r',el.scrollLeft<m-2)};
+const add=el=>{if(!el||el.dataset.fd)return;el.dataset.fd=1;el.classList.add('fade');el.addEventListener('scroll',()=>upd(el),{passive:true});upd(el)};
+const scan=()=>{document.querySelectorAll('nav.scroll .sx,.tabs').forEach(add);document.querySelectorAll('.fade').forEach(upd)};
+scan();addEventListener('resize',scan);addEventListener('load',scan);setTimeout(scan,800)})();
 </script>
 </body>
 </html>
