@@ -24,6 +24,7 @@
       "region": "地方",
       "prefecture": "都道府県",
       "chain": "チェーン名 または null",
+      "site": "劇場の公式サイトのURL または null",
       "x": ["劇場個別のXのURL"],
       "contact": ["劇場個別の問い合わせ先のURL"],
       "contact_note": "連絡先の補足（任意）",

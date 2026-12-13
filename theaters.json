@@ -5,6 +5,7 @@
   "いちファンがまとめた非公式のリストです。",
   "上映状況は status.csv にあり、name で対応します。",
   "chain が null でない劇場は、chains[chain] の共通窓口から送り、本文に劇場名を書きます。x と contact はその劇場個別の窓口です。",
+  "site は劇場の公式サイト（見つからなかった劇場は null）。",
   "電話番号は載せていません。未確認の項目は空の配列です。",
   "母集団は原則としてジョルダン「映画の時間」の掲載劇場（山梨・長野・富山・石川・福井・熊本・大分・宮崎・鹿児島はNAVITIMEの一覧）で、全国の全映画館を網羅しているとは限りません。"
  ],
@@ -214,6 +215,7 @@
    "name": "札幌シネマフロンティア",
    "region": "北海道",
    "prefecture": "北海道",
+   "site": "https://www.cinemafrontier.net/cgi-bin/pc/index.cgi/",
    "chain": "札幌シネマフロンティア（シネマフロンティア）",
    "x": [],
    "contact": []
@@ -222,6 +224,7 @@
    "name": "ローソン・ユナイテッドシネマ札幌",
    "region": "北海道",
    "prefecture": "北海道",
+   "site": "https://www.unitedcinemas.jp/sapporo/",
    "chain": "ユナイテッド・シネマ",
    "x": [],
    "contact": []
@@ -230,6 +233,7 @@
    "name": "イオンシネマ小樽",
    "region": "北海道",
    "prefecture": "北海道",
+   "site": "https://www.aeoncinema.com/cinema/otaru/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -238,6 +242,7 @@
    "name": "イオンシネマ旭川駅前",
    "region": "北海道",
    "prefecture": "北海道",
+   "site": "https://www.aeoncinema.com/cinema/asahikawa/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -246,6 +251,7 @@
    "name": "シネマサンシャイン苫小牧",
    "region": "北海道",
    "prefecture": "北海道",
+   "site": "https://www.cinemasunshine.co.jp/theater/tomakomai",
    "chain": "シネマサンシャイン",
    "x": [
     "https://x.com/Dctomakomai"
@@ -256,6 +262,7 @@
    "name": "イオンシネマ釧路",
    "region": "北海道",
    "prefecture": "北海道",
+   "site": "https://www.aeoncinema.com/cinema/kushiro/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -264,6 +271,7 @@
    "name": "イオンシネマ北見",
    "region": "北海道",
    "prefecture": "北海道",
+   "site": "https://www.aeoncinema.com/cinema/kitami/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -272,6 +280,7 @@
    "name": "イオンシネマ江別",
    "region": "北海道",
    "prefecture": "北海道",
+   "site": "https://www.aeoncinema.com/cinema/ebetsu/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -280,6 +289,7 @@
    "name": "札幌シアターキノ",
    "region": "北海道",
    "prefecture": "北海道",
+   "site": "https://www.theaterkino.net/",
    "chain": null,
    "x": [
     "https://x.com/theaterkino"
@@ -291,6 +301,7 @@
    "name": "TOHOシネマズすすきの",
    "region": "北海道",
    "prefecture": "北海道",
+   "site": "https://www.tohotheater.jp/net/schedule/089/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -299,6 +310,7 @@
    "name": "シネマ太陽函館",
    "region": "北海道",
    "prefecture": "北海道",
+   "site": "https://cinema-taiyo.com/hakodate/",
    "chain": "シネマ太陽",
    "x": [],
    "contact": [
@@ -310,6 +322,7 @@
    "name": "シネマアイリス",
    "region": "北海道",
    "prefecture": "北海道",
+   "site": "https://www.cinemairis.com/",
    "chain": null,
    "x": [
     "https://x.com/hkdiris"
@@ -324,6 +337,7 @@
    "name": "シネプレックス旭川",
    "region": "北海道",
    "prefecture": "北海道",
+   "site": "https://www.unitedcinemas.jp/asahikawa/",
    "chain": "シネプレックス",
    "x": [],
    "contact": []
@@ -332,6 +346,7 @@
    "name": "シネマ・トーラス",
    "region": "北海道",
    "prefecture": "北海道",
+   "site": "https://cinema-taurus.info/",
    "chain": "シネマ太陽",
    "x": [],
    "contact": []
@@ -340,6 +355,7 @@
    "name": "シネマ太陽帯広",
    "region": "北海道",
    "prefecture": "北海道",
+   "site": "https://cinema-taiyo.com/obihiro/",
    "chain": "シネマ太陽",
    "x": [],
    "contact": []
@@ -348,6 +364,7 @@
    "name": "浦河大黒座",
    "region": "北海道",
    "prefecture": "北海道",
+   "site": "https://www.daikokuza.com/",
    "chain": null,
    "x": [
     "https://x.com/daikokuza1918"
@@ -359,6 +376,7 @@
    "name": "T・ジョイ稚内",
    "region": "北海道",
    "prefecture": "北海道",
+   "site": "https://saihoku-cinema.com/",
    "chain": "T・ジョイ系（東映）",
    "x": [],
    "contact": []
@@ -367,6 +385,7 @@
    "name": "新千歳空港シアター",
    "region": "北海道",
    "prefecture": "北海道",
+   "site": "https://cts-theater.hokkaido-airports.com/theaters/new-chitose-airport/",
    "chain": null,
    "x": [],
    "contact": [],
@@ -376,6 +395,7 @@
    "name": "イオンシネマ新青森",
    "region": "東北",
    "prefecture": "青森県",
+   "site": "https://www.aeoncinema.com/cinema/shinaomori/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -384,6 +404,7 @@
    "name": "TOHOシネマズおいらせ下田",
    "region": "東北",
    "prefecture": "青森県",
+   "site": "https://www.tohotheater.jp/net/schedule/049/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -392,6 +413,7 @@
    "name": "青森松竹アムゼ",
    "region": "東北",
    "prefecture": "青森県",
+   "site": "https://www.s-cinema.com/",
    "chain": null,
    "x": [
     "https://x.com/shochikuamz123"
@@ -405,6 +427,7 @@
    "name": "シネマディクト",
    "region": "東北",
    "prefecture": "青森県",
+   "site": "https://www.cinemadict.com/",
    "chain": null,
    "x": [],
    "contact": [],
@@ -414,6 +437,7 @@
    "name": "イオンシネマ弘前",
    "region": "東北",
    "prefecture": "青森県",
+   "site": "https://www.aeoncinema.com/cinema/hirosaki/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -422,6 +446,7 @@
    "name": "シネマヴィレッジ8・イオン柏",
    "region": "東北",
    "prefecture": "青森県",
+   "site": "https://cinemavillage8.com/",
    "chain": null,
    "x": [],
    "contact": [
@@ -433,6 +458,7 @@
    "name": "フォーラム盛岡",
    "region": "東北",
    "prefecture": "岩手県",
+   "site": "https://www.forum-movie.net/morioka",
    "chain": "フォーラム",
    "x": [],
    "contact": []
@@ -441,6 +467,7 @@
    "name": "イオンシネマ江釣子",
    "region": "東北",
    "prefecture": "岩手県",
+   "site": "https://www.aeoncinema.com/cinema/ezuriko/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -449,6 +476,7 @@
    "name": "盛岡中央映画劇場",
    "region": "東北",
    "prefecture": "岩手県",
+   "site": "https://chugeki.jp/",
    "chain": null,
    "x": [
     "https://x.com/morioka_chugeki"
@@ -460,6 +488,7 @@
    "name": "盛岡ルミエール",
    "region": "東北",
    "prefecture": "岩手県",
+   "site": "https://nanbukogyo.jp/morioka/",
    "chain": null,
    "x": [],
    "contact": [],
@@ -469,6 +498,7 @@
    "name": "一関シネプラザ",
    "region": "東北",
    "prefecture": "岩手県",
+   "site": null,
    "chain": null,
    "x": [
     "https://x.com/339kWJ7OsjUkGns"
@@ -480,6 +510,7 @@
    "name": "イオンシネマ名取",
    "region": "東北",
    "prefecture": "宮城県",
+   "site": "https://www.aeoncinema.com/cinema/natori/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -488,6 +519,7 @@
    "name": "MOVIX仙台",
    "region": "東北",
    "prefecture": "宮城県",
+   "site": "https://www.smt-cinema.com/site/sendai/",
    "chain": "松竹マルチプレックスシアターズ（SMT）",
    "x": [],
    "contact": []
@@ -496,6 +528,7 @@
    "name": "イオンシネマ石巻",
    "region": "東北",
    "prefecture": "宮城県",
+   "site": "https://www.aeoncinema.com/cinema/ishinomaki/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -504,6 +537,7 @@
    "name": "イオンシネマ新利府",
    "region": "東北",
    "prefecture": "宮城県",
+   "site": "https://www.aeoncinema.com/cinema/rifu/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -512,6 +546,7 @@
    "name": "109シネマズ富谷",
    "region": "東北",
    "prefecture": "宮城県",
+   "site": "https://109cinemas.net/tomiya/",
    "chain": "109シネマズ",
    "x": [],
    "contact": []
@@ -520,6 +555,7 @@
    "name": "ユナイテッド・シネマ フォルテ宮城大河原",
    "region": "東北",
    "prefecture": "宮城県",
+   "site": "https://www.unitedcinemas.jp/ogawara/",
    "chain": "ユナイテッド・シネマ",
    "x": [],
    "contact": []
@@ -528,6 +564,7 @@
    "name": "TOHOシネマズ仙台",
    "region": "東北",
    "prefecture": "宮城県",
+   "site": "https://www.tohotheater.jp/net/schedule/078/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -536,6 +573,7 @@
    "name": "フォーラム仙台",
    "region": "東北",
    "prefecture": "宮城県",
+   "site": "https://forum-movie.net/sendai",
    "chain": "フォーラム",
    "x": [],
    "contact": []
@@ -544,6 +582,7 @@
    "name": "シネマ・リオーネ古川",
    "region": "東北",
    "prefecture": "宮城県",
+   "site": "http://www.cinema-rione.jp/",
    "chain": null,
    "x": [],
    "contact": [
@@ -555,6 +594,7 @@
    "name": "TOHOシネマズ秋田",
    "region": "東北",
    "prefecture": "秋田県",
+   "site": "https://www.tohotheater.jp/net/schedule/050/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -563,6 +603,7 @@
    "name": "ALVEシアター supported by 109シネマズ",
    "region": "東北",
    "prefecture": "秋田県",
+   "site": "https://alvetheater.com/",
    "chain": "109シネマズ",
    "x": [],
    "contact": []
@@ -571,6 +612,7 @@
    "name": "イオンシネマ大曲",
    "region": "東北",
    "prefecture": "秋田県",
+   "site": "https://www.aeoncinema.com/cinema/oomagari/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -579,6 +621,7 @@
    "name": "イオンファミリーシアター能代",
    "region": "東北",
    "prefecture": "秋田県",
+   "site": null,
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -587,6 +630,7 @@
    "name": "御成座",
    "region": "東北",
    "prefecture": "秋田県",
+   "site": "http://onariza.oodate.or.jp/",
    "chain": null,
    "x": [
     "https://x.com/OdateOnariza"
@@ -601,6 +645,7 @@
    "name": "イオンシネマ天童",
    "region": "東北",
    "prefecture": "山形県",
+   "site": "https://www.aeoncinema.com/cinema/tendo/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -609,6 +654,7 @@
    "name": "フォーラム東根",
    "region": "東北",
    "prefecture": "山形県",
+   "site": "https://www.forum-movie.net/higashine",
    "chain": "フォーラム",
    "x": [],
    "contact": []
@@ -617,6 +663,7 @@
    "name": "フォーラム山形",
    "region": "東北",
    "prefecture": "山形県",
+   "site": "https://www.forum-movie.net/yamagata",
    "chain": "フォーラム",
    "x": [
     "https://x.com/yforumsolaris"
@@ -628,6 +675,7 @@
    "name": "MOVIE ON やまがた",
    "region": "東北",
    "prefecture": "山形県",
+   "site": "https://movieon.jp/",
    "chain": null,
    "x": [],
    "contact": [],
@@ -637,6 +685,7 @@
    "name": "イオンシネマ米沢",
    "region": "東北",
    "prefecture": "山形県",
+   "site": "https://www.aeoncinema.com/cinema/yonezawa/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -645,6 +694,7 @@
    "name": "イオンシネマ三川",
    "region": "東北",
    "prefecture": "山形県",
+   "site": "https://www.aeoncinema.com/cinema/mikawa/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -653,6 +703,7 @@
    "name": "ソラリス",
    "region": "東北",
    "prefecture": "山形県",
+   "site": "https://forum-movie.net/yamagata/",
    "chain": null,
    "x": [
     "https://x.com/yforumsolaris"
@@ -666,6 +717,7 @@
    "name": "鶴岡まちなかキネマ",
    "region": "東北",
    "prefecture": "山形県",
+   "site": "https://www.machikine.net/",
    "chain": null,
    "x": [
     "https://x.com/machikine"
@@ -679,6 +731,7 @@
    "name": "イオンシネマ福島",
    "region": "東北",
    "prefecture": "福島県",
+   "site": "https://www.aeoncinema.com/cinema/fukushima/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -687,6 +740,7 @@
    "name": "ポレポレシネマズいわき小名浜",
    "region": "東北",
    "prefecture": "福島県",
+   "site": "https://polepole-cinemas.com/",
    "chain": "ポレポレシネマズ",
    "x": [],
    "contact": []
@@ -695,6 +749,7 @@
    "name": "フォーラム福島",
    "region": "東北",
    "prefecture": "福島県",
+   "site": "https://www.forum-movie.net/fukushima",
    "chain": "フォーラム",
    "x": [],
    "contact": []
@@ -703,6 +758,7 @@
    "name": "郡山テアトル",
    "region": "東北",
    "prefecture": "福島県",
+   "site": null,
    "chain": "テアトルシネマグループ",
    "x": [],
    "contact": [],
@@ -712,6 +768,7 @@
    "name": "まちポレいわき",
    "region": "東北",
    "prefecture": "福島県",
+   "site": "https://machipole-iwaki.com/",
    "chain": null,
    "x": [
     "https://x.com/machipole_iwaki"
@@ -725,6 +782,7 @@
    "name": "TOHOシネマズ水戸内原",
    "region": "関東",
    "prefecture": "茨城県",
+   "site": "https://www.tohotheater.jp/net/schedule/025/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -733,6 +791,7 @@
    "name": "イオンシネマ守谷",
    "region": "関東",
    "prefecture": "茨城県",
+   "site": "https://www.aeoncinema.com/cinema/moriya/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -741,6 +800,7 @@
    "name": "MOVIXつくば",
    "region": "関東",
    "prefecture": "茨城県",
+   "site": "https://www.smt-cinema.com/site/tsukuba/",
    "chain": "松竹マルチプレックスシアターズ（SMT）",
    "x": [],
    "contact": []
@@ -749,6 +809,7 @@
    "name": "USシネマつくば",
    "region": "関東",
    "prefecture": "茨城県",
+   "site": "https://uscinemas.jp/category/tsukuba/",
    "chain": "USシネマ",
    "x": [],
    "contact": []
@@ -757,6 +818,7 @@
    "name": "シネマサンシャイン土浦",
    "region": "関東",
    "prefecture": "茨城県",
+   "site": "https://www.cinemasunshine.co.jp/theater/tsuchiura/",
    "chain": "シネマサンシャイン",
    "x": [
     "https://x.com/cs_tsuchiura"
@@ -767,6 +829,7 @@
    "name": "TOHOシネマズひたちなか",
    "region": "関東",
    "prefecture": "茨城県",
+   "site": "https://www.tohotheater.jp/net/schedule/024/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -775,6 +838,7 @@
    "name": "USシネマパルナ稲敷",
    "region": "関東",
    "prefecture": "茨城県",
+   "site": "https://uscinemas.jp/category/palnalnashiki/",
    "chain": "USシネマ",
    "x": [],
    "contact": []
@@ -783,6 +847,7 @@
    "name": "ユナイテッド・シネマ水戸",
    "region": "関東",
    "prefecture": "茨城県",
+   "site": "https://www.unitedcinemas.jp/mito/",
    "chain": "ユナイテッド・シネマ",
    "x": [],
    "contact": []
@@ -791,6 +856,7 @@
    "name": "笠間ポレポレホール",
    "region": "関東",
    "prefecture": "茨城県",
+   "site": "https://pole2hall.jp/",
    "chain": null,
    "x": [],
    "contact": [
@@ -802,6 +868,7 @@
    "name": "土浦セントラルシネマズ",
    "region": "関東",
    "prefecture": "茨城県",
+   "site": "https://tsuchiura-central.jp/",
    "chain": null,
    "x": [],
    "contact": [],
@@ -811,6 +878,7 @@
    "name": "イオンシネマ下妻",
    "region": "関東",
    "prefecture": "茨城県",
+   "site": "https://www.aeoncinema.com/cinema/shimotsuma/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -819,6 +887,7 @@
    "name": "シネマサンライズ",
    "region": "関東",
    "prefecture": "茨城県",
+   "site": "https://www.cinemasunrise.com/",
    "chain": null,
    "x": [
     "https://x.com/plabicinema"
@@ -832,6 +901,7 @@
    "name": "TOHOシネマズ宇都宮",
    "region": "関東",
    "prefecture": "栃木県",
+   "site": "https://www.tohotheater.jp/net/schedule/015/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -840,6 +910,7 @@
    "name": "MOVIX宇都宮",
    "region": "関東",
    "prefecture": "栃木県",
+   "site": "https://www.smt-cinema.com/site/utsunomiya/",
    "chain": "松竹マルチプレックスシアターズ（SMT）",
    "x": [],
    "contact": []
@@ -848,6 +919,7 @@
    "name": "109シネマズ佐野",
    "region": "関東",
    "prefecture": "栃木県",
+   "site": "https://109cinemas.net/sano/",
    "chain": "109シネマズ",
    "x": [],
    "contact": []
@@ -856,6 +928,7 @@
    "name": "小山シネマハーヴェスト",
    "region": "関東",
    "prefecture": "栃木県",
+   "site": "https://www.ginsee.jp/",
    "chain": null,
    "x": [],
    "contact": [
@@ -867,6 +940,7 @@
    "name": "フォーラム那須塩原",
    "region": "関東",
    "prefecture": "栃木県",
+   "site": "https://www.forum-movie.net/nasushiobara/",
    "chain": "フォーラム",
    "x": [
     "https://x.com/nasuforum"
@@ -878,6 +952,7 @@
    "name": "ユナイテッド・シネマ アシコタウンあしかが",
    "region": "関東",
    "prefecture": "栃木県",
+   "site": "https://www.unitedcinemas.jp/ashikaga/",
    "chain": "ユナイテッド・シネマ",
    "x": [],
    "contact": []
@@ -886,6 +961,7 @@
    "name": "宇都宮ヒカリ座",
    "region": "関東",
    "prefecture": "栃木県",
+   "site": "https://www.ginsee.jp/hikariza/",
    "chain": null,
    "x": [
     "https://x.com/HIKARIZA_GINSEE"
@@ -899,6 +975,7 @@
    "name": "小山シネマロブレ",
    "region": "関東",
    "prefecture": "栃木県",
+   "site": "https://www.ginsee.jp/roble/",
    "chain": null,
    "x": [],
    "contact": [
@@ -910,6 +987,7 @@
    "name": "イオンシネマ高崎",
    "region": "関東",
    "prefecture": "群馬県",
+   "site": "https://www.aeoncinema.com/cinema/takasaki/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -918,6 +996,7 @@
    "name": "MOVIX伊勢崎",
    "region": "関東",
    "prefecture": "群馬県",
+   "site": "https://www.smt-cinema.com/site/isesaki/",
    "chain": "松竹マルチプレックスシアターズ（SMT）",
    "x": [],
    "contact": []
@@ -926,6 +1005,7 @@
    "name": "イオンシネマ太田",
    "region": "関東",
    "prefecture": "群馬県",
+   "site": "https://www.aeoncinema.com/cinema/oota/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -934,6 +1014,7 @@
    "name": "高崎電気館",
    "region": "関東",
    "prefecture": "群馬県",
+   "site": "https://takasaki-denkikan.jp/",
    "chain": null,
    "x": [
     "https://x.com/denkikan1913"
@@ -947,6 +1028,7 @@
    "name": "シネマテークたかさき",
    "region": "関東",
    "prefecture": "群馬県",
+   "site": "https://takasaki-cc.jp/",
    "chain": null,
    "x": [
     "https://x.com/ctq_takasaki"
@@ -960,6 +1042,7 @@
    "name": "ローソン・ユナイテッドシネマ前橋",
    "region": "関東",
    "prefecture": "群馬県",
+   "site": "https://www.unitedcinemas.jp/maebashi/",
    "chain": "ユナイテッド・シネマ",
    "x": [],
    "contact": []
@@ -968,6 +1051,7 @@
    "name": "前橋シネマハウス",
    "region": "関東",
    "prefecture": "群馬県",
+   "site": "https://maecine.com/",
    "chain": null,
    "x": [
     "https://x.com/maebashicinemah"
@@ -981,6 +1065,7 @@
    "name": "イオンシネマ浦和美園",
    "region": "関東",
    "prefecture": "埼玉県",
+   "site": "https://www.aeoncinema.com/cinema/urawa/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -989,6 +1074,7 @@
    "name": "イオンシネマ大宮",
    "region": "関東",
    "prefecture": "埼玉県",
+   "site": "https://www.aeoncinema.com/cinema/ohmiya/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -997,6 +1083,7 @@
    "name": "MOVIXさいたま",
    "region": "関東",
    "prefecture": "埼玉県",
+   "site": "https://www.smt-cinema.com/site/saitama/",
    "chain": "松竹マルチプレックスシアターズ（SMT）",
    "x": [],
    "contact": []
@@ -1005,6 +1092,7 @@
    "name": "ユナイテッド・シネマ浦和",
    "region": "関東",
    "prefecture": "埼玉県",
+   "site": "https://www.unitedcinemas.jp/urawa/",
    "chain": "ユナイテッド・シネマ",
    "x": [],
    "contact": []
@@ -1013,6 +1101,7 @@
    "name": "イオンシネマ熊谷",
    "region": "関東",
    "prefecture": "埼玉県",
+   "site": "https://www.aeoncinema.com/cinema/kumagaya/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -1021,6 +1110,7 @@
    "name": "ユナイテッド・シネマ ウニクス上里",
    "region": "関東",
    "prefecture": "埼玉県",
+   "site": "https://www.unitedcinemas.jp/kamisato/",
    "chain": "ユナイテッド・シネマ",
    "x": [],
    "contact": []
@@ -1029,6 +1119,7 @@
    "name": "イオンシネマ川口",
    "region": "関東",
    "prefecture": "埼玉県",
+   "site": "https://www.aeoncinema.com/cinema/kawaguchi/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -1037,6 +1128,7 @@
    "name": "イオンシネマ越谷レイクタウン",
    "region": "関東",
    "prefecture": "埼玉県",
+   "site": "https://www.aeoncinema.com/cinema/koshigaya/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -1045,6 +1137,7 @@
    "name": "MOVIX川口",
    "region": "関東",
    "prefecture": "埼玉県",
+   "site": "https://www.smt-cinema.com/site/kawaguchi/",
    "chain": "松竹マルチプレックスシアターズ（SMT）",
    "x": [],
    "contact": []
@@ -1053,6 +1146,7 @@
    "name": "イオンシネマ大井",
    "region": "関東",
    "prefecture": "埼玉県",
+   "site": "https://www.aeoncinema.com/cinema/ohi/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -1061,6 +1155,7 @@
    "name": "ユナイテッド・シネマ ウニクス南古谷",
    "region": "関東",
    "prefecture": "埼玉県",
+   "site": "https://www.unitedcinemas.jp/minamifuruya/",
    "chain": "ユナイテッド・シネマ",
    "x": [],
    "contact": []
@@ -1069,6 +1164,7 @@
    "name": "イオンシネマ春日部",
    "region": "関東",
    "prefecture": "埼玉県",
+   "site": "https://www.aeoncinema.com/cinema/kasukabe/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -1077,6 +1173,7 @@
    "name": "ユナイテッド・シネマ春日部",
    "region": "関東",
    "prefecture": "埼玉県",
+   "site": "https://www.unitedcinemas.jp/kasukabe/",
    "chain": "ユナイテッド・シネマ",
    "x": [],
    "contact": []
@@ -1085,6 +1182,7 @@
    "name": "T・ジョイエミテラス所沢",
    "region": "関東",
    "prefecture": "埼玉県",
+   "site": "https://tjoy.jp/t-joy_emiterrace_tokorozawa",
    "chain": "T・ジョイ系（東映）",
    "x": [],
    "contact": []
@@ -1093,6 +1191,7 @@
    "name": "ローソン・ユナイテッドシネマ入間",
    "region": "関東",
    "prefecture": "埼玉県",
+   "site": "https://www.unitedcinemas.jp/iruma/",
    "chain": "ユナイテッド・シネマ",
    "x": [],
    "contact": []
@@ -1101,6 +1200,7 @@
    "name": "イオンシネマ羽生",
    "region": "関東",
    "prefecture": "埼玉県",
+   "site": "https://www.aeoncinema.com/cinema/hanyu/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -1109,6 +1209,7 @@
    "name": "こうのすシネマ",
    "region": "関東",
    "prefecture": "埼玉県",
+   "site": "https://tjoy.jp/kounosu-cinema/",
    "chain": null,
    "x": [
     "https://x.com/kounosucinema"
@@ -1122,6 +1223,7 @@
    "name": "シネプレックス幸手",
    "region": "関東",
    "prefecture": "埼玉県",
+   "site": "https://www.unitedcinemas.jp/satte/",
    "chain": "シネプレックス",
    "x": [],
    "contact": []
@@ -1130,6 +1232,7 @@
    "name": "シネマサンシャイン三郷",
    "region": "関東",
    "prefecture": "埼玉県",
+   "site": "https://www.cinemasunshine.co.jp/theater/misato/",
    "chain": "シネマサンシャイン",
    "x": [
     "https://x.com/cs_misato"
@@ -1140,6 +1243,7 @@
    "name": "TOHOシネマズららぽーと富士見",
    "region": "関東",
    "prefecture": "埼玉県",
+   "site": "https://www.tohotheater.jp/net/schedule/075/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -1148,6 +1252,7 @@
    "name": "ユナイテッド・シネマ ウニクス秩父",
    "region": "関東",
    "prefecture": "埼玉県",
+   "site": "https://www.unitedcinemas.jp/chichibu/",
    "chain": "ユナイテッド・シネマ",
    "x": [],
    "contact": []
@@ -1156,6 +1261,7 @@
    "name": "ユナイテッド・シネマ新座",
    "region": "関東",
    "prefecture": "埼玉県",
+   "site": "https://www.unitedcinemas.jp/niza/",
    "chain": "ユナイテッド・シネマ",
    "x": [],
    "contact": []
@@ -1164,6 +1270,7 @@
    "name": "ユナイテッド・シネマわかば",
    "region": "関東",
    "prefecture": "埼玉県",
+   "site": "https://www.unitedcinemas.jp/wakaba/",
    "chain": "ユナイテッド・シネマ",
    "x": [],
    "contact": []
@@ -1172,6 +1279,7 @@
    "name": "OttO",
    "region": "関東",
    "prefecture": "埼玉県",
+   "site": "https://otto-extended.com/",
    "chain": null,
    "x": [
     "https://x.com/otto_extend"
@@ -1185,6 +1293,7 @@
    "name": "深谷シネマ",
    "region": "関東",
    "prefecture": "埼玉県",
+   "site": "http://fukayacinema.jp/?eid=1",
    "chain": null,
    "x": [
     "https://x.com/fukaya_cinema"
@@ -1198,6 +1307,7 @@
    "name": "シネティアラ21",
    "region": "関東",
    "prefecture": "埼玉県",
+   "site": "https://ct-21.jp/",
    "chain": null,
    "x": [
     "https://x.com/cinetiara21"
@@ -1211,6 +1321,7 @@
    "name": "川越スカラ座",
    "region": "関東",
    "prefecture": "埼玉県",
+   "site": "https://k-scalaza.com/",
    "chain": null,
    "x": [
     "https://x.com/k_scalaza"
@@ -1224,6 +1335,7 @@
    "name": "109シネマズ菖蒲",
    "region": "関東",
    "prefecture": "埼玉県",
+   "site": "https://109cinemas.net/shobu/",
    "chain": "109シネマズ",
    "x": [],
    "contact": []
@@ -1232,6 +1344,7 @@
    "name": "イオンシネマ幕張新都心",
    "region": "関東",
    "prefecture": "千葉県",
+   "site": "https://www.aeoncinema.com/cinema/makuhari/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -1240,6 +1353,7 @@
    "name": "京成ローザ10",
    "region": "関東",
    "prefecture": "千葉県",
+   "site": "http://www.rosa10.net/",
    "chain": null,
    "x": [
     "https://x.com/keisei_rosa"
@@ -1253,6 +1367,7 @@
    "name": "T・ジョイ蘇我",
    "region": "関東",
    "prefecture": "千葉県",
+   "site": "https://tjoy.jp/t-joy_soga",
    "chain": "T・ジョイ系（東映）",
    "x": [],
    "contact": []
@@ -1261,6 +1376,7 @@
    "name": "ユナイテッド・シネマ幕張",
    "region": "関東",
    "prefecture": "千葉県",
+   "site": "https://www.unitedcinemas.jp/makuhari/",
    "chain": "ユナイテッド・シネマ",
    "x": [],
    "contact": []
@@ -1269,6 +1385,7 @@
    "name": "イオンシネマ市川妙典",
    "region": "関東",
    "prefecture": "千葉県",
+   "site": "https://www.aeoncinema.com/cinema/ichikawa/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -1277,6 +1394,7 @@
    "name": "シネマイクスピアリ",
    "region": "関東",
    "prefecture": "千葉県",
+   "site": "http://www.ikspiari.com/cinema/",
    "chain": null,
    "x": [
     "https://x.com/ikspiari_tw"
@@ -1290,6 +1408,7 @@
    "name": "TOHOシネマズ市川コルトンプラザ",
    "region": "関東",
    "prefecture": "千葉県",
+   "site": "https://www.tohotheater.jp/net/schedule/003/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -1298,6 +1417,7 @@
    "name": "TOHOシネマズららぽーと船橋",
    "region": "関東",
    "prefecture": "千葉県",
+   "site": "https://www.tohotheater.jp/net/schedule/018/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -1306,6 +1426,7 @@
    "name": "シネマサンシャイン ユーカリが丘",
    "region": "関東",
    "prefecture": "千葉県",
+   "site": "https://www.cinemasunshine.co.jp/theater/yukarigaoka/",
    "chain": "シネマサンシャイン",
    "x": [
     "https://x.com/cs_yukarigaoka"
@@ -1316,6 +1437,7 @@
    "name": "TOHOシネマズ八千代緑が丘",
    "region": "関東",
    "prefecture": "千葉県",
+   "site": "https://www.tohotheater.jp/net/schedule/028/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -1324,6 +1446,7 @@
    "name": "成田HUMAXシネマズ",
    "region": "関東",
    "prefecture": "千葉県",
+   "site": "https://humax-cinema.co.jp/narita/",
    "chain": "HUMAXシネマズ",
    "x": [],
    "contact": []
@@ -1332,6 +1455,7 @@
    "name": "USシネマ千葉ニュータウン",
    "region": "関東",
    "prefecture": "千葉県",
+   "site": "https://uscinemas.jp/category/chiban/",
    "chain": "USシネマ",
    "x": [],
    "contact": []
@@ -1340,6 +1464,7 @@
    "name": "TOHOシネマズ柏",
    "region": "関東",
    "prefecture": "千葉県",
+   "site": "https://www.tohotheater.jp/net/schedule/077/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -1348,6 +1473,7 @@
    "name": "TOHOシネマズ流山おおたかの森",
    "region": "関東",
    "prefecture": "千葉県",
+   "site": "https://www.tohotheater.jp/net/schedule/035/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -1356,6 +1482,7 @@
    "name": "MOVIX柏の葉",
    "region": "関東",
    "prefecture": "千葉県",
+   "site": "https://www.smt-cinema.com/site/kashiwanoha/",
    "chain": "松竹マルチプレックスシアターズ（SMT）",
    "x": [],
    "contact": []
@@ -1364,6 +1491,7 @@
    "name": "ユナイテッド・シネマ テラスモール松戸",
    "region": "関東",
    "prefecture": "千葉県",
+   "site": "https://www.unitedcinemas.jp/matsudo/",
    "chain": "ユナイテッド・シネマ",
    "x": [],
    "contact": []
@@ -1372,6 +1500,7 @@
    "name": "イオンシネマ千葉ニュータウン",
    "region": "関東",
    "prefecture": "千葉県",
+   "site": "https://www.aeoncinema.com/cinema/chiba/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -1380,6 +1509,7 @@
    "name": "TOHOシネマズ市原",
    "region": "関東",
    "prefecture": "千葉県",
+   "site": "https://www.tohotheater.jp/net/schedule/071/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -1388,6 +1518,7 @@
    "name": "USシネマちはら台",
    "region": "関東",
    "prefecture": "千葉県",
+   "site": "https://uscinemas.jp/category/chiharadai/",
    "chain": "USシネマ",
    "x": [],
    "contact": []
@@ -1396,6 +1527,7 @@
    "name": "旭サンモールシネマ",
    "region": "関東",
    "prefecture": "千葉県",
+   "site": "https://www.sunmall.jp/cinema/",
    "chain": null,
    "x": [
     "https://x.com/sunmallcinema"
@@ -1409,6 +1541,7 @@
    "name": "USシネマ木更津",
    "region": "関東",
    "prefecture": "千葉県",
+   "site": "https://uscinemas.jp/category/kisarazu/",
    "chain": "USシネマ",
    "x": [],
    "contact": []
@@ -1417,6 +1550,7 @@
    "name": "千葉劇場",
    "region": "関東",
    "prefecture": "千葉県",
+   "site": "https://uscinemas.jp/category/chibagekijo/",
    "chain": null,
    "x": [
     "https://x.com/chibagekijo_usc"
@@ -1430,6 +1564,7 @@
    "name": "イオンスペースシネマ野田",
    "region": "関東",
    "prefecture": "千葉県",
+   "site": null,
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -1438,6 +1573,7 @@
    "name": "キネマ旬報シアター",
    "region": "関東",
    "prefecture": "千葉県",
+   "site": "https://www.kinejun-theater.com/",
    "chain": null,
    "x": [
     "https://x.com/kinejun_theater"
@@ -1451,6 +1587,7 @@
    "name": "イオンシネマ津田沼South",
    "region": "関東",
    "prefecture": "千葉県",
+   "site": "https://www.aeoncinema.com/cinema/tsudanumasouth/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -1459,6 +1596,7 @@
    "name": "イオンシネマ銚子",
    "region": "関東",
    "prefecture": "千葉県",
+   "site": "https://www.aeoncinema.com/cinema/choshi/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -1467,6 +1605,7 @@
    "name": "TOHOシネマズ日本橋",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.tohotheater.jp/net/schedule/073/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -1475,6 +1614,7 @@
    "name": "TOHOシネマズ日比谷",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.tohotheater.jp/net/schedule/081/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -1483,6 +1623,7 @@
    "name": "TOHOシネマズ渋谷",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.tohotheater.jp/net/schedule/043/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -1491,6 +1632,7 @@
    "name": "新宿ピカデリー",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.smt-cinema.com/site/shinjuku/",
    "chain": "松竹マルチプレックスシアターズ（SMT）",
    "x": [
     "https://x.com/shinpicca"
@@ -1501,6 +1643,7 @@
    "name": "TOHOシネマズ新宿",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.tohotheater.jp/net/schedule/076/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -1509,6 +1652,7 @@
    "name": "グランドシネマサンシャイン",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.cinemasunshine.co.jp/theater/gdcs/",
    "chain": "シネマサンシャイン",
    "x": [
     "https://x.com/cs_ikebukuro"
@@ -1519,6 +1663,7 @@
    "name": "TOHOシネマズ錦糸町（楽天地）",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.tohotheater.jp/net/schedule/092/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -1527,6 +1672,7 @@
    "name": "イオンシネマむさし村山",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.aeoncinema.com/cinema/musashino/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -1535,6 +1681,7 @@
    "name": "立川シネマシティ",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://cinemacity.co.jp/",
    "chain": null,
    "x": [
     "https://x.com/cinemacity_jp"
@@ -1548,6 +1695,7 @@
    "name": "MOVIX昭島",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.smt-cinema.com/site/akishima/",
    "chain": "松竹マルチプレックスシアターズ（SMT）",
    "x": [],
    "contact": []
@@ -1556,6 +1704,7 @@
    "name": "T・ジョイPRINCE品川",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://tjoy.jp/tjoy-prince-shinagawa",
    "chain": "T・ジョイ系（東映）",
    "x": [
     "https://x.com/TPShinagawa"
@@ -1566,6 +1715,7 @@
    "name": "TOHOシネマズ大井町",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.tohotheater.jp/net/schedule/090/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -1574,6 +1724,7 @@
    "name": "TOHOシネマズ六本木ヒルズ",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.tohotheater.jp/net/schedule/009/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -1582,6 +1733,7 @@
    "name": "アップリンク吉祥寺",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://joji.uplink.co.jp/",
    "chain": "アップリンク",
    "x": [
     "https://x.com/uplink_joji"
@@ -1594,6 +1746,7 @@
    "name": "109シネマズグランベリーパーク",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://109cinemas.net/grandberrypark/",
    "chain": "109シネマズ",
    "x": [],
    "contact": []
@@ -1602,6 +1755,7 @@
    "name": "TOHOシネマズ府中",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.tohotheater.jp/net/schedule/012/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -1610,6 +1764,7 @@
    "name": "ユナイテッド・シネマ アクアシティお台場",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.unitedcinemas.jp/odaiba/",
    "chain": "ユナイテッド・シネマ",
    "x": [],
    "contact": []
@@ -1618,6 +1773,7 @@
    "name": "ローソン・ユナイテッドシネマ豊洲",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.unitedcinemas.jp/toyosu/",
    "chain": "ユナイテッド・シネマ",
    "x": [],
    "contact": []
@@ -1626,6 +1782,7 @@
    "name": "イオンシネマ板橋",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.aeoncinema.com/cinema/itabashi/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -1634,6 +1791,7 @@
    "name": "T・ジョイSEIBU大泉",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://tjoy.jp/t-joy_seibu_oizumi",
    "chain": "T・ジョイ系（東映）",
    "x": [],
    "contact": []
@@ -1642,6 +1800,7 @@
    "name": "ユナイテッド・シネマとしまえん",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.unitedcinemas.jp/toshimaen/",
    "chain": "ユナイテッド・シネマ",
    "x": [],
    "contact": []
@@ -1650,6 +1809,7 @@
    "name": "イオンシネマ多摩センター",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.aeoncinema.com/cinema/tama/index.html",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -1658,6 +1818,7 @@
    "name": "イオンシネマ日の出",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.aeoncinema.com/cinema/hinode/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -1666,6 +1827,7 @@
    "name": "TOHOシネマズ南大沢",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.tohotheater.jp/net/schedule/006/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -1674,6 +1836,7 @@
    "name": "シネマサンシャイン平和島",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.cinemasunshine.co.jp/theater/heiwajima/",
    "chain": "シネマサンシャイン",
    "x": [
     "https://x.com/sunshine_imm"
@@ -1684,6 +1847,7 @@
    "name": "イオンシネマ シアタス調布",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.aeoncinema.com/cinema/chofu/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -1692,6 +1856,7 @@
    "name": "TOHOシネマズ上野",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.tohotheater.jp/net/schedule/080/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -1700,6 +1865,7 @@
    "name": "TOHOシネマズ西新井",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.tohotheater.jp/net/schedule/040/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -1708,6 +1874,7 @@
    "name": "MOVIX亀有",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.smt-cinema.com/site/kameari/",
    "chain": "松竹マルチプレックスシアターズ（SMT）",
    "x": [],
    "contact": []
@@ -1716,6 +1883,7 @@
    "name": "イオンシネマ八王子滝山",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.aeoncinema.com/cinema3/hachiojitakiyama/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -1724,6 +1892,7 @@
    "name": "丸の内ピカデリー",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.smt-cinema.com/site/marunouchi/",
    "chain": "松竹マルチプレックスシアターズ（SMT）",
    "x": [],
    "contact": []
@@ -1732,6 +1901,7 @@
    "name": "TOHOシネマズシャンテ",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.tohotheater.jp/net/schedule/041/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -1740,6 +1910,7 @@
    "name": "ヒューマントラストシネマ有楽町",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://ttcg.jp/human_yurakucho/",
    "chain": "テアトルシネマグループ",
    "x": [
     "https://x.com/htc_yurakucho"
@@ -1753,6 +1924,7 @@
    "name": "東劇",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.smt-cinema.com/site/togeki/",
    "chain": null,
    "x": [
     "https://x.com/smt_cinema"
@@ -1766,6 +1938,7 @@
    "name": "国立映画アーカイブ（旧:東京国立近代美術館フィルムセンター）",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.nfaj.go.jp/",
    "chain": null,
    "x": [
     "https://x.com/NFAJ_PR"
@@ -1777,6 +1950,7 @@
    "name": "角川シネマ有楽町",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.kadokawa-cinema.jp/theaters/yurakucho/",
    "chain": null,
    "x": [
     "https://x.com/Ykadokawacinema"
@@ -1790,6 +1964,7 @@
    "name": "ユーロスペース",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.eurospace.co.jp/",
    "chain": null,
    "x": [
     "https://x.com/eurospace_d"
@@ -1802,6 +1977,7 @@
    "name": "シアター・イメージフォーラム",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.imageforum.co.jp/theatre/",
    "chain": null,
    "x": [],
    "contact": [],
@@ -1811,6 +1987,7 @@
    "name": "Bunkamuraル・シネマ 渋谷宮下",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.bunkamura.co.jp/cinema_miyashita/",
    "chain": null,
    "x": [
     "https://x.com/BunkamuraCinema"
@@ -1824,6 +2001,7 @@
    "name": "WHITE CINE QUINTO",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.cinequinto.com/white/",
    "chain": null,
    "x": [
     "https://x.com/whitecinequinto"
@@ -1834,6 +2012,7 @@
    "name": "シネマヴェーラ渋谷",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "http://cinemavera.com/",
    "chain": null,
    "x": [
     "https://x.com/cinemavera"
@@ -1845,6 +2024,7 @@
    "name": "ヒューマントラストシネマ渋谷",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://ttcg.jp/human_shibuya/",
    "chain": "テアトルシネマグループ",
    "x": [
     "https://x.com/htc_shibuya"
@@ -1857,6 +2037,7 @@
    "name": "渋谷シネクイント",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.cinequinto.com/shibuya/",
    "chain": null,
    "x": [
     "https://x.com/cinequinto"
@@ -1868,6 +2049,7 @@
    "name": "渋谷HUMAXシネマ",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://humax-cinema.co.jp/shibuya/",
    "chain": "HUMAXシネマズ",
    "x": [
     "https://x.com/HUMAX_SHIBUYA"
@@ -1878,6 +2060,7 @@
    "name": "新宿バルト9",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://tjoy.jp/shinjuku_wald9",
    "chain": "T・ジョイ系（東映）",
    "x": [
     "https://x.com/wald_9"
@@ -1888,6 +2071,7 @@
    "name": "シネマート新宿",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.cinemart.co.jp/theater/shinjuku/",
    "chain": null,
    "x": [
     "https://x.com/cinemart_Tokyo"
@@ -1899,6 +2083,7 @@
    "name": "109シネマズプレミアム新宿",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://109cinemas.net/premiumshinjuku/",
    "chain": "109シネマズ",
    "x": [],
    "contact": []
@@ -1907,6 +2092,7 @@
    "name": "kino cinema新宿",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://kinocinema.jp/shinjuku/",
    "chain": "kino cinéma",
    "x": [
     "https://x.com/kinocinema05"
@@ -1920,6 +2106,7 @@
    "name": "テアトル新宿",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://ttcg.jp/theatre_shinjuku/",
    "chain": "テアトルシネマグループ",
    "x": [
     "https://x.com/theatreshinjuku"
@@ -1932,6 +2119,7 @@
    "name": "新宿武蔵野館",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://shinjuku.musashino-k.jp/",
    "chain": null,
    "x": [
     "https://x.com/musashinokan123"
@@ -1945,6 +2133,7 @@
    "name": "K's cinema",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.ks-cinema.com/",
    "chain": null,
    "x": [
     "https://x.com/ks_cinema"
@@ -1955,6 +2144,7 @@
    "name": "新文芸坐",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.shin-bungeiza.com/index",
    "chain": null,
    "x": [
     "https://x.com/shin_bungeiza"
@@ -1968,6 +2158,7 @@
    "name": "TOHOシネマズ池袋",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.tohotheater.jp/net/schedule/084/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -1976,6 +2167,7 @@
    "name": "池袋HUMAXシネマズ",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://humax-cinema.co.jp/ikebukuro/",
    "chain": "HUMAXシネマズ",
    "x": [
     "https://x.com/HUMAX_IKEBUKURO"
@@ -1986,6 +2178,7 @@
    "name": "池袋シネマ・ロサ",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.cinemarosa.net/",
    "chain": null,
    "x": [
     "https://x.com/Cinema_ROSA"
@@ -1999,6 +2192,7 @@
    "name": "TOHOシネマズ錦糸町（オリナス）",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.tohotheater.jp/net/schedule/092/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -2007,6 +2201,7 @@
    "name": "Stranger",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.stranger.jp/",
    "chain": null,
    "x": [
     "https://x.com/strangelove2022"
@@ -2019,6 +2214,7 @@
    "name": "立川シネマシティ（シネマ・ツー）",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://cinemacity.co.jp/",
    "chain": null,
    "x": [
     "https://x.com/cinemacity_jp"
@@ -2032,6 +2228,7 @@
    "name": "TOHOシネマズ立川立飛",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.tohotheater.jp/net/schedule/085/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -2040,6 +2237,7 @@
    "name": "kino cinema 立川高島屋 S.C.館",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://kinocinema.jp/tachikawa/",
    "chain": "kino cinéma",
    "x": [],
    "contact": []
@@ -2048,6 +2246,7 @@
    "name": "YEBISU GARDEN CINEMA",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.unitedcinemas.jp/ygc/index.html",
    "chain": null,
    "x": [
     "https://x.com/ygc_minitheater"
@@ -2061,6 +2260,7 @@
    "name": "目黒シネマ",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "http://www.okura-movie.co.jp/meguro_cinema/",
    "chain": null,
    "x": [
     "https://x.com/megurocinema"
@@ -2074,6 +2274,7 @@
    "name": "下高井戸シネマ",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.shimotakaidocinema.com/",
    "chain": null,
    "x": [
     "https://x.com/shimotakacinema"
@@ -2084,6 +2285,7 @@
    "name": "下北沢トリウッド",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://tollywood.jp/",
    "chain": null,
    "x": [
     "https://x.com/tollywooder"
@@ -2096,6 +2298,7 @@
    "name": "109シネマズ二子玉川",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://109cinemas.net/futakotamagawa/",
    "chain": "109シネマズ",
    "x": [],
    "contact": []
@@ -2104,6 +2307,7 @@
    "name": "東京都写真美術館ホール",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://topmuseum.jp/",
    "chain": null,
    "x": [
     "https://x.com/topmuseum"
@@ -2115,6 +2319,7 @@
    "name": "神保町シアター",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.shogakukan.co.jp/jinbocho-theater/",
    "chain": null,
    "x": [
     "https://x.com/jinbocho_movie"
@@ -2126,6 +2331,7 @@
    "name": "CineMalice（シネマリス）",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://cinemalice.theater/",
    "chain": null,
    "x": [
     "https://x.com/CineMalice2024"
@@ -2138,6 +2344,7 @@
    "name": "ポレポレ東中野",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://pole2.co.jp/",
    "chain": null,
    "x": [
     "https://x.com/Pole2_theater"
@@ -2150,6 +2357,7 @@
    "name": "ラピュタ阿佐ヶ谷",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.laputa-jp.com/laputa/main/",
    "chain": null,
    "x": [],
    "contact": [
@@ -2160,6 +2368,7 @@
    "name": "Morc阿佐ヶ谷",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.morc-asagaya.com/",
    "chain": null,
    "x": [
     "https://x.com/morc_staff"
@@ -2172,6 +2381,7 @@
    "name": "吉祥寺オデヲン",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://cinemaodeon.jp/",
    "chain": null,
    "x": [
     "https://x.com/kichijyojicine1"
@@ -2182,6 +2392,7 @@
    "name": "鶴川シネマノヴェチェント",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://cinema1900.wixsite.com/home",
    "chain": null,
    "x": [],
    "contact": [
@@ -2193,6 +2404,7 @@
    "name": "109シネマズ木場",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://109cinemas.net/kiba/",
    "chain": "109シネマズ",
    "x": [],
    "contact": []
@@ -2201,6 +2413,7 @@
    "name": "キネカ大森",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://ttcg.jp/cineka_omori/",
    "chain": null,
    "x": [
     "https://x.com/kineca_omori"
@@ -2213,6 +2426,7 @@
    "name": "シモキタ-エキマエ-シネマ K2",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://k2-cinema.com/",
    "chain": null,
    "x": [
     "https://x.com/K2shimokita"
@@ -2226,6 +2440,7 @@
    "name": "シネマブルースタジオ",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://art-center.jp/tokyo/bluestudio/profile.html",
    "chain": null,
    "x": [
     "https://x.com/ACT_Cinema"
@@ -2239,6 +2454,7 @@
    "name": "船堀シネパル",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://www.towerhall.jp/movie/",
    "chain": null,
    "x": [],
    "contact": [
@@ -2250,6 +2466,7 @@
    "name": "早稲田松竹",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://wasedashochiku.co.jp/",
    "chain": null,
    "x": [
     "https://x.com/wasedashochiku"
@@ -2261,6 +2478,7 @@
    "name": "シネマネコ",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://cinema-neko.com/",
    "chain": null,
    "x": [
     "https://x.com/CinemaNeko_JP"
@@ -2273,6 +2491,7 @@
    "name": "CINEMA Chupki TABATA",
    "region": "関東",
    "prefecture": "東京都",
+   "site": "https://chupki.jpn.org/",
    "chain": null,
    "x": [
     "https://x.com/cinemachupki"
@@ -2285,6 +2504,7 @@
    "name": "109シネマズ川崎",
    "region": "関東",
    "prefecture": "神奈川県",
+   "site": "https://109cinemas.net/kawasaki/",
    "chain": "109シネマズ",
    "x": [],
    "contact": []
@@ -2293,6 +2513,7 @@
    "name": "川崎チネチッタ",
    "region": "関東",
    "prefecture": "神奈川県",
+   "site": "https://cinecitta.co.jp/",
    "chain": null,
    "x": [
     "https://x.com/cinecitta_jp"
@@ -2306,6 +2527,7 @@
    "name": "TOHOシネマズ川崎",
    "region": "関東",
    "prefecture": "神奈川県",
+   "site": "https://www.tohotheater.jp/net/schedule/010/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -2314,6 +2536,7 @@
    "name": "イオンシネマみなとみらい",
    "region": "関東",
    "prefecture": "神奈川県",
+   "site": "https://www.aeoncinema.com/cinema/minatomirai/",
    "chain": "イオンシネマ",
    "x": [
     "https://x.com/ac_minatomirai"
@@ -2324,6 +2547,7 @@
    "name": "109シネマズゆめが丘",
    "region": "関東",
    "prefecture": "神奈川県",
+   "site": "https://109cinemas.net/yumegaoka/",
    "chain": "109シネマズ",
    "x": [],
    "contact": []
@@ -2332,6 +2556,7 @@
    "name": "TOHOシネマズ上大岡",
    "region": "関東",
    "prefecture": "神奈川県",
+   "site": "https://www.tohotheater.jp/net/schedule/066/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -2340,6 +2565,7 @@
    "name": "横浜ブルク13",
    "region": "関東",
    "prefecture": "神奈川県",
+   "site": "https://tjoy.jp/yokohama_burg13",
    "chain": "T・ジョイ系（東映）",
    "x": [],
    "contact": [],
@@ -2349,6 +2575,7 @@
    "name": "ローソン・ユナイテッドシネマ STYLE-S みなとみらい",
    "region": "関東",
    "prefecture": "神奈川県",
+   "site": "https://www.unitedcinemas.jp/minatomirai/",
    "chain": "ユナイテッド・シネマ",
    "x": [],
    "contact": [
@@ -2359,6 +2586,7 @@
    "name": "109シネマズ湘南",
    "region": "関東",
    "prefecture": "神奈川県",
+   "site": "https://109cinemas.net/shonan/",
    "chain": "109シネマズ",
    "x": [
     "https://x.com/109Shonan"
@@ -2369,6 +2597,7 @@
    "name": "横須賀HUMAXシネマズ",
    "region": "関東",
    "prefecture": "神奈川県",
+   "site": "https://humax-cinema.co.jp/yokosuka/",
    "chain": "HUMAXシネマズ",
    "x": [],
    "contact": []
@@ -2377,6 +2606,7 @@
    "name": "イオンシネマ港北ニュータウン",
    "region": "関東",
    "prefecture": "神奈川県",
+   "site": "https://www.aeoncinema.com/cinema/kohoku/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -2385,6 +2615,7 @@
    "name": "TOHOシネマズららぽーと横浜",
    "region": "関東",
    "prefecture": "神奈川県",
+   "site": "https://www.tohotheater.jp/net/schedule/036/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -2393,6 +2624,7 @@
    "name": "イオンシネマ座間",
    "region": "関東",
    "prefecture": "神奈川県",
+   "site": "https://www.aeoncinema.com/cinema/zama/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -2401,6 +2633,7 @@
    "name": "TOHOシネマズ海老名",
    "region": "関東",
    "prefecture": "神奈川県",
+   "site": "https://www.tohotheater.jp/net/schedule/007/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -2409,6 +2642,7 @@
    "name": "MOVIX橋本",
    "region": "関東",
    "prefecture": "神奈川県",
+   "site": "https://www.smt-cinema.com/site/hashimoto/",
    "chain": "松竹マルチプレックスシアターズ（SMT）",
    "x": [],
    "contact": []
@@ -2417,6 +2651,7 @@
    "name": "小田原コロナシネマワールド",
    "region": "関東",
    "prefecture": "神奈川県",
+   "site": "https://cinema.korona.co.jp/theaters/odw",
    "chain": "コロナシネマワールド",
    "x": [],
    "contact": []
@@ -2425,6 +2660,7 @@
    "name": "TOHOシネマズ小田原",
    "region": "関東",
    "prefecture": "神奈川県",
+   "site": "https://www.tohotheater.jp/net/schedule/008/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -2433,6 +2669,7 @@
    "name": "イオンシネマ新百合ヶ丘",
    "region": "関東",
    "prefecture": "神奈川県",
+   "site": "https://www.aeoncinema.com/cinema/shinyurigaoka/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -2441,6 +2678,7 @@
    "name": "港南台シネサロン",
    "region": "関東",
    "prefecture": "神奈川県",
+   "site": "https://www.konandai-birds.com/cinema/",
    "chain": null,
    "x": [],
    "contact": [
@@ -2452,6 +2690,7 @@
    "name": "県民共済シネマホール",
    "region": "関東",
    "prefecture": "神奈川県",
+   "site": "https://www.kenminkyosai.or.jp/life/cinema/",
    "chain": null,
    "x": [
     "https://x.com/_kenminkyosai"
@@ -2463,6 +2702,7 @@
    "name": "T・ジョイ横浜",
    "region": "関東",
    "prefecture": "神奈川県",
+   "site": "https://tjoy.jp/t-joy_yokohama",
    "chain": "T・ジョイ系（東映）",
    "x": [
     "https://x.com/TjoyYokohama"
@@ -2473,6 +2713,7 @@
    "name": "kino cinema 横浜みなとみらい",
    "region": "関東",
    "prefecture": "神奈川県",
+   "site": "https://kinocinema.jp/minatomirai/",
    "chain": "kino cinéma",
    "x": [
     "https://x.com/kinocinma1"
@@ -2485,6 +2726,7 @@
    "name": "横浜シネマリン",
    "region": "関東",
    "prefecture": "神奈川県",
+   "site": "https://cinemarine.co.jp/",
    "chain": null,
    "x": [
     "https://x.com/ycinemarine"
@@ -2497,6 +2739,7 @@
    "name": "シネマジャック/ベティ",
    "region": "関東",
    "prefecture": "神奈川県",
+   "site": "https://jackandbetty.net/",
    "chain": null,
    "x": [
     "https://x.com/cinemaJandB"
@@ -2507,6 +2750,7 @@
    "name": "シネプレックス平塚",
    "region": "関東",
    "prefecture": "神奈川県",
+   "site": "https://www.unitedcinemas.jp/hiratsuka/",
    "chain": "シネプレックス",
    "x": [],
    "contact": []
@@ -2515,6 +2759,7 @@
    "name": "イオンシネマ茅ヶ崎",
    "region": "関東",
    "prefecture": "神奈川県",
+   "site": "https://www.aeoncinema.com/cinema/chigasaki/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -2523,6 +2768,7 @@
    "name": "CINEMA AMIGO",
    "region": "関東",
    "prefecture": "神奈川県",
+   "site": "https://cinema-amigo.com/",
    "chain": null,
    "x": [
     "https://x.com/CINEMAAMIGO"
@@ -2534,6 +2780,7 @@
    "name": "シネコヤ",
    "region": "関東",
    "prefecture": "神奈川県",
+   "site": "https://cinekoya.com/",
    "chain": null,
    "x": [
     "https://x.com/cinekoya"
@@ -2546,6 +2793,7 @@
    "name": "鎌倉市川喜多映画記念館",
    "region": "関東",
    "prefecture": "神奈川県",
+   "site": "http://www.kamakura-kawakita.org/",
    "chain": null,
    "x": [],
    "contact": [
@@ -2556,6 +2804,7 @@
    "name": "109シネマズ港北",
    "region": "関東",
    "prefecture": "神奈川県",
+   "site": "https://109cinemas.net/kohoku/",
    "chain": "109シネマズ",
    "x": [],
    "contact": []
@@ -2564,6 +2813,7 @@
    "name": "あつぎのえいがかんkiki",
    "region": "関東",
    "prefecture": "神奈川県",
+   "site": "https://atsuginoeigakan-kiki.com/",
    "chain": null,
    "x": [
     "https://x.com/atsuginoeigakan"
@@ -2577,6 +2827,7 @@
    "name": "川崎市アートセンター アルテリオ映像館",
    "region": "関東",
    "prefecture": "神奈川県",
+   "site": "https://kawasaki-ac.jp/",
    "chain": null,
    "x": [
     "https://x.com/kaccinema"
@@ -2589,6 +2840,7 @@
    "name": "イオンシネマ新潟亀田インター",
    "region": "甲信越",
    "prefecture": "新潟県",
+   "site": "https://www.aeoncinema.com/cinema/niigatakameda/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -2597,6 +2849,7 @@
    "name": "イオンシネマ新潟西",
    "region": "甲信越",
    "prefecture": "新潟県",
+   "site": "https://www.aeoncinema.com/cinema/niigata/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -2605,6 +2858,7 @@
    "name": "ユナイテッド・シネマ新潟",
    "region": "甲信越",
    "prefecture": "新潟県",
+   "site": "https://www.unitedcinemas.jp/niigata/",
    "chain": "ユナイテッド・シネマ",
    "x": [],
    "contact": []
@@ -2613,6 +2867,7 @@
    "name": "イオンシネマ県央",
    "region": "甲信越",
    "prefecture": "新潟県",
+   "site": "https://www.aeoncinema.com/cinema/kenoh/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -2621,6 +2876,7 @@
    "name": "JMAX THEATER上越",
    "region": "甲信越",
    "prefecture": "新潟県",
+   "site": "https://www.j-max.jp/joetsu/",
    "chain": "JMAX THEATER",
    "x": [],
    "contact": [],
@@ -2630,6 +2886,7 @@
    "name": "T・ジョイ長岡",
    "region": "甲信越",
    "prefecture": "新潟県",
+   "site": "https://tjoy.jp/t-joy_nagaoka",
    "chain": "T・ジョイ系（東映）",
    "x": [],
    "contact": []
@@ -2638,6 +2895,7 @@
    "name": "T・ジョイ新潟万代",
    "region": "甲信越",
    "prefecture": "新潟県",
+   "site": "https://tjoy.jp/t-joy_niigatabandai",
    "chain": "T・ジョイ系（東映）",
    "x": [],
    "contact": []
@@ -2646,6 +2904,7 @@
    "name": "新潟・市民映画館シネ・ウインド",
    "region": "甲信越",
    "prefecture": "新潟県",
+   "site": "https://www.cinewind.com/",
    "chain": null,
    "x": [
     "https://x.com/cine_wind"
@@ -2660,6 +2919,7 @@
    "name": "高田世界館",
    "region": "甲信越",
    "prefecture": "新潟県",
+   "site": "https://takadasekaikan.com/",
    "chain": null,
    "x": [
     "https://x.com/takadasekaikan"
@@ -2674,6 +2934,7 @@
    "name": "TOHOシネマズ甲府",
    "region": "甲信越",
    "prefecture": "山梨県",
+   "site": "https://www.tohotheater.jp/net/schedule/067/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -2682,6 +2943,7 @@
    "name": "シアターセントラルBe館",
    "region": "甲信越",
    "prefecture": "山梨県",
+   "site": "https://www.kofu-central.co.jp/",
    "chain": null,
    "x": [
     "https://x.com/kofu_centralBe"
@@ -2693,6 +2955,7 @@
    "name": "塩山シネマ",
    "region": "甲信越",
    "prefecture": "山梨県",
+   "site": "https://r.goope.jp/shinema4o5/",
    "chain": null,
    "x": [],
    "contact": [],
@@ -2702,6 +2965,7 @@
    "name": "長野グランドシネマズ",
    "region": "甲信越",
    "prefecture": "長野県",
+   "site": "https://grandcinemas.jp/",
    "chain": null,
    "x": [
     "https://x.com/n_grandcinemas"
@@ -2713,6 +2977,7 @@
    "name": "イオンシネマ松本",
    "region": "甲信越",
    "prefecture": "長野県",
+   "site": "https://www.aeoncinema.com/cinema/matsumoto/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -2721,6 +2986,7 @@
    "name": "松本シネマライツ",
    "region": "甲信越",
    "prefecture": "長野県",
+   "site": "http://cinema-lights8.com/",
    "chain": null,
    "x": [],
    "contact": [],
@@ -2730,6 +2996,7 @@
    "name": "イオンシネマ須坂",
    "region": "甲信越",
    "prefecture": "長野県",
+   "site": "https://www.aeoncinema.com/cinema/suzaka/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -2738,6 +3005,7 @@
    "name": "TOHOシネマズ上田",
    "region": "甲信越",
    "prefecture": "長野県",
+   "site": "https://www.tohotheater.jp/net/schedule/068/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -2746,6 +3014,7 @@
    "name": "上田映劇",
    "region": "甲信越",
    "prefecture": "長野県",
+   "site": "https://www.uedaeigeki.com/",
    "chain": null,
    "x": [
     "https://x.com/uedaeigeki"
@@ -2759,6 +3028,7 @@
    "name": "長野千石劇場",
    "region": "甲信越",
    "prefecture": "長野県",
+   "site": "http://www.sengokugekijyou.com/",
    "chain": null,
    "x": [
     "https://x.com/sengokugekijyou"
@@ -2772,6 +3042,7 @@
    "name": "長野相生座・ロキシー",
    "region": "甲信越",
    "prefecture": "長野県",
+   "site": "http://www.naganoaioiza.com/",
    "chain": null,
    "x": [
     "https://x.com/aioiza_roxy"
@@ -2786,6 +3057,7 @@
    "name": "センゲキシネマズ",
    "region": "甲信越",
    "prefecture": "長野県",
+   "site": "http://www.sengeki.co.jp/",
    "chain": null,
    "x": [
     "https://x.com/sengeki_owl"
@@ -2797,6 +3069,7 @@
    "name": "伊那旭座",
    "region": "甲信越",
    "prefecture": "長野県",
+   "site": "https://asahiza.jpn.org/",
    "chain": null,
    "x": [],
    "contact": [
@@ -2808,6 +3081,7 @@
    "name": "岡谷スカラ座",
    "region": "甲信越",
    "prefecture": "長野県",
+   "site": "https://userweb.alles.or.jp/scalaza/",
    "chain": null,
    "x": [
     "https://x.com/okayascalaza"
@@ -2821,6 +3095,7 @@
    "name": "新星劇場（茅野）",
    "region": "甲信越",
    "prefecture": "長野県",
+   "site": "https://www.shinsei-gekijou.com/",
    "chain": null,
    "x": [],
    "contact": [
@@ -2833,6 +3108,7 @@
    "name": "飯田トキワ劇場",
    "region": "甲信越",
    "prefecture": "長野県",
+   "site": "https://tokiwa-movie.com/",
    "chain": null,
    "x": [
     "https://x.com/tokiwa_cinema2"
@@ -2844,6 +3120,7 @@
    "name": "東座（塩尻）",
    "region": "甲信越",
    "prefecture": "長野県",
+   "site": "http://www.fromeastcinema.com",
    "chain": null,
    "x": [],
    "contact": [
@@ -2855,6 +3132,7 @@
    "name": "アイシティシネマ",
    "region": "甲信越",
    "prefecture": "長野県",
+   "site": "https://www.inouedp.co.jp/icitycinema/",
    "chain": null,
    "x": [],
    "contact": [],
@@ -2864,6 +3142,7 @@
    "name": "JMAX THEATERとやま",
    "region": "北陸",
    "prefecture": "富山県",
+   "site": "https://www.j-max.jp/toyama/",
    "chain": "JMAX THEATER",
    "x": [
     "https://x.com/J_Maxtoyama"
@@ -2875,6 +3154,7 @@
    "name": "TOHOシネマズファボーレ富山",
    "region": "北陸",
    "prefecture": "富山県",
+   "site": "https://www.tohotheater.jp/net/schedule/053/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -2883,6 +3163,7 @@
    "name": "TOHOシネマズ高岡",
    "region": "北陸",
    "prefecture": "富山県",
+   "site": "https://www.tohotheater.jp/net/schedule/054/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -2891,6 +3172,7 @@
    "name": "ほとり座",
    "region": "北陸",
    "prefecture": "富山県",
+   "site": "https://hotori.jp/",
    "chain": null,
    "x": [
     "https://x.com/hotori_space"
@@ -2905,6 +3187,7 @@
    "name": "イオンシネマとなみ",
    "region": "北陸",
    "prefecture": "富山県",
+   "site": "https://www.aeoncinema.com/cinema/tonami/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -2913,6 +3196,7 @@
    "name": "御旅屋座",
    "region": "北陸",
    "prefecture": "富山県",
+   "site": "https://otayatomos.jp/otayaza/",
    "chain": null,
    "x": [
     "https://x.com/otaya_za"
@@ -2924,6 +3208,7 @@
    "name": "イオンシネマ金沢",
    "region": "北陸",
    "prefecture": "石川県",
+   "site": "https://www.aeoncinema.com/cinema/kanazawa/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -2932,6 +3217,7 @@
    "name": "イオンシネマ金沢フォーラス",
    "region": "北陸",
    "prefecture": "石川県",
+   "site": "https://www.aeoncinema.com/cinema/kanazawaforus/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -2940,6 +3226,7 @@
    "name": "イオンシネマ白山",
    "region": "北陸",
    "prefecture": "石川県",
+   "site": "https://www.aeoncinema.com/cinema/hakusan/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -2948,6 +3235,7 @@
    "name": "金沢コロナシネマワールド",
    "region": "北陸",
    "prefecture": "石川県",
+   "site": "https://cinema.korona.co.jp/theaters/knz/",
    "chain": "コロナシネマワールド",
    "x": [],
    "contact": []
@@ -2956,6 +3244,7 @@
    "name": "ユナイテッド・シネマ金沢",
    "region": "北陸",
    "prefecture": "石川県",
+   "site": "https://www.unitedcinemas.jp/kanazawa/",
    "chain": "ユナイテッド・シネマ",
    "x": [],
    "contact": []
@@ -2964,6 +3253,7 @@
    "name": "イオンシネマ新小松",
    "region": "北陸",
    "prefecture": "石川県",
+   "site": "https://www.aeoncinema.com/cinema/shinkomatsu/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -2972,6 +3262,7 @@
    "name": "シネマサンシャインかほく",
    "region": "北陸",
    "prefecture": "石川県",
+   "site": "https://www.cinemasunshine.co.jp/theater/kahoku/",
    "chain": "シネマサンシャイン",
    "x": [
     "https://x.com/cs_kahoku"
@@ -2982,6 +3273,7 @@
    "name": "シネモンド",
    "region": "北陸",
    "prefecture": "石川県",
+   "site": "https://cine-monde.jimdofree.com/",
    "chain": null,
    "x": [
     "https://x.com/cinemondestaff"
@@ -2995,6 +3287,7 @@
    "name": "福井コロナシネマワールド",
    "region": "北陸",
    "prefecture": "福井県",
+   "site": "https://cinema.korona.co.jp/theaters/fuk/",
    "chain": "コロナシネマワールド",
    "x": [],
    "contact": []
@@ -3003,6 +3296,7 @@
    "name": "メトロ劇場",
    "region": "北陸",
    "prefecture": "福井県",
+   "site": "https://fukuimetro.jp/",
    "chain": null,
    "x": [
     "https://x.com/FukuiMetro"
@@ -3016,6 +3310,7 @@
    "name": "鯖江アレックスシネマ",
    "region": "北陸",
    "prefecture": "福井県",
+   "site": "https://alex-cinemas.com/sabae/",
    "chain": "アレックスシネマ",
    "x": [],
    "contact": []
@@ -3024,6 +3319,7 @@
    "name": "テアトルサンク",
    "region": "北陸",
    "prefecture": "福井県",
+   "site": "https://www.theatrecinq.jp/",
    "chain": null,
    "x": [],
    "contact": [],
@@ -3033,6 +3329,7 @@
    "name": "敦賀アレックスシネマ",
    "region": "北陸",
    "prefecture": "福井県",
+   "site": "https://alex-cinemas.com/turuga/",
    "chain": "アレックスシネマ",
    "x": [
     "https://x.com/alexcinemas_t"
@@ -3044,6 +3341,7 @@
    "name": "TOHOシネマズ岐阜",
    "region": "東海",
    "prefecture": "岐阜県",
+   "site": "https://www.tohotheater.jp/net/schedule/020/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -3052,6 +3350,7 @@
    "name": "イオンシネマ各務原",
    "region": "東海",
    "prefecture": "岐阜県",
+   "site": "https://www.aeoncinema.com/cinema/kakamigahara/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -3060,6 +3359,7 @@
    "name": "大垣コロナシネマワールド",
    "region": "東海",
    "prefecture": "岐阜県",
+   "site": "https://cinema.korona.co.jp/theaters/ogk/",
    "chain": "コロナシネマワールド",
    "x": [],
    "contact": []
@@ -3068,6 +3368,7 @@
    "name": "TOHOシネマズモレラ岐阜",
    "region": "東海",
    "prefecture": "岐阜県",
+   "site": "https://www.tohotheater.jp/net/schedule/030/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -3076,6 +3377,7 @@
    "name": "ロイヤル劇場",
    "region": "東海",
    "prefecture": "岐阜県",
+   "site": "https://tochiko.co.jp/royal.html",
    "chain": null,
    "x": [
     "https://x.com/gifuroyal"
@@ -3089,6 +3391,7 @@
    "name": "CINEX",
    "region": "東海",
    "prefecture": "岐阜県",
+   "site": "https://www.tochiko.co.jp/",
    "chain": null,
    "x": [],
    "contact": [
@@ -3100,6 +3403,7 @@
    "name": "イオンシネマ土岐",
    "region": "東海",
    "prefecture": "岐阜県",
+   "site": "https://www.aeoncinema.com/cinema/toki/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -3108,6 +3412,7 @@
    "name": "関シネックス マーゴ",
    "region": "東海",
    "prefecture": "岐阜県",
+   "site": "https://cinex.jp/",
    "chain": null,
    "x": [],
    "contact": [
@@ -3119,6 +3424,7 @@
    "name": "静岡東宝会館",
    "region": "東海",
    "prefecture": "静岡県",
+   "site": "https://www.cine-7.com/",
    "chain": null,
    "x": [
     "https://x.com/tohokaikan"
@@ -3132,6 +3438,7 @@
    "name": "MOVIX清水",
    "region": "東海",
    "prefecture": "静岡県",
+   "site": "https://www.smt-cinema.com/site/shimizu/",
    "chain": "松竹マルチプレックスシアターズ（SMT）",
    "x": [],
    "contact": []
@@ -3140,6 +3447,7 @@
    "name": "TOHOシネマズサンストリート浜北",
    "region": "東海",
    "prefecture": "静岡県",
+   "site": "https://www.tohotheater.jp/net/schedule/039/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -3148,6 +3456,7 @@
    "name": "TOHOシネマズ浜松",
    "region": "東海",
    "prefecture": "静岡県",
+   "site": "https://www.tohotheater.jp/net/schedule/004/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -3156,6 +3465,7 @@
    "name": "シネプラザサントムーン",
    "region": "東海",
    "prefecture": "静岡県",
+   "site": "https://www.cineplaza.net/",
    "chain": null,
    "x": [
     "https://x.com/cineplazastm"
@@ -3169,6 +3479,7 @@
    "name": "TOHOシネマズららぽーと磐田",
    "region": "東海",
    "prefecture": "静岡県",
+   "site": "https://www.tohotheater.jp/net/schedule/065/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -3177,6 +3488,7 @@
    "name": "藤枝シネ・プレーゴ",
    "region": "東海",
    "prefecture": "静岡県",
+   "site": "https://www.cineprego.jp/index.html",
    "chain": null,
    "x": [
     "https://x.com/fujieda_cinepre"
@@ -3190,6 +3502,7 @@
    "name": "シネシティ ザート",
    "region": "東海",
    "prefecture": "静岡県",
+   "site": "https://www.zart.jp/",
    "chain": null,
    "x": [
     "https://x.com/cinecity_zart"
@@ -3203,6 +3516,7 @@
    "name": "静岡シネギャラリー",
    "region": "東海",
    "prefecture": "静岡県",
+   "site": "https://www.cine-gallery.jp/",
    "chain": null,
    "x": [
     "https://x.com/Sarnathhall"
@@ -3216,6 +3530,7 @@
    "name": "シネマイーラ",
    "region": "東海",
    "prefecture": "静岡県",
+   "site": "http://www.cinemae-ra.jp/",
    "chain": null,
    "x": [
     "https://x.com/cinemae_ra"
@@ -3229,6 +3544,7 @@
    "name": "シネマサンシャインららぽーと沼津",
    "region": "東海",
    "prefecture": "静岡県",
+   "site": "https://www.cinemasunshine.co.jp/theater/lalaportnumazu/",
    "chain": "シネマサンシャイン",
    "x": [
     "https://x.com/cs_lalaponumazu"
@@ -3239,6 +3555,7 @@
    "name": "イオンシネマ富士宮",
    "region": "東海",
    "prefecture": "静岡県",
+   "site": "https://www.aeoncinema.com/cinema/fujinomiya/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -3247,6 +3564,7 @@
    "name": "ジョイランドシネマみしま",
    "region": "東海",
    "prefecture": "静岡県",
+   "site": "https://www.joyland.jp/contents/cinema/",
    "chain": null,
    "x": [
     "https://x.com/joy_c_mishima"
@@ -3260,6 +3578,7 @@
    "name": "109シネマズ名古屋",
    "region": "東海",
    "prefecture": "愛知県",
+   "site": "https://109cinemas.net/nagoya/",
    "chain": "109シネマズ",
    "x": [],
    "contact": []
@@ -3268,6 +3587,7 @@
    "name": "TOHOシネマズ名古屋栄",
    "region": "東海",
    "prefecture": "愛知県",
+   "site": "https://www.tohotheater.jp/net/schedule/091/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -3276,6 +3596,7 @@
    "name": "ミッドランドスクエア シネマ2",
    "region": "東海",
    "prefecture": "愛知県",
+   "site": "https://www.midland-sq-cinema.jp/top",
    "chain": "ミッドランドシネマ（中日本興業）",
    "x": [],
    "contact": []
@@ -3284,6 +3605,7 @@
    "name": "ミッドランドスクエア シネマ",
    "region": "東海",
    "prefecture": "愛知県",
+   "site": "https://www.midland-sq-cinema.jp/top",
    "chain": "ミッドランドシネマ（中日本興業）",
    "x": [],
    "contact": []
@@ -3292,6 +3614,7 @@
    "name": "イオンシネマ岡崎",
    "region": "東海",
    "prefecture": "愛知県",
+   "site": "https://www.aeoncinema.com/cinema/okazaki/index.html",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -3300,6 +3623,7 @@
    "name": "イオンシネマ常滑",
    "region": "東海",
    "prefecture": "愛知県",
+   "site": "https://www.aeoncinema.com/cinema/tokoname/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -3308,6 +3632,7 @@
    "name": "イオンシネマ豊田 KiTARA",
    "region": "東海",
    "prefecture": "愛知県",
+   "site": "https://www.aeoncinema.com/cinema/toyota/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -3316,6 +3641,7 @@
    "name": "MOVIX三好",
    "region": "東海",
    "prefecture": "愛知県",
+   "site": "https://www.smt-cinema.com/site/miyoshi/",
    "chain": "松竹マルチプレックスシアターズ（SMT）",
    "x": [],
    "contact": []
@@ -3324,6 +3650,7 @@
    "name": "ユナイテッド・シネマ岡崎",
    "region": "東海",
    "prefecture": "愛知県",
+   "site": "https://www.unitedcinemas.jp/okazaki/",
    "chain": "ユナイテッド・シネマ",
    "x": [],
    "contact": []
@@ -3332,6 +3659,7 @@
    "name": "イオンシネマ豊川",
    "region": "東海",
    "prefecture": "愛知県",
+   "site": "https://www.aeoncinema.com/cinema/toyokawa/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -3340,6 +3668,7 @@
    "name": "豊川コロナシネマワールド",
    "region": "東海",
    "prefecture": "愛知県",
+   "site": "https://cinema.korona.co.jp/theaters/tok/",
    "chain": "コロナシネマワールド",
    "x": [],
    "contact": []
@@ -3348,6 +3677,7 @@
    "name": "ユナイテッド・シネマ豊橋18",
    "region": "東海",
    "prefecture": "愛知県",
+   "site": "https://www.unitedcinemas.jp/toyohashi/",
    "chain": "ユナイテッド・シネマ",
    "x": [],
    "contact": []
@@ -3356,6 +3686,7 @@
    "name": "センチュリーシネマ",
    "region": "東海",
    "prefecture": "愛知県",
+   "site": "https://eiga.starcat.co.jp/theater/century/",
    "chain": null,
    "x": [
     "https://x.com/fusimimillionza"
@@ -3369,6 +3700,7 @@
    "name": "TOHOシネマズ木曽川",
    "region": "東海",
    "prefecture": "愛知県",
+   "site": "https://www.tohotheater.jp/net/schedule/016/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -3377,6 +3709,7 @@
    "name": "TOHOシネマズ津島",
    "region": "東海",
    "prefecture": "愛知県",
+   "site": "https://www.tohotheater.jp/net/schedule/026/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -3385,6 +3718,7 @@
    "name": "ユナイテッド・シネマ稲沢",
    "region": "東海",
    "prefecture": "愛知県",
+   "site": "https://www.unitedcinemas.jp/inazawa/",
    "chain": "ユナイテッド・シネマ",
    "x": [],
    "contact": []
@@ -3393,6 +3727,7 @@
    "name": "TOHOシネマズ東浦",
    "region": "東海",
    "prefecture": "愛知県",
+   "site": "https://www.tohotheater.jp/net/schedule/021/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -3401,6 +3736,7 @@
    "name": "ユナイテッド・シネマ阿久比",
    "region": "東海",
    "prefecture": "愛知県",
+   "site": "https://www.unitedcinemas.jp/agui/",
    "chain": "ユナイテッド・シネマ",
    "x": [],
    "contact": []
@@ -3409,6 +3745,7 @@
    "name": "小牧コロナシネマワールド",
    "region": "東海",
    "prefecture": "愛知県",
+   "site": "https://cinema.korona.co.jp/theaters/kom/",
    "chain": "コロナシネマワールド",
    "x": [],
    "contact": []
@@ -3417,6 +3754,7 @@
    "name": "ミッドランドシネマ名古屋空港",
    "region": "東海",
    "prefecture": "愛知県",
+   "site": "https://www.midland-cinema.jp/top",
    "chain": "ミッドランドシネマ（中日本興業）",
    "x": [],
    "contact": []
@@ -3425,6 +3763,7 @@
    "name": "イオンシネマ大高",
    "region": "東海",
    "prefecture": "愛知県",
+   "site": "https://www.aeoncinema.com/cinema/oodaka/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -3433,6 +3772,7 @@
    "name": "イオンシネマ長久手",
    "region": "東海",
    "prefecture": "愛知県",
+   "site": "https://www.aeoncinema.com/cinema/nagakute/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -3441,6 +3781,7 @@
    "name": "イオンシネマ名古屋茶屋",
    "region": "東海",
    "prefecture": "愛知県",
+   "site": "https://www.aeoncinema.com/cinema/nagoyachaya/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -3449,6 +3790,7 @@
    "name": "イオンシネマ ワンダー",
    "region": "東海",
    "prefecture": "愛知県",
+   "site": "https://www.aeoncinema.com/cinema/wonder/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -3457,6 +3799,7 @@
    "name": "TOHOシネマズ赤池",
    "region": "東海",
    "prefecture": "愛知県",
+   "site": "https://www.tohotheater.jp/net/schedule/079/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -3465,6 +3808,7 @@
    "name": "中川コロナシネマワールド",
    "region": "東海",
    "prefecture": "愛知県",
+   "site": "https://cinema.korona.co.jp/theaters/nak/",
    "chain": "コロナシネマワールド",
    "x": [],
    "contact": []
@@ -3473,6 +3817,7 @@
    "name": "ららぽーと安城コロナシネマワールド",
    "region": "東海",
    "prefecture": "愛知県",
+   "site": "https://cinema.korona.co.jp/theaters/laa/",
    "chain": "コロナシネマワールド",
    "x": [],
    "contact": []
@@ -3481,6 +3826,7 @@
    "name": "シネマスコーレ",
    "region": "東海",
    "prefecture": "愛知県",
+   "site": "http://www.cinemaskhole.co.jp/",
    "chain": null,
    "x": [
     "https://x.com/cinemaskhole"
@@ -3495,6 +3841,7 @@
    "name": "伏見ミリオン座",
    "region": "東海",
    "prefecture": "愛知県",
+   "site": "https://eiga.starcat.co.jp/theater/million/",
    "chain": null,
    "x": [
     "https://x.com/fusimimillionza"
@@ -3508,6 +3855,7 @@
    "name": "三越映画劇場",
    "region": "東海",
    "prefecture": "愛知県",
+   "site": "https://www.mitsukoshi.mistore.jp/hoshigaoka/shops/experience/theater.html",
    "chain": null,
    "x": [],
    "contact": [
@@ -3519,6 +3867,7 @@
    "name": "安城コロナシネマワールド",
    "region": "東海",
    "prefecture": "愛知県",
+   "site": "https://cinema.korona.co.jp/theaters/anj",
    "chain": "コロナシネマワールド",
    "x": [],
    "contact": []
@@ -3527,6 +3876,7 @@
    "name": "ナゴヤキネマ・ノイ",
    "region": "東海",
    "prefecture": "愛知県",
+   "site": "https://nk-neu.com/",
    "chain": null,
    "x": [
     "https://x.com/nkn_2024"
@@ -3540,6 +3890,7 @@
    "name": "イオンシネマ津南",
    "region": "東海",
    "prefecture": "三重県",
+   "site": "https://www.aeoncinema.com/cinema/tsuminami/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -3548,6 +3899,7 @@
    "name": "109シネマズ四日市",
    "region": "東海",
    "prefecture": "三重県",
+   "site": "https://109cinemas.net/yokkaichi/",
    "chain": "109シネマズ",
    "x": [],
    "contact": []
@@ -3556,6 +3908,7 @@
    "name": "イオンシネマ桑名",
    "region": "東海",
    "prefecture": "三重県",
+   "site": "https://www.aeoncinema.com/cinema/kuwana/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -3564,6 +3917,7 @@
    "name": "イオンシネマ鈴鹿",
    "region": "東海",
    "prefecture": "三重県",
+   "site": "https://www.aeoncinema.com/cinema/suzuka/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -3572,6 +3926,7 @@
    "name": "イオンシネマ東員",
    "region": "東海",
    "prefecture": "三重県",
+   "site": "https://www.aeoncinema.com/cinema/toin/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -3580,6 +3935,7 @@
    "name": "伊勢進富座本館",
    "region": "東海",
    "prefecture": "三重県",
+   "site": "https://shintomiza.whitesnow.jp/",
    "chain": null,
    "x": [
     "https://x.com/ise_shintomiza"
@@ -3593,6 +3949,7 @@
    "name": "109シネマズ明和",
    "region": "東海",
    "prefecture": "三重県",
+   "site": "https://109cinemas.net/meiwa/",
    "chain": "109シネマズ",
    "x": [],
    "contact": []
@@ -3601,6 +3958,7 @@
    "name": "イオンシネマ近江八幡",
    "region": "関西",
    "prefecture": "滋賀県",
+   "site": "https://www.aeoncinema.com/cinema/oumihachiman/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -3609,6 +3967,7 @@
    "name": "イオンシネマ草津",
    "region": "関西",
    "prefecture": "滋賀県",
+   "site": "https://www.aeoncinema.com/cinema/kusatsu/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -3617,6 +3976,7 @@
    "name": "ユナイテッド・シネマ大津",
    "region": "関西",
    "prefecture": "滋賀県",
+   "site": "https://www.unitedcinemas.jp/otsu/",
    "chain": "ユナイテッド・シネマ",
    "x": [],
    "contact": []
@@ -3625,6 +3985,7 @@
    "name": "水口アレックスシネマ",
    "region": "関西",
    "prefecture": "滋賀県",
+   "site": "https://alex-cinemas.com/minakuti/",
    "chain": "アレックスシネマ",
    "x": [],
    "contact": []
@@ -3633,6 +3994,7 @@
    "name": "彦根ビバシティシネマ",
    "region": "関西",
    "prefecture": "滋賀県",
+   "site": "https://www.vivacitycinema.co.jp/",
    "chain": null,
    "x": [],
    "contact": [
@@ -3644,6 +4006,7 @@
    "name": "T・ジョイ京都",
    "region": "関西",
    "prefecture": "京都府",
+   "site": "https://tjoy.jp/t-joy_kyoto",
    "chain": "T・ジョイ系（東映）",
    "x": [],
    "contact": []
@@ -3652,6 +4015,7 @@
    "name": "TOHOシネマズ二条",
    "region": "関西",
    "prefecture": "京都府",
+   "site": "https://www.tohotheater.jp/net/schedule/023/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -3660,6 +4024,7 @@
    "name": "MOVIX京都",
    "region": "関西",
    "prefecture": "京都府",
+   "site": "https://www.smt-cinema.com/site/kyoto/",
    "chain": "松竹マルチプレックスシアターズ（SMT）",
    "x": [],
    "contact": []
@@ -3668,6 +4033,7 @@
    "name": "イオンシネマ京都桂川",
    "region": "関西",
    "prefecture": "京都府",
+   "site": "https://www.aeoncinema.com/cinema/katsuragawa/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -3676,6 +4042,7 @@
    "name": "イオンシネマ久御山",
    "region": "関西",
    "prefecture": "京都府",
+   "site": "https://www.aeoncinema.com/cinema/kumiyama/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -3684,6 +4051,7 @@
    "name": "イオンシネマ高の原",
    "region": "関西",
    "prefecture": "京都府",
+   "site": "https://www.aeoncinema.com/cinema/takanohara/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -3692,6 +4060,7 @@
    "name": "出町座",
    "region": "関西",
    "prefecture": "京都府",
+   "site": "https://demachiza.com/",
    "chain": null,
    "x": [
     "https://x.com/demachiza"
@@ -3705,6 +4074,7 @@
    "name": "京都シネマ",
    "region": "関西",
    "prefecture": "京都府",
+   "site": "https://www.kyotocinema.jp/",
    "chain": null,
    "x": [
     "https://x.com/kyotocinema"
@@ -3718,6 +4088,7 @@
    "name": "京都文化博物館映像ホール",
    "region": "関西",
    "prefecture": "京都府",
+   "site": "https://www.bunpaku.or.jp/exhi_film_post/",
    "chain": null,
    "x": [
     "https://x.com/kyoto_bunpaku"
@@ -3731,6 +4102,7 @@
    "name": "アップリンク京都",
    "region": "関西",
    "prefecture": "京都府",
+   "site": "https://kyoto.uplink.co.jp/",
    "chain": "アップリンク",
    "x": [],
    "contact": [],
@@ -3740,6 +4112,7 @@
    "name": "福知山シネマ",
    "region": "関西",
    "prefecture": "京都府",
+   "site": "https://fukuchiyama-cinema.com/",
    "chain": null,
    "x": [
     "https://x.com/Fukuchinema"
@@ -3753,6 +4126,7 @@
    "name": "舞鶴八千代館",
    "region": "関西",
    "prefecture": "京都府",
+   "site": "https://maizuru-yachiyo.com/",
    "chain": null,
    "x": [
     "https://x.com/maizuruyachiyo"
@@ -3766,6 +4140,7 @@
    "name": "TOHOシネマズ梅田",
    "region": "関西",
    "prefecture": "大阪府",
+   "site": "https://www.tohotheater.jp/net/schedule/037/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -3774,6 +4149,7 @@
    "name": "TOHOシネマズなんば",
    "region": "関西",
    "prefecture": "大阪府",
+   "site": "https://www.tohotheater.jp/net/schedule/032/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -3782,6 +4158,7 @@
    "name": "なんばパークスシネマ",
    "region": "関西",
    "prefecture": "大阪府",
+   "site": "https://www.parkscinema.com/site/namba/",
    "chain": "近鉄系（近鉄興行）",
    "x": [],
    "contact": [
@@ -3793,6 +4170,7 @@
    "name": "TOHOシネマズ鳳",
    "region": "関西",
    "prefecture": "大阪府",
+   "site": "https://www.tohotheater.jp/net/schedule/045/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -3801,6 +4179,7 @@
    "name": "TOHOシネマズ泉北",
    "region": "関西",
    "prefecture": "大阪府",
+   "site": "https://www.tohotheater.jp/net/schedule/005/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -3809,6 +4188,7 @@
    "name": "イオンシネマりんくう泉南",
    "region": "関西",
    "prefecture": "大阪府",
+   "site": "https://www.aeoncinema.com/cinema/sennan/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -3817,6 +4197,7 @@
    "name": "ローソン・ユナイテッドシネマ岸和田",
    "region": "関西",
    "prefecture": "大阪府",
+   "site": "https://www.unitedcinemas.jp/kishiwada/",
    "chain": "ユナイテッド・シネマ",
    "x": [],
    "contact": []
@@ -3825,6 +4206,7 @@
    "name": "109シネマズ箕面",
    "region": "関西",
    "prefecture": "大阪府",
+   "site": "https://109cinemas.net/minoh/",
    "chain": "109シネマズ",
    "x": [],
    "contact": []
@@ -3833,6 +4215,7 @@
    "name": "イオンシネマ茨木",
    "region": "関西",
    "prefecture": "大阪府",
+   "site": "https://www.aeoncinema.com/cinema/ibaraki/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -3841,6 +4224,7 @@
    "name": "高槻アレックスシネマ",
    "region": "関西",
    "prefecture": "大阪府",
+   "site": "https://alex-cinemas.com/takatsuki/",
    "chain": "アレックスシネマ",
    "x": [],
    "contact": [
@@ -3851,6 +4235,7 @@
    "name": "イオンシネマ大日",
    "region": "関西",
    "prefecture": "大阪府",
+   "site": "https://www.aeoncinema.com/cinema/dainichi/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -3859,6 +4244,7 @@
    "name": "TOHOシネマズくずはモール",
    "region": "関西",
    "prefecture": "大阪府",
+   "site": "https://www.tohotheater.jp/net/schedule/072/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -3867,6 +4253,7 @@
    "name": "イオンシネマ四條畷",
    "region": "関西",
    "prefecture": "大阪府",
+   "site": "https://www.aeoncinema.com/cinema/shijonawate/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -3875,6 +4262,7 @@
    "name": "109シネマズ大阪エキスポシティ",
    "region": "関西",
    "prefecture": "大阪府",
+   "site": "https://109cinemas.net/osaka-expocity/",
    "chain": "109シネマズ",
    "x": [],
    "contact": []
@@ -3883,6 +4271,7 @@
    "name": "TOHOシネマズセブンパーク天美",
    "region": "関西",
    "prefecture": "大阪府",
+   "site": "https://www.tohotheater.jp/net/schedule/086/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -3891,6 +4280,7 @@
    "name": "TOHOシネマズららぽーと門真",
    "region": "関西",
    "prefecture": "大阪府",
+   "site": "https://www.tohotheater.jp/net/schedule/088/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -3899,6 +4289,7 @@
    "name": "MOVIX八尾",
    "region": "関西",
    "prefecture": "大阪府",
+   "site": "https://www.smt-cinema.com/site/yao/",
    "chain": "松竹マルチプレックスシアターズ（SMT）",
    "x": [],
    "contact": []
@@ -3907,6 +4298,7 @@
    "name": "大阪ステーションシティシネマ",
    "region": "関西",
    "prefecture": "大阪府",
+   "site": "https://www.osakastationcitycinema.com/sp/site/oscc/index.html",
    "chain": "近鉄系（近鉄興行）",
    "x": [],
    "contact": [
@@ -3918,6 +4310,7 @@
    "name": "扇町キネマ",
    "region": "関西",
    "prefecture": "大阪府",
+   "site": "https://omcube.jp/kinema/",
    "chain": null,
    "x": [
     "https://x.com/OgimachiKinema"
@@ -3931,6 +4324,7 @@
    "name": "T・ジョイ梅田",
    "region": "関西",
    "prefecture": "大阪府",
+   "site": "https://tjoy.jp/t-joy_umeda",
    "chain": "T・ジョイ系（東映）",
    "x": [
     "https://x.com/tjoy_umeda"
@@ -3941,6 +4335,7 @@
    "name": "テアトル梅田",
    "region": "関西",
    "prefecture": "大阪府",
+   "site": "https://ttcg.jp/ttcg_umeda/",
    "chain": "テアトルシネマグループ",
    "x": [],
    "contact": [
@@ -3951,6 +4346,7 @@
    "name": "大阪市立科学館",
    "region": "関西",
    "prefecture": "大阪府",
+   "site": "https://www.sci-museum.jp/",
    "chain": null,
    "x": [
     "https://x.com/osaka_kagakukan"
@@ -3964,6 +4360,7 @@
    "name": "TOHOシネマズなんば・別館",
    "region": "関西",
    "prefecture": "大阪府",
+   "site": "https://www.tohotheater.jp/net/schedule/032/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -3972,6 +4369,7 @@
    "name": "あべのアポロシネマ",
    "region": "関西",
    "prefecture": "大阪府",
+   "site": "https://apollocinema.kin-ei.co.jp/theaters/abeno/",
    "chain": "近鉄系（近鉄興行）",
    "x": [],
    "contact": [
@@ -3983,6 +4381,7 @@
    "name": "新世界東映",
    "region": "関西",
    "prefecture": "大阪府",
+   "site": "https://shinsekai-toei.com/",
    "chain": null,
    "x": [],
    "contact": [
@@ -3994,6 +4393,7 @@
    "name": "シネ・ヌーヴォ",
    "region": "関西",
    "prefecture": "大阪府",
+   "site": "http://www.cinenouveau.com/index.html",
    "chain": null,
    "x": [
     "https://x.com/_cinenouveau_"
@@ -4006,6 +4406,7 @@
    "name": "シアタス心斎橋",
    "region": "関西",
    "prefecture": "大阪府",
+   "site": "https://www.aeoncinema.com/cinema/shinsaibashi/",
    "chain": null,
    "x": [
     "https://x.com/ac_shinsaibashi"
@@ -4019,6 +4420,7 @@
    "name": "kino cinema心斎橋",
    "region": "関西",
    "prefecture": "大阪府",
+   "site": "https://kinocinema.jp/shinsaibashi/",
    "chain": "kino cinéma",
    "x": [],
    "contact": [
@@ -4029,6 +4431,7 @@
    "name": "第七藝術劇場",
    "region": "関西",
    "prefecture": "大阪府",
+   "site": "https://www.nanagei.com/",
    "chain": null,
    "x": [
     "https://x.com/7_gei"
@@ -4042,6 +4445,7 @@
    "name": "シアターセブン",
    "region": "関西",
    "prefecture": "大阪府",
+   "site": "https://theater-seven.com/",
    "chain": null,
    "x": [
     "https://x.com/juso_theater7"
@@ -4055,6 +4459,7 @@
    "name": "109シネマズHAT神戸",
    "region": "関西",
    "prefecture": "兵庫県",
+   "site": "https://109cinemas.net/hatkobe/",
    "chain": "109シネマズ",
    "x": [],
    "contact": []
@@ -4063,6 +4468,7 @@
    "name": "OSシネマズ神戸ハーバーランド",
    "region": "関西",
    "prefecture": "兵庫県",
+   "site": "https://www.oscinemas.net/cgi-bin/pc/site/det.cgi?tsc=21120",
    "chain": "OSシネマズ",
    "x": [],
    "contact": []
@@ -4071,6 +4477,7 @@
    "name": "イオンシネマ三田ウッディタウン",
    "region": "関西",
    "prefecture": "兵庫県",
+   "site": "https://www.aeoncinema.com/cinema/sanda/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -4079,6 +4486,7 @@
    "name": "TOHOシネマズ伊丹",
    "region": "関西",
    "prefecture": "兵庫県",
+   "site": "https://www.tohotheater.jp/net/schedule/038/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -4087,6 +4495,7 @@
    "name": "イオンシネマ明石",
    "region": "関西",
    "prefecture": "兵庫県",
+   "site": "https://www.aeoncinema.com/cinema/akashi/index.html",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -4095,6 +4504,7 @@
    "name": "イオンシネマ加古川",
    "region": "関西",
    "prefecture": "兵庫県",
+   "site": "https://www.aeoncinema.com/cinema/kakogawa/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -4103,6 +4513,7 @@
    "name": "TOHOシネマズ西宮OS",
    "region": "関西",
    "prefecture": "兵庫県",
+   "site": "https://www.tohotheater.jp/net/schedule/064/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -4111,6 +4522,7 @@
    "name": "MOVIXあまがさき",
    "region": "関西",
    "prefecture": "兵庫県",
+   "site": "https://www.smt-cinema.com/site/amagasaki/",
    "chain": "松竹マルチプレックスシアターズ（SMT）",
    "x": [],
    "contact": []
@@ -4119,6 +4531,7 @@
    "name": "OSシネマズミント神戸",
    "region": "関西",
    "prefecture": "兵庫県",
+   "site": "https://www.oscinemas.net/cgi-bin/pc/site/det.cgi?tsc=21080",
    "chain": "OSシネマズ",
    "x": [],
    "contact": []
@@ -4127,6 +4540,7 @@
    "name": "kino cinema神戸国際",
    "region": "関西",
    "prefecture": "兵庫県",
+   "site": "https://kinocinema.jp/kobekokusai/",
    "chain": "kino cinéma",
    "x": [],
    "contact": []
@@ -4135,6 +4549,7 @@
    "name": "シネ・リーブル神戸",
    "region": "関西",
    "prefecture": "兵庫県",
+   "site": "https://ttcg.jp/cinelibre_kobe/",
    "chain": null,
    "x": [
     "https://x.com/cinelibrekoube"
@@ -4148,6 +4563,7 @@
    "name": "パルシネマしんこうえん",
    "region": "関西",
    "prefecture": "兵庫県",
+   "site": "https://www.palcinema.net/",
    "chain": null,
    "x": [
     "https://x.com/palcinema"
@@ -4161,6 +4577,7 @@
    "name": "新開地アートひろば",
    "region": "関西",
    "prefecture": "兵庫県",
+   "site": "https://s-ah.jp/",
    "chain": null,
    "x": [],
    "contact": [
@@ -4172,6 +4589,7 @@
    "name": "神戸元町映画館",
    "region": "関西",
    "prefecture": "兵庫県",
+   "site": "https://www.motoei.com/",
    "chain": null,
    "x": [
     "https://x.com/moto_ei"
@@ -4185,6 +4603,7 @@
    "name": "Cinema KOBE",
    "region": "関西",
    "prefecture": "兵庫県",
+   "site": "https://cinemakobe.jimdofree.com/",
    "chain": null,
    "x": [
     "https://x.com/CinemaKOBE"
@@ -4198,6 +4617,7 @@
    "name": "アースシネマズ姫路",
    "region": "関西",
    "prefecture": "兵庫県",
+   "site": "https://earthcinemas.co.jp/",
    "chain": null,
    "x": [
     "https://x.com/earthcinemas_hi"
@@ -4211,6 +4631,7 @@
    "name": "シネ・ピピア",
    "region": "関西",
    "prefecture": "兵庫県",
+   "site": "http://cinepipia.com/",
    "chain": null,
    "x": [
     "https://x.com/cinepipia1"
@@ -4224,6 +4645,7 @@
    "name": "カナートホール",
    "region": "関西",
    "prefecture": "兵庫県",
+   "site": "https://h2o-scdev.co.jp/SC/nishikobe/hall/index.html",
    "chain": null,
    "x": [],
    "contact": [
@@ -4235,6 +4657,7 @@
    "name": "塚口サンサン劇場",
    "region": "関西",
    "prefecture": "兵庫県",
+   "site": "https://www.crents-ve.co.jp/",
    "chain": null,
    "x": [
     "https://x.com/sunsuntheater"
@@ -4248,6 +4671,7 @@
    "name": "プラット赤穂シネマ",
    "region": "関西",
    "prefecture": "兵庫県",
+   "site": "https://www.plat-ako.com/shop/plat/",
    "chain": null,
    "x": [],
    "contact": [
@@ -4259,6 +4683,7 @@
    "name": "豊岡劇場",
    "region": "関西",
    "prefecture": "兵庫県",
+   "site": "https://toyogeki.jp/",
    "chain": null,
    "x": [
     "https://x.com/toyogeki"
@@ -4271,6 +4696,7 @@
    "name": "TOHOシネマズ橿原",
    "region": "関西",
    "prefecture": "奈良県",
+   "site": "https://www.tohotheater.jp/net/schedule/013/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -4279,6 +4705,7 @@
    "name": "ユナイテッド・シネマ橿原",
    "region": "関西",
    "prefecture": "奈良県",
+   "site": "https://www.unitedcinemas.jp/kashihara/",
    "chain": "ユナイテッド・シネマ",
    "x": [],
    "contact": []
@@ -4287,6 +4714,7 @@
    "name": "シネマサンシャイン大和郡山",
    "region": "関西",
    "prefecture": "奈良県",
+   "site": "https://www.cinemasunshine.co.jp/theater/yamatokoriyama/",
    "chain": "シネマサンシャイン",
    "x": [
     "https://x.com/sunshine_imax"
@@ -4297,6 +4725,7 @@
    "name": "イオンシネマ和歌山",
    "region": "関西",
    "prefecture": "和歌山県",
+   "site": "https://www.aeoncinema.com/cinema/wakayama/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -4305,6 +4734,7 @@
    "name": "ジストシネマ和歌山",
    "region": "関西",
    "prefecture": "和歌山県",
+   "site": "https://xystcinema.com/theater_wakayama/",
    "chain": "ジストシネマ",
    "x": [],
    "contact": []
@@ -4313,6 +4743,7 @@
    "name": "ジストシネマ南紀",
    "region": "関西",
    "prefecture": "和歌山県",
+   "site": "https://xystcinema.com/theater_nanki/",
    "chain": "ジストシネマ",
    "x": [],
    "contact": []
@@ -4321,6 +4752,7 @@
    "name": "ジストシネマ御坊",
    "region": "関西",
    "prefecture": "和歌山県",
+   "site": "https://xystcinema.com/theater_gobou/",
    "chain": "ジストシネマ",
    "x": [],
    "contact": []
@@ -4329,6 +4761,7 @@
    "name": "ジストシネマ田辺",
    "region": "関西",
    "prefecture": "和歌山県",
+   "site": "https://xystcinema.com/theater_tanabe/",
    "chain": "ジストシネマ",
    "x": [],
    "contact": []
@@ -4337,6 +4770,7 @@
    "name": "MOVIX日吉津",
    "region": "中国",
    "prefecture": "鳥取県",
+   "site": "https://www.smt-cinema.com/site/hiezu/",
    "chain": "松竹マルチプレックスシアターズ（SMT）",
    "x": [],
    "contact": []
@@ -4345,6 +4779,7 @@
    "name": "倉吉パープルタウン シネマエポック1・2・3",
    "region": "中国",
    "prefecture": "鳥取県",
+   "site": "https://www.purpletown.com/cinema",
    "chain": null,
    "x": [
     "https://x.com/KurayoshiCinema"
@@ -4358,6 +4793,7 @@
    "name": "鳥取シネマ",
    "region": "中国",
    "prefecture": "鳥取県",
+   "site": "https://tottoricinema.com/",
    "chain": null,
    "x": [
     "https://x.com/TOTTORI_CINEMA"
@@ -4371,6 +4807,7 @@
    "name": "T・ジョイ出雲",
    "region": "中国",
    "prefecture": "島根県",
+   "site": "https://tjoy.jp/t-joy_izumo",
    "chain": "T・ジョイ系（東映）",
    "x": [],
    "contact": []
@@ -4379,6 +4816,7 @@
    "name": "イオンシネマ松江",
    "region": "中国",
    "prefecture": "島根県",
+   "site": "https://www.aeoncinema.com/cinema/matsue/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -4387,6 +4825,7 @@
    "name": "Shimane Cinema ONOZAWA",
    "region": "中国",
    "prefecture": "島根県",
+   "site": "https://onozawacinema.com/",
    "chain": null,
    "x": [],
    "contact": [],
@@ -4396,6 +4835,7 @@
    "name": "イオンシネマ岡山",
    "region": "中国",
    "prefecture": "岡山県",
+   "site": "https://www.aeoncinema.com/cinema/okayama/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -4404,6 +4844,7 @@
    "name": "TOHOシネマズ岡南",
    "region": "中国",
    "prefecture": "岡山県",
+   "site": "https://www.tohotheater.jp/net/schedule/031/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -4412,6 +4853,7 @@
    "name": "MOVIX倉敷",
    "region": "中国",
    "prefecture": "岡山県",
+   "site": "https://www.smt-cinema.com/site/kurashiki/",
    "chain": "松竹マルチプレックスシアターズ（SMT）",
    "x": [],
    "contact": []
@@ -4420,6 +4862,7 @@
    "name": "シネマクレール丸の内",
    "region": "中国",
    "prefecture": "岡山県",
+   "site": "http://www.cinemaclair.co.jp/",
    "chain": null,
    "x": [
     "https://x.com/cinemaclair"
@@ -4430,6 +4873,7 @@
    "name": "岡山メルパ（旧ジョリー東宝）",
    "region": "中国",
    "prefecture": "岡山県",
+   "site": "http://www.merpa.info/",
    "chain": null,
    "x": [],
    "contact": [],
@@ -4439,6 +4883,7 @@
    "name": "イオンシネマ広島",
    "region": "中国",
    "prefecture": "広島県",
+   "site": "https://www.aeoncinema.com/cinema/hiroshima/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -4447,6 +4892,7 @@
    "name": "109シネマズ広島",
    "region": "中国",
    "prefecture": "広島県",
+   "site": "https://109cinemas.net/hiroshima/",
    "chain": "109シネマズ",
    "x": [],
    "contact": []
@@ -4455,6 +4901,7 @@
    "name": "TOHOシネマズ緑井",
    "region": "中国",
    "prefecture": "広島県",
+   "site": "https://www.tohotheater.jp/net/schedule/019/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -4463,6 +4910,7 @@
    "name": "福山エーガル8シネマズ",
    "region": "中国",
    "prefecture": "広島県",
+   "site": "https://www.furec.jp/",
    "chain": null,
    "x": [],
    "contact": [],
@@ -4472,6 +4920,7 @@
    "name": "福山コロナシネマワールド",
    "region": "中国",
    "prefecture": "広島県",
+   "site": "https://cinema.korona.co.jp/theaters/fuy/",
    "chain": "コロナシネマワールド",
    "x": [],
    "contact": []
@@ -4480,6 +4929,7 @@
    "name": "イオンシネマ広島西風新都",
    "region": "中国",
    "prefecture": "広島県",
+   "site": "https://www.aeoncinema.com/cinema/seifu/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -4488,6 +4938,7 @@
    "name": "T・ジョイ東広島",
    "region": "中国",
    "prefecture": "広島県",
+   "site": "https://tjoy.jp/t-joy_higashihiroshima",
    "chain": "T・ジョイ系（東映）",
    "x": [],
    "contact": []
@@ -4496,6 +4947,7 @@
    "name": "MOVIX広島駅",
    "region": "中国",
    "prefecture": "広島県",
+   "site": "https://www.smt-cinema.com/site/hiroshima/",
    "chain": "松竹マルチプレックスシアターズ（SMT）",
    "x": [],
    "contact": []
@@ -4504,6 +4956,7 @@
    "name": "広島バルト11",
    "region": "中国",
    "prefecture": "広島県",
+   "site": "https://tjoy.jp/hiroshima_wald11",
    "chain": "T・ジョイ系（東映）",
    "x": [],
    "contact": []
@@ -4512,6 +4965,7 @@
    "name": "八丁座 壱・弐",
    "region": "中国",
    "prefecture": "広島県",
+   "site": "https://johakyu.co.jp/",
    "chain": null,
    "x": [
     "https://x.com/hatchoza"
@@ -4525,6 +4979,7 @@
    "name": "夢売劇場 サロンシネマ1・2",
    "region": "中国",
    "prefecture": "広島県",
+   "site": "https://johakyu.co.jp/",
    "chain": null,
    "x": [
     "https://x.com/saloncinema"
@@ -4538,6 +4993,7 @@
    "name": "横川シネマ",
    "region": "中国",
    "prefecture": "広島県",
+   "site": "https://yokogawa-cine.jugem.jp/",
    "chain": null,
    "x": [],
    "contact": [
@@ -4549,6 +5005,7 @@
    "name": "呉ポポロ",
    "region": "中国",
    "prefecture": "広島県",
+   "site": "https://popolo1.web.fc2.com/",
    "chain": null,
    "x": [],
    "contact": []
@@ -4557,6 +5014,7 @@
    "name": "シネマ尾道",
    "region": "中国",
    "prefecture": "広島県",
+   "site": "http://cinemaonomichi.com/",
    "chain": null,
    "x": [
     "https://x.com/onomichieigakan"
@@ -4570,6 +5028,7 @@
    "name": "イオンシネマ防府",
    "region": "中国",
    "prefecture": "山口県",
+   "site": "https://www.aeoncinema.com/cinema/hofu/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -4578,6 +5037,7 @@
    "name": "シネマサンシャイン下関",
    "region": "中国",
    "prefecture": "山口県",
+   "site": "https://www.cinemasunshine.co.jp/theater/shimonoseki/",
    "chain": "シネマサンシャイン",
    "x": [
     "https://x.com/cs_shimonoseki"
@@ -4588,6 +5048,7 @@
    "name": "シネマスクエア7",
    "region": "中国",
    "prefecture": "山口県",
+   "site": "https://www.cinesqu.com/",
    "chain": null,
    "x": [],
    "contact": [],
@@ -4597,6 +5058,7 @@
    "name": "山口情報芸術センター",
    "region": "中国",
    "prefecture": "山口県",
+   "site": "https://www.ycam.jp/",
    "chain": null,
    "x": [],
    "contact": [
@@ -4608,6 +5070,7 @@
    "name": "MOVIX周南",
    "region": "中国",
    "prefecture": "山口県",
+   "site": "https://www.smt-cinema.com/site/shunan/",
    "chain": "松竹マルチプレックスシアターズ（SMT）",
    "x": [],
    "contact": []
@@ -4616,6 +5079,7 @@
    "name": "萩ツインシネマ",
    "region": "中国",
    "prefecture": "山口県",
+   "site": "https://hagi-twincinema.org/",
    "chain": null,
    "x": [],
    "contact": [],
@@ -4625,6 +5089,7 @@
    "name": "イオンシネマ徳島",
    "region": "四国",
    "prefecture": "徳島県",
+   "site": "https://www.aeoncinema.com/cinema/tokushima/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -4633,6 +5098,7 @@
    "name": "シネマサンシャイン北島",
    "region": "四国",
    "prefecture": "徳島県",
+   "site": "https://www.cinemasunshine.co.jp/theater/kitajima/",
    "chain": "シネマサンシャイン",
    "x": [
     "https://x.com/cs_kitajima"
@@ -4643,6 +5109,7 @@
    "name": "ufotable CINEMA",
    "region": "四国",
    "prefecture": "徳島県",
+   "site": "https://www.ufotable.com/cinema/",
    "chain": null,
    "x": [
     "https://x.com/ufotablecinema"
@@ -4654,6 +5121,7 @@
    "name": "イオンシネマ綾川",
    "region": "四国",
    "prefecture": "香川県",
+   "site": "https://www.aeoncinema.com/cinema/ayagawa/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -4662,6 +5130,7 @@
    "name": "イオンシネマ宇多津",
    "region": "四国",
    "prefecture": "香川県",
+   "site": "https://www.aeoncinema.com/cinema/utazu/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -4670,6 +5139,7 @@
    "name": "イオンシネマ高松東",
    "region": "四国",
    "prefecture": "香川県",
+   "site": "https://www.aeoncinema.com/cinema/takamatsu/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -4678,6 +5148,7 @@
    "name": "ホール・ソレイユ",
    "region": "四国",
    "prefecture": "香川県",
+   "site": "https://kagawa-soleil.co.jp/",
    "chain": null,
    "x": [
     "https://x.com/takamatsusoleil"
@@ -4691,6 +5162,7 @@
    "name": "シネマサンシャイン衣山",
    "region": "四国",
    "prefecture": "愛媛県",
+   "site": "https://www.cinemasunshine.co.jp/theater/kinuyama/",
    "chain": "シネマサンシャイン",
    "x": [
     "https://x.com/cs_ehime"
@@ -4702,6 +5174,7 @@
    "name": "イオンシネマ今治新都市",
    "region": "四国",
    "prefecture": "愛媛県",
+   "site": "https://www.aeoncinema.com/cinema/imabari/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -4710,6 +5183,7 @@
    "name": "シネマサンシャイン重信",
    "region": "四国",
    "prefecture": "愛媛県",
+   "site": "https://www.cinemasunshine.co.jp/theater/shigenobu/",
    "chain": "シネマサンシャイン",
    "x": [
     "https://x.com/cs_ehime"
@@ -4721,6 +5195,7 @@
    "name": "シネマサンシャイン エミフルMASAKI",
    "region": "四国",
    "prefecture": "愛媛県",
+   "site": "https://www.cinemasunshine.co.jp/theater/masaki",
    "chain": "シネマサンシャイン",
    "x": [
     "https://x.com/cs_ehime"
@@ -4732,6 +5207,7 @@
    "name": "TOHOシネマズ新居浜",
    "region": "四国",
    "prefecture": "愛媛県",
+   "site": "https://www.tohotheater.jp/net/schedule/048/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -4740,6 +5216,7 @@
    "name": "TOHOシネマズ高知",
    "region": "四国",
    "prefecture": "高知県",
+   "site": "https://www.tohotheater.jp/net/schedule/017/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -4748,6 +5225,7 @@
    "name": "高知あたご劇場",
    "region": "四国",
    "prefecture": "高知県",
+   "site": "http://neconote.jp/atago/",
    "chain": null,
    "x": [],
    "contact": [
@@ -4759,6 +5237,7 @@
    "name": "T・ジョイ博多",
    "region": "九州",
    "prefecture": "福岡県",
+   "site": "https://tjoy.jp/t-joy_hakata",
    "chain": "T・ジョイ系（東映）",
    "x": [],
    "contact": []
@@ -4767,6 +5246,7 @@
    "name": "TOHOシネマズららぽーと福岡",
    "region": "九州",
    "prefecture": "福岡県",
+   "site": "https://www.tohotheater.jp/net/schedule/087/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -4775,6 +5255,7 @@
    "name": "ユナイテッド・シネマ キャナルシティ13",
    "region": "九州",
    "prefecture": "福岡県",
+   "site": "https://www.unitedcinemas.jp/canalcity/",
    "chain": "ユナイテッド・シネマ",
    "x": [],
    "contact": []
@@ -4783,6 +5264,7 @@
    "name": "イオンシネマ戸畑",
    "region": "九州",
    "prefecture": "福岡県",
+   "site": "https://www.aeoncinema.com/cinema/tobata/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -4791,6 +5273,7 @@
    "name": "小倉コロナシネマワールド",
    "region": "九州",
    "prefecture": "福岡県",
+   "site": "https://cinema.korona.co.jp/theaters/kok/",
    "chain": "コロナシネマワールド",
    "x": [],
    "contact": []
@@ -4799,6 +5282,7 @@
    "name": "シネプレックス小倉",
    "region": "九州",
    "prefecture": "福岡県",
+   "site": "https://www.unitedcinemas.jp/kokura/",
    "chain": "シネプレックス",
    "x": [],
    "contact": []
@@ -4807,6 +5291,7 @@
    "name": "ユナイテッド・シネマなかま16",
    "region": "九州",
    "prefecture": "福岡県",
+   "site": "https://www.unitedcinemas.jp/nakama/",
    "chain": "ユナイテッド・シネマ",
    "x": [],
    "contact": []
@@ -4815,6 +5300,7 @@
    "name": "T・ジョイ久留米",
    "region": "九州",
    "prefecture": "福岡県",
+   "site": "https://tjoy.jp/t-joy_kurume",
    "chain": "T・ジョイ系（東映）",
    "x": [],
    "contact": []
@@ -4823,6 +5309,7 @@
    "name": "イオンシネマ大野城",
    "region": "九州",
    "prefecture": "福岡県",
+   "site": "https://www.aeoncinema.com/cinema/ohnojo/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -4831,6 +5318,7 @@
    "name": "イオンシネマ筑紫野",
    "region": "九州",
    "prefecture": "福岡県",
+   "site": "https://www.aeoncinema.com/cinema/chikushino/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -4839,6 +5327,7 @@
    "name": "イオンシネマ福岡",
    "region": "九州",
    "prefecture": "福岡県",
+   "site": "https://www.aeoncinema.com/cinema/fukuoka/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -4847,6 +5336,7 @@
    "name": "シネマサンシャイン飯塚",
    "region": "九州",
    "prefecture": "福岡県",
+   "site": "https://www.cinemasunshine.co.jp/theater/iizuka/",
    "chain": "シネマサンシャイン",
    "x": [
     "https://x.com/cs_iizuka"
@@ -4857,6 +5347,7 @@
    "name": "セントラルシネマ大牟田",
    "region": "九州",
    "prefecture": "福岡県",
+   "site": "https://www.mcc-9.jp/omuta/",
    "chain": "セントラルシネマ",
    "x": [],
    "contact": []
@@ -4865,6 +5356,7 @@
    "name": "ユナイテッド・シネマ トリアス久山",
    "region": "九州",
    "prefecture": "福岡県",
+   "site": "https://www.unitedcinemas.jp/hisayama/",
    "chain": "ユナイテッド・シネマ",
    "x": [],
    "contact": []
@@ -4873,6 +5365,7 @@
    "name": "ユナイテッド・シネマ福岡ももち",
    "region": "九州",
    "prefecture": "福岡県",
+   "site": "https://www.unitedcinemas.jp/fukuokamomochi/",
    "chain": "ユナイテッド・シネマ",
    "x": [],
    "contact": []
@@ -4881,6 +5374,7 @@
    "name": "TOHOシネマズ天神・ソラリア館",
    "region": "九州",
    "prefecture": "福岡県",
+   "site": "https://www.tohotheater.jp/net/schedule/056/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -4889,6 +5383,7 @@
    "name": "KBCシネマ",
    "region": "九州",
    "prefecture": "福岡県",
+   "site": "https://kbc-cinema.com/",
    "chain": null,
    "x": [
     "https://x.com/kbccinema"
@@ -4900,6 +5395,7 @@
    "name": "kino cinema 天神",
    "region": "九州",
    "prefecture": "福岡県",
+   "site": "https://kinocinema.jp/tenjin/",
    "chain": "kino cinéma",
    "x": [],
    "contact": [
@@ -4910,6 +5406,7 @@
    "name": "T・ジョイリバーウォーク北九州",
    "region": "九州",
    "prefecture": "福岡県",
+   "site": "https://tjoy.jp/t-joy_riverwalk_kitakyusyu",
    "chain": "T・ジョイ系（東映）",
    "x": [],
    "contact": []
@@ -4918,6 +5415,7 @@
    "name": "小倉昭和館",
    "region": "九州",
    "prefecture": "福岡県",
+   "site": "https://kokura-showakan.co.jp/",
    "chain": null,
    "x": [
     "https://x.com/showakan"
@@ -4928,6 +5426,7 @@
    "name": "TOHOシネマズ直方",
    "region": "九州",
    "prefecture": "福岡県",
+   "site": "https://www.tohotheater.jp/net/schedule/022/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -4936,6 +5435,7 @@
    "name": "TOHOシネマズ福津",
    "region": "九州",
    "prefecture": "福岡県",
+   "site": "https://www.tohotheater.jp/net/schedule/069/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -4944,6 +5444,7 @@
    "name": "大川シネマホール",
    "region": "九州",
    "prefecture": "福岡県",
+   "site": "https://cinema.okawa-kouryuplaza.jp/",
    "chain": null,
    "x": [
     "https://x.com/okawa_cinema"
@@ -4955,6 +5456,7 @@
    "name": "イオンシネマ佐賀大和",
    "region": "九州",
    "prefecture": "佐賀県",
+   "site": "https://www.aeoncinema.com/cinema/sagayamato/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -4963,6 +5465,7 @@
    "name": "109シネマズ佐賀",
    "region": "九州",
    "prefecture": "佐賀県",
+   "site": "https://109cinemas.net/saga/",
    "chain": "109シネマズ",
    "x": [],
    "contact": []
@@ -4971,6 +5474,7 @@
    "name": "シアター・シエマ",
    "region": "九州",
    "prefecture": "佐賀県",
+   "site": "http://ciema.info/",
    "chain": null,
    "x": [],
    "contact": [
@@ -4982,6 +5486,7 @@
    "name": "THEATER ENYA",
    "region": "九州",
    "prefecture": "佐賀県",
+   "site": "https://theater-enya.com/",
    "chain": null,
    "x": [
     "https://x.com/theater_enya"
@@ -4994,6 +5499,7 @@
    "name": "佐世保シネマボックス太陽",
    "region": "九州",
    "prefecture": "長崎県",
+   "site": "https://www.cinema-taiyo.co.jp",
    "chain": null,
    "x": [
     "https://x.com/cinemataiyo"
@@ -5005,6 +5511,7 @@
    "name": "TOHOシネマズ長崎",
    "region": "九州",
    "prefecture": "長崎県",
+   "site": "https://www.tohotheater.jp/net/schedule/046/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -5013,6 +5520,7 @@
    "name": "ローソン・ユナイテッドシネマ長崎",
    "region": "九州",
    "prefecture": "長崎県",
+   "site": "https://www.unitedcinemas.jp/nagasaki/",
    "chain": "ユナイテッド・シネマ",
    "x": [],
    "contact": []
@@ -5021,6 +5529,7 @@
    "name": "長崎セントラル劇場",
    "region": "九州",
    "prefecture": "長崎県",
+   "site": "https://cinema-central.com/",
    "chain": null,
    "x": [],
    "contact": [
@@ -5032,6 +5541,7 @@
    "name": "熊本ピカデリー",
    "region": "九州",
    "prefecture": "熊本県",
+   "site": "https://www.smt-cinema.com/site/kumamoto/",
    "chain": "松竹マルチプレックスシアターズ（SMT）",
    "x": [],
    "contact": []
@@ -5040,6 +5550,7 @@
    "name": "TOHOシネマズ熊本サクラマチ",
    "region": "九州",
    "prefecture": "熊本県",
+   "site": "https://www.tohotheater.jp/net/schedule/083/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -5048,6 +5559,7 @@
    "name": "TOHOシネマズはません",
    "region": "九州",
    "prefecture": "熊本県",
+   "site": "https://www.tohotheater.jp/net/schedule/027/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -5056,6 +5568,7 @@
    "name": "TOHOシネマズ光の森",
    "region": "九州",
    "prefecture": "熊本県",
+   "site": "https://www.tohotheater.jp/net/schedule/014/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -5064,6 +5577,7 @@
    "name": "Denkikan",
    "region": "九州",
    "prefecture": "熊本県",
+   "site": "https://www.denkikan.com/",
    "chain": null,
    "x": [
     "https://x.com/denkikan1911"
@@ -5077,6 +5591,7 @@
    "name": "イオンシネマ熊本",
    "region": "九州",
    "prefecture": "熊本県",
+   "site": "https://www.aeoncinema.com/cinema/kumamoto/",
    "chain": "イオンシネマ",
    "x": [],
    "contact": []
@@ -5085,6 +5600,7 @@
    "name": "TOHOシネマズ宇城",
    "region": "九州",
    "prefecture": "熊本県",
+   "site": "https://www.tohotheater.jp/net/schedule/057/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -5093,6 +5609,7 @@
    "name": "本渡第一映劇",
    "region": "九州",
    "prefecture": "熊本県",
+   "site": "https://daiichieigeki.com/",
    "chain": null,
    "x": [],
    "contact": [],
@@ -5102,6 +5619,7 @@
    "name": "小国シネホール",
    "region": "九州",
    "prefecture": "熊本県",
+   "site": "https://cinehall.info/web",
    "chain": null,
    "x": [],
    "contact": [],
@@ -5111,6 +5629,7 @@
    "name": "T・ジョイパークプレイス大分",
    "region": "九州",
    "prefecture": "大分県",
+   "site": "https://tjoy.jp/t-joy_parkplace_oita",
    "chain": "T・ジョイ系（東映）",
    "x": [],
    "contact": []
@@ -5119,6 +5638,7 @@
    "name": "TOHOシネマズアミュプラザおおいた",
    "region": "九州",
    "prefecture": "大分県",
+   "site": "https://www.tohotheater.jp/net/schedule/074/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -5127,6 +5647,7 @@
    "name": "TOHOシネマズ大分わさだ",
    "region": "九州",
    "prefecture": "大分県",
+   "site": "https://www.tohotheater.jp/net/schedule/055/TNPI2000J01.do",
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -5135,6 +5656,7 @@
    "name": "セントラルシネマ三光",
    "region": "九州",
    "prefecture": "大分県",
+   "site": "https://www.mcc-9.jp/sanko/",
    "chain": "セントラルシネマ",
    "x": [],
    "contact": []
@@ -5143,6 +5665,7 @@
    "name": "シネマ5",
    "region": "九州",
    "prefecture": "大分県",
+   "site": "https://cinema5.gr.jp/",
    "chain": null,
    "x": [
     "https://x.com/cinema5oita"
@@ -5154,6 +5677,7 @@
    "name": "シネマ5bis",
    "region": "九州",
    "prefecture": "大分県",
+   "site": "https://cinema5.gr.jp/",
    "chain": null,
    "x": [
     "https://x.com/cinema5oita"
@@ -5165,6 +5689,7 @@
    "name": "別府ブルーバード劇場",
    "region": "九州",
    "prefecture": "大分県",
+   "site": "https://www.beppu-bluebird.info/",
    "chain": null,
    "x": [
     "https://x.com/beppu_bluebird"
@@ -5178,6 +5703,7 @@
    "name": "日田シネマテーク・リベルテ",
    "region": "九州",
    "prefecture": "大分県",
+   "site": "http://liberte.main.jp/",
    "chain": null,
    "x": [],
    "contact": [
@@ -5188,6 +5714,7 @@
    "name": "玉津東天紅",
    "region": "九州",
    "prefecture": "大分県",
+   "site": "https://www.city.bungotakada.oita.jp/site/showanomachi/1332.html",
    "chain": null,
    "x": [],
    "contact": []
@@ -5196,6 +5723,7 @@
    "name": "ワンダーアティックシネマ",
    "region": "九州",
    "prefecture": "宮崎県",
+   "site": "https://www.mcc-9.jp/wonder-attic-cinema/",
    "chain": null,
    "x": [],
    "contact": []
@@ -5204,6 +5732,7 @@
    "name": "セントラルシネマ宮崎",
    "region": "九州",
    "prefecture": "宮崎県",
+   "site": "https://www.mcc-9.jp/miyazaki/",
    "chain": "セントラルシネマ",
    "x": [],
    "contact": []
@@ -5212,6 +5741,7 @@
    "name": "宮崎キネマ館",
    "region": "九州",
    "prefecture": "宮崎県",
+   "site": "https://www.bunkahonpo.or.jp/cinema/",
    "chain": null,
    "x": [
     "https://x.com/cinemakan"
@@ -5225,6 +5755,7 @@
    "name": "延岡シネマ",
    "region": "九州",
    "prefecture": "宮崎県",
+   "site": "http://www.nobeokacinema.com/",
    "chain": null,
    "x": [],
    "contact": []
@@ -5233,6 +5764,7 @@
    "name": "都城シネポート",
    "region": "九州",
    "prefecture": "宮崎県",
+   "site": "https://cineport.jp/",
    "chain": null,
    "x": [],
    "contact": [],
@@ -5242,6 +5774,7 @@
    "name": "鹿児島ミッテ10",
    "region": "九州",
    "prefecture": "鹿児島県",
+   "site": "https://tjoy.jp/kagoshima_mitte10",
    "chain": null,
    "x": [
     "https://x.com/Mitte_10"
@@ -5255,6 +5788,7 @@
    "name": "シネマサンシャイン姶良",
    "region": "九州",
    "prefecture": "鹿児島県",
+   "site": "https://www.cinemasunshine.co.jp/theater/aira/",
    "chain": "シネマサンシャイン",
    "x": [
     "https://x.com/aira_cs"
@@ -5265,6 +5799,7 @@
    "name": "天文館シネマパラダイス",
    "region": "九州",
    "prefecture": "鹿児島県",
+   "site": "https://tenpara.com/",
    "chain": null,
    "x": [
     "https://x.com/tenpara_tw"
@@ -5275,6 +5810,7 @@
    "name": "TOHOシネマズ与次郎",
    "region": "九州",
    "prefecture": "鹿児島県",
+   "site": null,
    "chain": "TOHOシネマズ",
    "x": [],
    "contact": []
@@ -5283,6 +5819,7 @@
    "name": "ガーデンズシネマ",
    "region": "九州",
    "prefecture": "鹿児島県",
+   "site": "https://kagocine.net/",
    "chain": null,
    "x": [
     "https://x.com/gardens_cinema"
@@ -5296,6 +5833,7 @@
    "name": "リナシアター（鹿屋）",
    "region": "九州",
    "prefecture": "鹿児島県",
+   "site": "https://www.kanoyashimin.jp/cinema/",
    "chain": null,
    "x": [],
    "contact": [
@@ -5307,6 +5845,7 @@
    "name": "シネマパニック（奄美）",
    "region": "九州",
    "prefecture": "鹿児島県",
+   "site": "https://10bankanplus1.wixsite.com/books10bankan/blank",
    "chain": null,
    "x": [],
    "contact": []
@@ -5315,6 +5854,7 @@
    "name": "ローソン・ユナイテッドシネマ PARCO CITY 浦添",
    "region": "沖縄",
    "prefecture": "沖縄県",
+   "site": "https://www.unitedcinemas.jp/urasoe/",
    "chain": "ユナイテッド・シネマ",
    "x": [],
    "contact": []
@@ -5323,6 +5863,7 @@
    "name": "シネマQ",
    "region": "沖縄",
    "prefecture": "沖縄県",
+   "site": "https://startheaters.jp/theaters/1/",
    "chain": null,
    "x": [],
    "contact": [],
@@ -5332,6 +5873,7 @@
    "name": "シネマパレット",
    "region": "沖縄",
    "prefecture": "沖縄県",
+   "site": "https://startheaters.jp/theaters/5/",
    "chain": null,
    "x": [],
    "contact": [],
@@ -5341,6 +5883,7 @@
    "name": "サザンプレックス",
    "region": "沖縄",
    "prefecture": "沖縄県",
+   "site": "https://startheaters.jp/theaters/4/",
    "chain": null,
    "x": [],
    "contact": [],
@@ -5350,6 +5893,7 @@
    "name": "桜坂劇場ホール",
    "region": "沖縄",
    "prefecture": "沖縄県",
+   "site": "https://sakura-zaka.com/",
    "chain": null,
    "x": [
     "https://x.com/sakurazaka2005"
@@ -5363,6 +5907,7 @@
    "name": "シネマプラザハウス 1954",
    "region": "沖縄",
    "prefecture": "沖縄県",
+   "site": "https://startheaters.jp/theaters/6/",
    "chain": null,
    "x": [],
    "contact": [],
@@ -5372,6 +5917,7 @@
    "name": "ミハマ7プレックス",
    "region": "沖縄",
    "prefecture": "沖縄県",
+   "site": "https://startheaters.jp/theaters/3",
    "chain": null,
    "x": [],
    "contact": [],
@@ -5381,6 +5927,7 @@
    "name": "シアタードーナツ・オキナワ",
    "region": "沖縄",
    "prefecture": "沖縄県",
+   "site": "https://theater-donut.com/",
    "chain": null,
    "x": [
     "https://x.com/theater_donut"
@@ -5394,6 +5941,7 @@
    "name": "よしもと南の島パニパニシネマ",
    "region": "沖縄",
    "prefecture": "沖縄県",
+   "site": "https://www.just.st/303626",
    "chain": null,
    "x": [],
    "contact": [],
@@ -5403,6 +5951,7 @@
    "name": "CINEMA RYCOM",
    "region": "沖縄",
    "prefecture": "沖縄県",
+   "site": "https://startheaters.jp/theaters/2/",
    "chain": null,
    "x": [],
    "contact": [],

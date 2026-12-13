@@ -230,7 +230,7 @@ mark{color:inherit;background:linear-gradient(transparent 60%,light-dark(#FCF150
 .ct td:last-child{width:22%;white-space:nowrap}
 #ctx .ct td:last-child{width:auto;white-space:normal;font-size:14px;color:var(--sub)}#ctx .ct tbody th{width:24%}#ctx .ct td[data-l="X"]{white-space:nowrap}
 .ctf{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0}.ctf label{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:700;color:var(--sub)}.ctf select{min-height:44px;min-width:10em;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:inherit;font-size:16px;padding:6px 10px}
-.un{color:var(--sub);font-size:13px}#contact small.cc{display:inline;font-size:12px;color:var(--sub)}
+.un{color:var(--sub);font-size:13px}#contact small.cc{display:inline;font-size:12px;color:var(--sub);margin-left:.3em}#ctx .ct tbody th small{font-weight:400}
 @media(max-width:700px){.ct thead{display:none}.ct tr,.ct th,.ct td{display:block;width:auto !important}.ct tbody th{border-top:1px solid var(--line);padding-bottom:2px}.ct td{border-top:0;padding-top:4px}.ct td::before{content:attr(data-l);display:block;font-size:12px;color:var(--sub)}}
 /* 英字ラベル：明るい地では黄色チップ＋墨色、暗い地では黄色文字 */
 h2[data-en]::before{content:attr(data-en);display:table;margin-bottom:12px;padding:5px 12px 5px 14px;font:900 12px/1.2 "Noto Sans JP",sans-serif;letter-spacing:.2em;color:#222;background:var(--accent);border-radius:3px}
@@ -782,7 +782,7 @@ function cell(t,kind){
   last=RE.lastIndex;
  }
  out+=esc(t.slice(last));
- return out.replace(/（チェーン共通）/g,'<small class="cc">チェーン共通</small>').replace(/／/g,'<br>').replace(/\s\/\s/g,'<br>');
+ return out.replace(/（チェーン共通）/g,'<small class="cc">（チェーン共通）</small>').replace(/／/g,'<br>').replace(/\s\/\s/g,'<br>');
 }
 function parse(md){
  const lines=md.split('\n');let i=lines.findIndex(l=>l.startsWith('## 第2部'));
@@ -801,7 +801,7 @@ function parse(md){
  return {rows,date:d?d[1]:''};
 }
 function table(rs,showPref){
- return `<table><thead><tr><th>劇場</th><th>送り先</th><th>Xアカウント</th><th>備考</th></tr></thead><tbody>${rs.map(r=>`<tr><th scope="row">${esc(r.n)}<small>${showPref?esc(r.pref)+'・':''}${r.k==='独立系'?'独立系':esc(r.k)}</small></th><td data-l="送り先">${cell(r.q,'c')}</td><td data-l="X">${cell(r.x,'x')}</td><td data-l="備考">${r.b?cell(r.b,'b'):''}</td></tr>`).join('')}</tbody></table>`;
+ return `<table><thead><tr><th>劇場</th><th>送り先</th><th>Xアカウント</th><th>備考</th></tr></thead><tbody>${rs.map(r=>`<tr><th scope="row">${r.u?`<a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.n)}</a>`:esc(r.n)}<small>${esc(r.pref)}</small></th><td data-l="送り先">${cell(r.q,'c')}</td><td data-l="X">${cell(r.x,'x')}</td><td data-l="備考">${r.b?cell(r.b,'b'):''}</td></tr>`).join('')}</tbody></table>`;
 }
 function render({rows,date}){
  const regs=[...new Set(rows.map(r=>r.reg))];
@@ -824,7 +824,7 @@ function render({rows,date}){
  const J=a=>(a||[]).join('／');
  const rows=j.theaters.map(t=>{const ch=(t.chain&&j.chains[t.chain])||{};const cx=(ch.x||[]).map(u=>u+'（チェーン共通）'),cq=(ch.contact||[]).map(u=>u+'（チェーン共通）');
   if(!cq.length&&ch.note){const n=ch.note.find(s=>s.startsWith('問い合わせ: ')&&!s.startsWith('問い合わせ: 未確認'));if(n)cq.push(n.slice(7)+'（チェーン共通）')}
-  return {reg:t.region,pref:t.prefecture,n:t.name,on:st[t.name]==='上映中',k:t.chain||'独立系',x:J([...t.x,...cx]),q:J([...t.contact,...cq]),b:t.note||''}});
+  return {reg:t.region,pref:t.prefecture,n:t.name,u:/^https?:\/\//.test(t.site||'')?t.site:'',on:st[t.name]==='上映中',k:t.chain||'独立系',x:J([...t.x,...cx]),q:J([...t.contact,...cq]),b:t.note||''}});
  if(rows.length){render({rows,date:j.checked||''});return}}catch(e){}
  box.innerHTML='<p class="note">劇場リストを読み込めませんでした。ページを開き直してみてください。</p>'})();
 })();
