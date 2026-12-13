@@ -201,7 +201,7 @@ h1,h2,h3,.meter b,.facts b,.ev .d,.rule i,.steps li::before,.hero p.slogan{font-
 @media(max-width:520px){.hero .facts{grid-template-columns:minmax(0,1fr)}}
 [hidden]{display:none !important}
 .hero{position:relative}
-@media(min-width:821px){.hero .in:first-child{position:relative;padding-top:40px}.hero .tag{position:absolute;top:0;right:0}.hero h1{margin-top:0}}
+.stage .tag{display:none}@media(min-width:821px){.hero .in>div>.tag{display:none}.stage .tag{display:inline-block;position:absolute;bottom:calc(100% + 10px);right:0}.hero h1{margin-top:0}}
 mark{color:inherit;background:linear-gradient(transparent 60%,light-dark(#FCF150,#6B5F00) 60%);padding:0 .05em}
 @media(max-width:700px){.ct td[data-l="X"]::before{content:"Xアカウント"}}
 .btn.f{background:var(--card);color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
@@ -289,6 +289,7 @@ footer li{font-size:14px;margin:.2em 0}
    </div>
   </div>
   <div class="stage">
+   <span class="tag">いちファンが作った非公式ガイド</span>
    <svg id="hall" viewBox="0 0 600 430" role="img" aria-label="ダンスの軌跡が流れるスクリーンと、客席のイラスト">
     <defs>
      <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".5"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
@@ -696,8 +697,8 @@ document.getElementById('reset').addEventListener('click',()=>{done={};try{local
 
 /* theaters */
 const th=[
- {st:'go',sl:'上映中・いちばん狙い目',n:'アップリンク吉祥寺',p:'12/14〜17は1日1回、夕方の上映（12/12時点）。12/16（水）は草場監督のQ&A付き。席数の少ない独立系の劇場なので、満席が作りやすい場所です。',d:'Q&Aの回を埋めて、そのあとも週1回の集中回を続ける',u:'https://joji.uplink.co.jp/schedule',ul:'上映時間を見る'},
- {st:'go',sl:'上映中・渋谷',n:'TOHOシネマズ渋谷',p:'12/12 16:45の回が完売。都心で観たい人が集まっている劇場です。',d:'同じくらいの時間帯の回にまた集まって、満席を続ける',u:'https://hlo.tohotheater.jp/net/schedule/043/TNPI2000J01.do',ul:'上映時間を見る'},
+ {st:'go',sl:'上映中・いちばん狙い目',n:'TOHOシネマズ渋谷',p:'12/12 16:45の回が完売。都心で観たい人が集まっている劇場です。',d:'同じくらいの時間帯の回にまた集まって、満席を続ける',u:'https://hlo.tohotheater.jp/net/schedule/043/TNPI2000J01.do',ul:'上映時間を見る'},
+ {st:'go',sl:'上映中・吉祥寺',n:'アップリンク吉祥寺',p:'12/14〜17は1日1回、夕方の上映（12/12時点）。12/16（水）は草場監督のQ&A付き。席数の少ない独立系の劇場なので、満席が作りやすい場所です。',d:'Q&Aの回を埋めて、そのあとも週1回の集中回を続ける',u:'https://joji.uplink.co.jp/schedule',ul:'上映時間を見る'},
  {st:'go',sl:'上映中・大阪',n:'TOHOシネマズ梅田',p:'12/12 18:45の回が完売・満員。満席の記録がいちばんはっきりしている劇場です。',d:'関西の仲間で、週末の夕方の回に集まる',u:'https://hlo.tohotheater.jp/net/schedule/037/TNPI2000J01.do',ul:'上映時間を見る'},
  {st:'go',sl:'上映中・音で観るなら',n:'立川シネマシティ',p:'12/15（火）に草場監督と脚本家のトーク。音響にこだわる劇場で、爆音上映や応援上映をやってきた実績があります。',d:'「爆音で観たい」「声を出して応援したい」の声を集める',u:'https://cinemacity.co.jp/',ul:'劇場サイト'},
  {st:'go',sl:'上映中・横浜',n:'ローソン・ユナイテッドシネマ STYLE-S みなとみらい',p:'みなとみらいで上映が続いている劇場。週末の回を守るのが目標です。',d:'週末の同じ回に集まる。買い物やデートのついでに誘う',u:'https://www.unitedcinemas.jp/minatomirai/index.html',ul:'劇場サイト'},
