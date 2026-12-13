@@ -305,6 +305,7 @@ nav.scroll .sx::-webkit-scrollbar{display:none}
 .fade.l{--fl:32px}.fade.r{--fr:32px}
 #ctx .ctw .ct{width:calc(100vw - 24px);max-width:none;margin-left:calc(50% - 50vw + 12px)}
 #ctx .ctw .more{display:block;margin-left:auto;margin-right:auto}
+details.mo>section>.in{max-width:none}
 </style>
 </head>
 <body>
@@ -375,7 +376,7 @@ nav.scroll .sx::-webkit-scrollbar{display:none}
 <section class="band" id="reach">
  <div class="in">
   <h2 data-en="REACH">この熱を、まだ観ていない人へ</h2>
-  <ul class="bl lead"><li>ここまで上映が続いているのは、<mark>出演者を応援するファンの熱量がとても大きいと思います</mark>。</li><li>もう一段先へ進むには、その熱を、<mark>まだこの映画を知らない人たちにつないでいくことが大切</mark>になります。</li><li>そのとき入口になりやすいのが、物語やダンスといった作品そのものの話です。</li><li>映画好きやダンス好きに限らず、ほかの「好き」を持つ人にも、何も知らない人にも届けられると思います。</li></ul>
+  <ul class="bl lead"><li>ここまで上映が続いているのは、<mark>出演者を応援するファンの熱量がとても大きいと思います</mark>。</li><li>もう一段先へ進むには、その熱を、<mark>まだこの映画を知らない人たちにつないでいくことが大切</mark>になると考えています。</li><li>そのとき入口になりやすいのが、物語やダンスといった作品そのものの話です。</li><li>映画好きやダンス好きに限らず、ほかの「好き」を持つ人にも、何も知らない人にも届けられると思います。</li></ul>
   <div class="aud">
    <section><h3>映画好き</h3><p>監督は草場尚也さん。前作『雪子 a.k.a.』は1館から口コミで広がった作品です。映画.comのレビュー評価は4.5点（12/13時点）。</p><q>『雪子 a.k.a.』の監督の新作</q></section>
    <section><h3>ダンス好き・ダンサー</h3><p>本気の即興バトルを、大きなスクリーンと劇場の音で浴びる体験。劇場の音で浴びる体験は、家では再現できません。</p><q>バトルは映画館の音で観てこそ</q></section>
@@ -679,12 +680,10 @@ nav.scroll .sx::-webkit-scrollbar{display:none}
   <div class="row" style="margin-top:14px"><button class="btn k" id="reset" type="button">チェックを全部外す</button></div>
  </div>
 </section></details>
-<details class="mo" id="d-cal"><summary><span class="in">これからの節目カレンダー</span></summary><section class="band cases" id="cal">
+<details class="mo" id="d-cal"><summary><span class="in">これからのカレンダー</span></summary><section class="band cases" id="cal">
  <div class="in">
-  <h2 data-en="SCHEDULE">これからの節目カレンダー</h2>
-  <p class="lead">話題が戻ってくる日に合わせて、もう一度「観よう」と声をかけます。</p>
+  <h2 data-en="SCHEDULE">これからのカレンダー</h2>
   <div class="cal" id="calx"></div>
-  <ul class="bl note" style="margin-top:16px"><li>うまくいっているかの目安：#ワンダンス応援上映希望 の投稿数と、劇場名が書かれた投稿の割合。</li><li>フォームを送ったという投稿の数。劇場や配給からの返事。開催されなくても、上映を続けるかどうかの判断材料として残ります。</li></ul>
  </div>
 </section></details>
 </section>
@@ -721,7 +720,7 @@ nav.scroll .sx::-webkit-scrollbar{display:none}
 const K='wandance-todo-v1';
 const ic=n=>`<svg class="ic" aria-hidden="true"><use href="#i-${n}"/></svg>`;
 const todo=[
- {h:'1分でできる',i:'clock',s:'今すぐ',items:[
+ {h:'3分でできる',i:'clock',s:'今すぐ',items:[
   ['r1','ネタバレなしの感想を投稿する','#映画ワンダンス感想 #ワンダンス をつけて。テンプレは下にあります'],
   ['r2','映画.comかFilmarksにレビューを書く','点数と一言だけでも、探している人の背中を押します。<a href="https://eiga.com/movie/106383/" target="_blank" rel="noopener">映画.com</a>・<a href="https://filmarks.com/movies/129377" target="_blank" rel="noopener">Filmarks</a>の作品ページ'],
   ['r3','ファン以外の人の感想を広げる','推しファン以外の人の感想を見つけたらリポスト。いちばん効く宣伝です']]},
@@ -804,10 +803,9 @@ document.getElementById('fcopy').addEventListener('click',()=>cp(document.getEle
 const cal=[
  ['12/15（火）','立川シネマシティでトーク','草場監督と脚本家が登壇','gold'],
  ['12/16（水）','アップリンク吉祥寺でQ&A','草場監督が登壇。この回を満席に','gold'],
- ['12/17（木）','新宿ピカデリーの最終日（見込み）','朝の回を最後まで埋める','hot'],
  ['12月中','満席の記録とフォーム','満席の回を記録して、通う劇場へ拍手OK回の希望を送る','gold'],
  ['12月下旬〜1月','冬休み','友だちやダンス仲間を誘いやすい時期',''],
- ['年明け','新年も観られるように','年明け最初の週末に、まだ観ていない人を誘う。入場者特典などの節目に合わせてもう一度投稿','gold'],
+ ['年明け','新年も観られるように','年明け最初の週末に、まだ観ていない人を誘う','gold'],
  ['その先も','なるべく長く','1週でも長く、どこかのスクリーンで観られるように','hot']
 ];
 document.getElementById('calx').innerHTML=cal.map(([d,b,s,c])=>`<div class="ev ${c}"><div class="d">${d}</div><div class="dot"></div><div><b>${b}</b><span>${s}</span></div></div>`).join('');
