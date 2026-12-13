@@ -89,7 +89,7 @@ small,.note{font-size:13px;color:var(--sub)}
 
 nav.scroll{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:6px;padding:8px max(5vw,16px);overflow-x:auto;white-space:nowrap}
 nav.scroll a{flex:none;text-decoration:none;font-weight:700;font-size:14px;padding:8px 12px;border-radius:99px;background:var(--blue2)}
-@media(max-width:900px){nav.scroll{position:static}}
+@media(max-width:900px){nav.scroll{position:sticky}}
 
 /* status */
 .status{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start}
@@ -200,9 +200,12 @@ h1,h2,h3,.meter b,.facts b,.ev .d,.rule i,.steps li::before,.hero p.slogan{font-
 .facts a{color:inherit;text-underline-offset:3px}
 @media(max-width:520px){.hero .facts{grid-template-columns:minmax(0,1fr)}}
 [hidden]{display:none !important}
+nav.scroll a.on{background:var(--primary);color:#fff}nav.scroll a.on .ic{color:#fff}
+.ctw{position:relative}.ctw .ct{max-height:560px;overflow:auto;-webkit-overflow-scrolling:touch}.ctw.open .ct{max-height:none;overflow:visible}.ctw .more{margin:10px 0 0}
+footer .dis{margin:.3em 0 1em;padding-left:1.2em}footer .dis li{margin:.35em 0}
 .pb{display:block;height:.55em}
 .hero{position:relative}
-.hero .htag{display:none}@media(min-width:821px){.hero .in>div:not(.stage)>.tag{display:none}.hero .in>div:not(.stage){grid-column:1;grid-row:1}.hero .htag{display:block;grid-column:2;grid-row:1;align-self:start;justify-self:end;margin-top:.3em}.hero .stage{grid-column:2;grid-row:1;align-self:center}.hero h1{margin-top:0}}
+.hero .htag{display:none}@media(min-width:821px){.hero .in>div:not(.stage)>.tag{display:none}.hero>.in:first-child>div:not(.stage){grid-column:1;grid-row:1}.hero .htag{display:block;grid-column:2;grid-row:1;align-self:start;justify-self:end;margin-top:.3em}.hero .stage{grid-column:2;grid-row:1;align-self:center}.hero h1{margin-top:0}}
 mark{color:inherit;background:linear-gradient(transparent 60%,light-dark(#FCF150,#6B5F00) 60%);padding:0 .05em}
 @media(max-width:700px){.ct td[data-l="X"]::before{content:"Xアカウント"}}
 .btn.f{background:var(--card);color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
@@ -640,6 +643,15 @@ footer li{font-size:14px;margin:.2em 0}
 <footer class="band">
  <div class="in">
   <p><b>このページについて</b><br>映画『ワンダンス』を好きなファン（<a href="https://twitter.com/yuya" target="_blank" rel="noopener">@yuya</a>）が作った非公式の応援ガイドです。<span class="pb"></span>配給会社・製作委員会・劇場とは関係ありません。<span class="pb"></span>情報は2026年12月13日時点で確認したもので、上映時間や劇場は変わります。<span class="pb"></span>最新の情報は公式サイトと各劇場のサイトで確認してください。</p>
+  <p><b>免責事項</b></p>
+  <ul class="dis">
+   <li>このページは、いちファンが個人で作ったものです。配給会社・製作委員会・出演者・劇場とは関係がないので、このページについて公式や劇場に問い合わせることはお控えください。</li>
+   <li>載せている情報はできるかぎり確かめていますが、正確さや最新であることは保証できません。</li>
+   <li>上映の延長や応援上映を開くかどうかは、劇場と配給が決めることです。このページの提案どおりになることを約束するものではありません。</li>
+   <li>このページを参考にした行動は、ご自身の判断と責任でお願いします。劇場のスタッフ、ほかのお客さん、出演者の方の迷惑になることはしないでください。</li>
+   <li>このページの利用によって起きたトラブルや損害について、作成者は責任を負えません。</li>
+   <li>作品名・画像・文章などの権利は、それぞれの権利者にあります。内容の誤りや、権利者の方からの修正・削除のご依頼は <a href="https://twitter.com/yuya" target="_blank" rel="noopener">@yuya</a> までご連絡ください。すぐに対応します。</li>
+  </ul>
   <p><b>出典</b></p>
   <ul>
    <li><a href="https://happinet-phantom.com/wandance/">映画『ワンダンス』公式サイト</a>（特典第2弾、Filmarks初日満足度2位）／ 公式X <a href="https://x.com/wandance_movie">@wandance_movie</a></li>
@@ -803,7 +815,7 @@ function render({rows,date}){
  const regs=[...new Set(rows.map(r=>r.reg))];
  const on=rows.filter(r=>r.on),off=rows.filter(r=>!r.on);
  let h=`<p class="note">全国${rows.length}館（上映中${on.length}館・まだ上映していない${off.length}館）。${date?date+'時点、':''}ジョルダンの上映館一覧などをもとに確認したリストです。<span class="pb"></span>上映は毎週変わるので、送る前に劇場のサイトで確かめてください。<span class="pb"></span>チェーンの劇場は共通の窓口から送り、本文に劇場名を書きます。</p>`;
- const bar=(id,list)=>`<div class="ctf"><label>地方<select id="${id}R">${regs.filter(g=>list.some(r=>r.reg===g)).map(g=>`<option>${esc(g)}</option>`).join('')}</select></label><label>都道府県<select id="${id}P"></select></label></div><div class="ct" id="${id}"></div>`;
+ const bar=(id,list)=>`<div class="ctf"><label>地方<select id="${id}R">${regs.filter(g=>list.some(r=>r.reg===g)).map(g=>`<option>${esc(g)}</option>`).join('')}</select></label><label>都道府県<select id="${id}P"></select></label></div><div class="ctw" id="${id}W"><div class="ct" id="${id}"></div><button class="btn k more" type="button" id="${id}M">リストを全部ひらく</button></div>`;
  h+=`<h3 style="margin-top:20px">上映中の劇場（${on.length}館）</h3>`+bar('ctOn',on);
  h+=`<h3 style="margin-top:24px">まだ上映していない劇場（${off.length}館）</h3><p class="note">「ここでも上映してほしい」という声を届ける先です。拍手OK回より前に、まず上映そのものをお願いする内容で送ります。</p>`+bar('ctOff',off);
  box.innerHTML=h;
@@ -812,7 +824,8 @@ function render({rows,date}){
   const show=()=>{const rs=list.filter(r=>r.reg===sr.value&&(!sp.value||r.pref===sp.value));out.innerHTML=`<p class="cnt" style="padding:10px 14px;margin:0">${rs.length}館</p>`+table(rs,true)};
   sr.addEventListener('change',()=>{fillP();show()});sp.addEventListener('change',show);
   const kanto=[...sr.options].findIndex(o=>o.value==='関東');if(kanto>=0)sr.selectedIndex=kanto;
-  fillP();show()};
+  fillP();const tk=[...sp.options].findIndex(o=>o.value==='東京都');if(tk>=0)sp.selectedIndex=tk;show();
+  const w=document.getElementById(id+'W'),mb=document.getElementById(id+'M');mb.addEventListener('click',()=>{const o=w.classList.toggle('open');mb.textContent=o?'リストを閉じる':'リストを全部ひらく';if(!o)w.scrollIntoView({block:'start'})})};
  wire('ctOn',on);wire('ctOff',off);
 }
 
@@ -825,6 +838,18 @@ function render({rows,date}){
  if(rows.length){render({rows,date:j.checked||''});return}}catch(e){}
  box.innerHTML='<p class="note">劇場リストを読み込めませんでした。ページを開き直してみてください。</p>'})();
 })();
+</script>
+<script>
+(()=>{const nav=document.querySelector('nav.scroll');if(!nav||!('IntersectionObserver' in window))return;
+const links=[...nav.querySelectorAll('a[href^="#"]')],map=new Map();
+links.forEach(a=>{const s=document.getElementById(a.getAttribute('href').slice(1));if(s)map.set(s,a)});
+let cur=null;const vis=new Set();
+const pick=()=>{let best=null;for(const s of map.keys()){if(vis.has(s)){best=s;break}}
+ const a=best?map.get(best):null;if(a===cur)return;if(cur)cur.classList.remove('on');cur=a;
+ if(a){a.classList.add('on');a.setAttribute('aria-current','location');const l=a.offsetLeft-nav.clientWidth/2+a.clientWidth/2;nav.scrollTo({left:l,behavior:'smooth'})}
+ links.forEach(x=>{if(x!==a)x.removeAttribute('aria-current')})};
+const io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?vis.add(e.target):vis.delete(e.target));pick()},{rootMargin:'-30% 0px -60% 0px'});
+map.forEach((a,s)=>io.observe(s))})();
 </script>
 </body>
 </html>
