@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>拍手・声出しOK回を劇場にお願いする｜ワンダンス応援ガイド</title>
+<meta property="og:title" content="拍手・声出しOK回を、劇場にお願いする（ワンダンス応援ガイド）">
+<meta property="og:description" content="映画『ワンダンス』の応援上映を劇場にお願いするときの進め方と注意点。いちファンが作った非公式ガイドです。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cheer4onedance-movie.yuya.im/ouen">
+<meta property="og:image" content="https://cheer4onedance-movie.yuya.im/ogp.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=LINE+Seed+JP:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--mk:light-dark(#F2B600,#FCF150);
+/* 公式サイト由来の色（配色の構造だけを参照） */
+--primary:#4785EF;
+--accent:#FCF150;
+--pink:#FF48A7;
+--logo-blue:#1412FF;
+--plum:#12264F;--plum2:#1C3770;--mauve:#4F75C2;
+/* 文字・リンク用の青。ダークでは読めるよう明度を上げた派生色 */
+--primary-strong:light-dark(#1A66E8,#9CC2FF);
+/* 白文字を載せるボタン・バッジ用の青。両モード共通で白文字が5:1以上 */
+--deep:#1A66E8;
+/* ピンクの文字用派生色。公式色のままでは白地で読めないため明度を調整 */
+--hot:light-dark(#B3125F,#FF8FC2);
+--bg:light-dark(#F4FAFF,#0D1A33);
+--blue2:light-dark(#EAF3FF,#16294F);
+--card:light-dark(#FFFFFF,#18305C);
+--ink:light-dark(#333333,#F3F7FF);
+--sub:light-dark(#5B6478,#C3D2EE);
+--line:light-dark(#C9D9F2,#33507F);
+--blue:var(--primary);
+--sun2:var(--accent);
+--night:var(--plum);
+--navy:#1B2A6B;
+--pbg:var(--deep);--pfg:#fff;
+/* ヒーロー専用。ライト・ダーク共通の固定配色 */
+--hero-ink:#1B2A6B;--hero-sub:#3A466E}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{font-family:"Dela Gothic One","Noto Sans JP",sans-serif;font-weight:400;line-height:1.15;margin:0}
+h2{font-size:clamp(28px,4.4vw,44px);margin-bottom:.4em}
+h3{font-size:20px}
+p{margin:.4em 0 .9em}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1180px;margin:0 auto}
+.lead{font-size:clamp(16px,1.8vw,19px);color:var(--sub);max-width:none}
+small,.note{font-size:13px;color:var(--sub)}
+
+/* hero */
+.hero{background:linear-gradient(160deg,#F7FDFF 0%,#DDF4FF 55%,#E7E9FF 100%);color:var(--hero-ink);border-bottom:1px solid #C9D9F2;padding-top:clamp(20px,3vw,36px)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,4vw,56px);align-items:center}
+.tag{display:inline-block;background:#fff;border:1.5px solid var(--primary);color:#1A66E8;font-weight:700;font-size:13px;padding:3px 10px;border-radius:99px}
+.hero h1{font-size:clamp(36px,5.6vw,64px);margin:.35em 0 .3em;color:var(--hero-ink)}
+.hero h1 em{font-style:normal;color:var(--logo-blue);background:linear-gradient(transparent 70%,var(--accent) 70%);padding:0 .05em}
+.hero p{color:var(--hero-sub);font-size:17px;font-weight:500}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 18px;border-radius:12px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font:inherit;font-weight:700}
+.btn.y{background:var(--accent);color:#222}
+.hero .btn.y{background:#1A66E8;color:#fff}
+.btn.w{background:var(--navy);color:#fff}
+.hero .btn.w{background:#fff;color:var(--hero-ink);box-shadow:inset 0 0 0 2px var(--hero-ink)}
+.btn:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.stage{position:relative;background:var(--plum);border-radius:20px;padding:clamp(10px,2vw,18px)}
+.stage svg{display:block;width:100%;height:auto}
+.hero p.slogan{display:inline-block;font-family:"Dela Gothic One","Noto Sans JP",sans-serif;font-weight:400;font-size:clamp(18px,2.4vw,26px);color:var(--hero-ink);background:none;border-left:6px solid var(--primary);border-radius:0;padding:2px 0 2px 14px;margin:.1em 0 .7em;line-height:1.35}
+.aud{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:8px}
+.aud section{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:16px 18px}
+.aud h3{font-size:18px;margin-bottom:6px}
+.aud p{font-size:15px;margin:.3em 0}
+.aud q{display:block;margin-top:8px;padding:10px 12px;border-radius:12px;background:var(--blue2);font-weight:700;font-size:15px;quotes:"「" "」"}
+.vs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;margin-top:20px}
+.vs div{border-radius:18px;padding:16px 18px}
+.vs .a{background:var(--deep);color:#fff}.vs .b{background:var(--blue2)}
+.vs h3{font-size:17px;margin-bottom:6px}.vs .a h3{color:#fff}
+.vs ul{margin:0;padding-left:1.2em}.vs li{margin:.3em 0}
+@media(max-width:980px){.aud{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.aud,.vs{grid-template-columns:minmax(0,1fr)}}
+.meter{display:flex;align-items:center;gap:12px;margin-top:10px;color:#d3ddf5;font-weight:700}
+.meter b{font-family:"Dela Gothic One",sans-serif;font-weight:400;font-size:30px;color:var(--sun2)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:clamp(24px,4vw,44px);border-top:1.5px solid rgba(27,42,107,.18)}
+.facts div{padding:16px 14px 4px 0}
+.facts b{display:block;font-family:"Dela Gothic One",sans-serif;font-weight:400;font-size:clamp(24px,3.2vw,36px);color:var(--logo-blue);line-height:1.1}
+.facts span{font-size:14px;color:var(--hero-sub);font-weight:500}
+
+nav.scroll{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:6px;padding:8px max(5vw,16px);overflow-x:auto;white-space:nowrap}
+nav.scroll a{flex:none;text-decoration:none;font-weight:700;font-size:14px;padding:8px 12px;border-radius:99px;background:var(--blue2)}
+@media(max-width:900px){nav.scroll{position:sticky}}
+
+/* status */
+.status{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start}
+.alert{border:0;background:var(--night);color:#fff;border-radius:12px;padding:20px 22px}
+.alert h3{color:#fff;margin-bottom:6px}
+.alert p{color:#fff;margin:0}
+.rule{display:grid;gap:10px;margin-top:16px}
+.rule div{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:start;background:var(--blue2);border-radius:14px;padding:14px 16px}
+.rule i{font-style:normal;font-family:"Dela Gothic One",sans-serif;background:var(--deep);color:#fff;width:34px;height:34px;border-radius:50%;display:grid;place-items:center}
+.rule strong{display:block}
+
+/* cases */
+.cases{background:var(--blue2)}
+.case{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr);gap:16px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}
+.case:last-of-type{border-bottom:0}
+.case h3{font-size:18px}
+.case .sm{font-size:13px;color:var(--sub)}
+.bar{position:relative;height:40px;background:var(--bg);border-radius:10px;overflow:hidden}
+.bar .s{position:absolute;inset:0 auto 0 0;background:var(--deep);display:flex;align-items:center;padding:0 10px;font-weight:900;color:#fff;white-space:nowrap}
+.bar .e{position:absolute;inset:0 auto 0 0;background:var(--mauve)}
+.bar .t{position:absolute;right:10px;top:50%;transform:translateY(-50%);font-weight:900;color:var(--ink);white-space:nowrap}
+.case p{margin:.4em 0 0;font-size:15px}
+.take{margin-top:20px;background:var(--night);border:1.5px solid var(--blue);color:#fff;border-radius:18px;padding:20px 22px;font-size:17px}
+.take b{color:#fff;text-decoration:underline;text-decoration-color:#FCF150;text-decoration-thickness:4px;text-underline-offset:5px;text-decoration-skip-ink:none}
+
+/* checklist */
+.lv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.lv section{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:18px}
+.lv h3{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+.lv h3 small{font-family:"Noto Sans JP",sans-serif;font-weight:700}
+.lv ul{list-style:none;margin:10px 0 0;padding:0}
+.lv li{border-top:1px solid var(--line)}
+.lv label{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;padding:12px 0;cursor:pointer}
+.lv input{width:24px;height:24px;margin:2px 0 0;accent-color:var(--deep)}
+.lv label b{display:block}
+.lv label span{font-size:14px;color:var(--sub)}
+.lv input:checked+div b{text-decoration:line-through;text-decoration-color:var(--deep);text-decoration-thickness:2px}
+
+/* theaters */
+.th{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.tc{border-radius:18px;padding:18px;background:var(--card);border:1.5px solid var(--line);display:flex;flex-direction:column;gap:6px}
+.tc .st{align-self:flex-start;font-size:13px;font-weight:700;padding:3px 10px;border-radius:99px}
+.st.go{background:var(--accent);color:#222}.st.end{background:#B3125F;color:#fff}.st.ask{background:var(--deep);color:#fff}
+.tc h3{font-size:19px}
+.tc p{margin:0;font-size:15px}
+.tc .do{margin-top:auto;padding-top:8px;font-weight:700;font-size:15px}
+.tc a.lk{font-size:14px;font-weight:700;color:var(--primary-strong);text-underline-offset:3px}
+.tc a.lk:hover{text-decoration-thickness:3px}
+
+/* templates */
+.tpl{background:var(--blue2)}
+.tpl h2{color:var(--ink)}
+.tpl .lead{color:var(--sub)}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin:16px 0}
+.tabs button{flex:none;min-height:44px;border-radius:99px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-weight:700;padding:8px 16px;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--pbg);border-color:var(--pbg);color:var(--pfg)}
+.paper{background:var(--card);border:1.5px solid var(--line);color:var(--ink);border-radius:20px;padding:clamp(16px,3vw,28px);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px}
+.paper textarea{width:100%;min-height:230px;border:1.5px solid var(--line);border-radius:14px;padding:14px;font:16px/1.7 "Noto Sans JP",sans-serif;background:var(--card);color:var(--ink);resize:vertical}
+.paper .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;align-items:center}
+.btn.b{background:var(--deep);color:#fff}
+.btn.k{background:var(--ink);color:var(--bg)}
+.cnt{font-size:13px;color:var(--sub)}
+.tips h3{font-size:18px;margin-bottom:6px}
+.tips ul{margin:0;padding-left:1.2em}
+.tips li{margin:.3em 0}
+
+/* calendar */
+.cal{display:grid;gap:0;position:relative}
+.ev{display:grid;grid-template-columns:7.5em 22px minmax(0,1fr);gap:12px;align-items:start;padding:10px 0}
+.ev .d{font-family:"Dela Gothic One",sans-serif;font-size:17px;text-align:right;line-height:1.3}
+.ev .dot{width:22px;height:22px;border-radius:50%;background:var(--blue);margin-top:2px;position:relative}
+.ev .dot::after{content:"";position:absolute;left:10px;top:22px;width:2px;height:48px;background:var(--line)}
+.ev:last-child .dot::after{display:none}
+.ev.hot .dot{background:var(--pink)}.ev.gold .dot{background:var(--sun2);box-shadow:inset 0 0 0 4px var(--night)}
+.ev b{display:block}
+.ev span{font-size:14px;color:var(--sub)}
+
+/* group */
+.group{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px)}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0}
+.steps li{counter-increment:s;display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.steps li::before{content:counter(s,upper-alpha);font-family:"Dela Gothic One",sans-serif;width:36px;height:36px;border-radius:12px;background:var(--pbg);color:var(--pfg);display:grid;place-items:center}
+
+/* manners */
+.mn{background:var(--blue2)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.two section{background:var(--card);border-radius:18px;padding:18px 20px;border:1.5px solid var(--line)}
+.two ul{margin:8px 0 0;padding-left:1.2em}
+.two li{margin:.35em 0}
+.ok h3{color:var(--primary-strong)}
+.ng h3{color:var(--hot)}
+
+/* 夜のステージ帯（プラム） */
+.night{background:var(--plum);color:#F3F7FF}
+.night h2{color:#fff}
+.night .lead,.night .case .sm{color:#C3D2EE}
+.night .case{border-bottom:1px dashed #6E86C8}
+.night .bar{background:rgba(255,255,255,.1)}
+.night .bar .t{color:#fff}
+.night .take{background:var(--plum2);border-color:var(--mauve)}
+/* フォント：LINE Seed JP に統一 */
+*,*::before,*::after{font-family:"LINE Seed JP",system-ui,sans-serif !important}
+h1,h2,h3,.meter b,.facts b,.ev .d,.rule i,.steps li::before,.hero p.slogan{font-weight:800}
+/* 線アイコン（ページ内に埋め込み、外部読み込みなし） */
+.ic{width:1.1em;height:1.1em;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.18em;margin-right:.35em}
+/* ヒーローの数字は3列（.hero .in の2列指定より優先） */
+.hero .facts{grid-template-columns:repeat(3,minmax(0,1fr))}
+.facts a{color:inherit;text-underline-offset:3px}
+@media(max-width:520px){.hero .facts{grid-template-columns:minmax(0,1fr)}}
+[hidden]{display:none !important}
+nav.scroll a.on{background:var(--primary);color:#fff}nav.scroll a.on .ic{color:#fff}
+.ctw{position:relative}.ctw .ct{max-height:560px;overflow:auto;-webkit-overflow-scrolling:touch}.ctw.open .ct{max-height:none;overflow:visible}.ctw .more{margin:10px 0 0}
+footer .dis{margin:.3em 0 1em;padding-left:1.2em}footer .dis li{margin:.35em 0}
+.pb{display:block;height:.55em}
+.hero{position:relative}
+.hero .htag{display:none}@media(min-width:821px){.hero .in>div:not(.stage)>.tag{display:none}.hero>.in:first-child>div:not(.stage){grid-column:1;grid-row:1}.hero .htag{display:block;grid-column:2;grid-row:1;align-self:start;justify-self:end;margin-top:.3em}.hero .stage{grid-column:2;grid-row:1;align-self:center}.hero h1{margin-top:0}}
+mark{color:inherit;background:none;font-weight:700;text-decoration:underline;text-decoration-color:var(--mk);text-decoration-thickness:4px;text-underline-offset:5px;text-decoration-skip-ink:none}
+@media(max-width:700px){.ct td[data-l="X"]::before{content:"Xアカウント"}}
+.btn.f{background:var(--card);color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+.btn.f img{width:18px;height:18px;margin-right:.45em;border-radius:3px}
+/* 拍手OK回のお願い */
+.hero .tags{font-size:14px;color:var(--hero-sub);margin-top:-.2em}
+.hero .tags b{color:#1A66E8;margin-right:.7em}code.ht{color:light-dark(#1A66E8,#9CC0FF)}
+.req{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px)}
+.req h3{margin-top:4px}
+.req ul,.pri,.flow{padding-left:1.3em;margin:.5em 0 1.2em}
+.req li,.pri li,.flow li{margin:.45em 0}
+.pri a{color:var(--primary-strong);text-underline-offset:3px}
+@media(max-width:820px){.req{grid-template-columns:minmax(0,1fr)}}
+/* 要望の送り先 */
+#contact .ct-toho,#contact .ct-more{background:var(--blue2);border-radius:14px;padding:16px 18px;margin:16px 0}
+#contact .ct-toho p{margin:.3em 0 0}
+#contact small{display:block;font-size:13px;color:var(--sub);margin-top:2px}
+#contact a{color:var(--primary-strong);text-underline-offset:3px}
+.ct{margin:12px 0;border:1.5px solid var(--line);border-radius:14px;background:var(--card);overflow:hidden}
+.ct summary{cursor:pointer;padding:14px 18px;font-weight:800;font-size:17px;display:flex;justify-content:space-between;align-items:center}
+.ct summary span{font-size:13px;font-weight:700;color:var(--sub)}
+.ct table{width:100%;border-collapse:collapse;font-size:15px}
+.ct th,.ct td{padding:10px 14px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+.ct thead th{background:var(--blue2);font-size:13px;color:var(--sub)}
+.ct tbody th{width:30%;font-weight:700}
+.ct td:last-child{width:22%;white-space:nowrap}
+#ctx .ct td:last-child{width:auto;white-space:normal;font-size:14px;color:var(--sub)}#ctx .ct tbody th{width:24%}#ctx .ct td[data-l="X"]{white-space:nowrap}
+.ctf{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0}.ctf label{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:700;color:var(--sub)}.ctf select{min-height:44px;min-width:10em;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:inherit;font-size:16px;padding:6px 10px}
+.un{color:var(--sub);font-size:13px}#contact small.cc{display:inline;font-size:12px;color:var(--sub);margin-left:.3em}#ctx .ct tbody th small{font-weight:400}
+@media(max-width:700px){.ct thead{display:none}.ct tr,.ct th,.ct td{display:block;width:auto !important}.ct tbody th{border-top:1px solid var(--line);padding-bottom:2px}.ct td{border-top:0;padding-top:4px}.ct td::before{content:attr(data-l);display:block;font-size:12px;color:var(--sub)}}
+/* 英字ラベル：明るい地では黄色チップ＋墨色、暗い地では黄色文字 */
+h2[data-en]::before{content:attr(data-en);display:table;margin-bottom:12px;padding:5px 12px 5px 14px;font:900 12px/1.2 "Noto Sans JP",sans-serif;color:#fff;background:#D81B72;border-radius:3px}
+.night h2[data-en]::before{color:#fff;background:#D81B72}
+footer{background:var(--night);color:#d3ddf5}
+footer a{color:#fff}
+footer ul{padding-left:1.2em;margin:.4em 0}
+footer li{font-size:14px;margin:.2em 0}
+
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--accent);color:#222;padding:10px 18px;border-radius:99px;font-weight:700;opacity:0;pointer-events:none;transition:opacity .2s}
+.toast.on{opacity:1}
+@media(prefers-reduced-motion:reduce){.toast{transition:none}}
+
+@media(max-width:820px){
+ .hero .in,.status,.paper,.group,.two{grid-template-columns:minmax(0,1fr)}
+ .lv{grid-template-columns:minmax(0,1fr)}
+ .case{grid-template-columns:minmax(0,1fr);gap:8px}
+}
+@media(max-width:520px){
+ .facts{grid-template-columns:minmax(0,1fr)}
+ .facts div{padding:12px 0 0}
+ .ev{grid-template-columns:5.6em 22px minmax(0,1fr)}
+}
+
+/* 箱を減らしてフラットに */
+.aud section,.lv section,.tc,.two section{background:none;border:0;border-top:2px solid var(--line);border-radius:0;padding:12px 0 6px}
+.aud,.lv,.two{gap:4px 24px}
+.aud q{border-radius:0;background:none;border-left:3px solid var(--primary);padding:2px 0 2px 10px}
+.vs div{border-radius:6px}
+.rule div{background:none;border-radius:0;border-top:1px solid var(--line);padding:10px 0}
+.take{border-radius:6px}
+.paper{background:none;border:0;border-radius:0;padding:0}
+.paper textarea{border-radius:6px}
+#contact .ct-toho,#contact .ct-more{background:none;border-radius:0;border-left:3px solid var(--primary);padding:4px 0 4px 14px}
+.ct{border-radius:6px}
+.stage{border-radius:12px}
+.btn{border-radius:8px}
+/* 投稿ボタンをスマホで1行に */
+@media(max-width:700px){.row:has(#rvfm){flex-wrap:nowrap;gap:8px}.row:has(#rvfm) .btn.f{flex:1 1 0;min-height:38px;padding:6px 8px;font-size:13px;white-space:nowrap}.row:has(#rvfm) .btn.f img{width:16px;height:16px;margin-right:.35em}}
+/* スマホの劇場一覧 */
+@media(max-width:700px){
+#ctx .ct tbody tr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 12px;padding:10px 12px;border-top:1px solid var(--line)}
+#ctx .ct tbody tr:first-child{border-top:0}
+#ctx .ct tbody th,#ctx .ct tbody td{border:0;padding:0;width:auto!important}
+#ctx .ct tbody th{grid-column:1/-1;margin-bottom:4px}
+#ctx .ct tbody th small{display:inline;font-size:13px;color:var(--sub)}
+#ctx .ct tbody th small::before{content:"（"}#ctx .ct tbody th small::after{content:"）"}
+#ctx .ct td::before{content:none}
+#ctx .ct td[data-l="備考"]{grid-column:1/-1;margin-top:4px;font-size:13px}
+#ctx .ct td[data-l="備考"]:empty{display:none}
+#ctx .ct td[data-l="X"]{white-space:normal;word-break:break-all}
+}
+ul.bl{margin:.4em 0 .9em;padding-left:1.2em}ul.bl li{margin:.25em 0}ul.lead.bl{max-width:none}
+.pri .lks{display:flex;flex-wrap:wrap;gap:2px 14px;margin-top:4px;font-size:14px}.pri .lks a{color:var(--primary-strong);font-weight:700;text-underline-offset:3px}
+.night mark{--mk:#FCF150}
+details.mo{border-top:1px solid var(--line)}details.mo:last-child{border-bottom:1px solid var(--line)}
+details.mo>summary{cursor:pointer;list-style:none;padding:16px 0;font-weight:700;font-size:17px}
+details.mo>summary::-webkit-details-marker{display:none}
+details.mo>summary .in{display:flex;justify-content:space-between;align-items:center;gap:12px}
+details.mo>summary .in::after{content:"＋";font-size:20px;color:var(--primary-strong)}
+details.mo[open]>summary .in::after{content:"－"}
+#more{padding-bottom:40px}#more>.in{padding-bottom:8px}
+.aud{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+nav.scroll{display:block;padding:8px 0;overflow:visible}
+nav.scroll .sx{display:flex;gap:6px;overflow-x:auto;white-space:nowrap;padding:0 max(5vw,16px);scrollbar-width:none}
+nav.scroll .sx::-webkit-scrollbar{display:none}
+.fade{--fl:0px;--fr:0px;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 var(--fl),#000 calc(100% - var(--fr)),transparent 100%);mask-image:linear-gradient(to right,transparent 0,#000 var(--fl),#000 calc(100% - var(--fr)),transparent 100%)}
+.fade.l{--fl:32px}.fade.r{--fr:32px}
+#ctx .ctw .ct{width:calc(100vw - 24px);max-width:none;margin-left:calc(50% - 50vw + 12px)}
+#ctx .ctw .more{display:block;margin-left:auto;margin-right:auto}
+details.mo>section>.in{max-width:none}
+/* 展開部：枠なし・全幅 */
+details.mo>section{padding-left:16px;padding-right:16px}
+#ctx .ctw .ct,details.mo .ct{border:0;border-radius:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);width:100vw;margin-left:calc(50% - 50vw)}
+details.mo .paper,details.mo .vs div,details.mo .take,details.mo .alert{border-radius:0}
+/* ハッシュタグをコード風に */
+.hero .tags b,code.ht{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-weight:600;font-size:.92em;background:rgba(26,102,232,.08);border:1px solid rgba(26,102,232,.25);border-radius:4px;padding:1px 6px;display:inline-block;margin:4px .5em 0 0}
+/* 見出しにアクセント、引用は標準ウェイト */
+.aud h3{border-left:4px solid var(--primary);padding-left:10px;line-height:1.2}
+.aud q{font-weight:400;color:var(--sub);border-left-width:2px}
+/* マーカーをトップの見出しと同じ表現に */
+mark,.take b{color:light-dark(#0E1D4A,#FFFFFF);font-weight:700;text-decoration:none;background:linear-gradient(transparent 68%,light-dark(#FCF150,#B8A400) 68%);padding:0 .05em}
+.night mark{background:linear-gradient(transparent 68%,#B8A400 68%);color:#fff}
+/* 文字組み：tofu_frontend「日本語サイトのためのCSS」の指定どおり */
+:where(:root){text-autospace:normal;text-spacing-trim:trim-start;line-break:strict;overflow-wrap:anywhere}
+:where(pre){text-autospace:no-autospace;text-spacing-trim:space-all}
+:where(time){text-autospace:no-autospace}
+:where(input:not([type="button" i],[type="submit" i],[type="reset" i]),textarea,[contenteditable]){text-autospace:no-autospace}
+:where(h1,h2,h3,h4,h5,h6){text-wrap:balance}
+/* 見出しは <wbr> の位置と句読点の後でだけ改行する（Safari は auto-phrase 非対応のため） */
+:where(h1,h2,h3),details.mo>summary{word-break:keep-all;overflow-wrap:anywhere}
+/* 大見出しは行の長さをそろえず、幅いっぱいまで使って折り返す */
+h2{text-wrap:pretty}
+/* マーカー：ピンク */
+mark,.take b,.night mark{color:light-dark(#0E1D4A,#FFFFFF);background:linear-gradient(transparent 62%,light-dark(#FFB3D6,#C2185B) 62%)}
+/* 展開部：もっとできること と同じ幅にそろえる */
+details.mo>section{padding-left:0!important;padding-right:0!important}
+details.mo>section>.in{max-width:1180px}
+#ctx .ctw .ct,details.mo .ct{width:100%!important;margin-left:0!important}
+details.mo .alert,details.mo .take,details.mo .paper,details.mo .vs{margin-left:0;margin-right:0}
+@media(max-width:700px){#ctx small.cc{display:block;margin-left:0}}
+#ctx .ctw .ct{max-height:max(240px,calc(100svh - 330px))}
+.vf{--ft:0px;--fb:0px;-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 var(--ft),#000 calc(100% - var(--fb)),transparent 100%);mask-image:linear-gradient(to bottom,transparent 0,#000 var(--ft),#000 calc(100% - var(--fb)),transparent 100%)}
+.vf.t{--ft:36px}.vf.b{--fb:36px}.ctw.open .ct.vf{-webkit-mask-image:none;mask-image:none}
+details.mo>section.night,details.mo>section.cases{padding-left:16px!important;padding-right:16px!important}
+details.mo>section{padding-top:24px;padding-bottom:40px}
+/* ページ直下の折りたたみは .band の外にあるので、左右の余白を .band と同じにする */
+body>details.mo>summary{padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+body>details.mo>section{padding-left:max(5vw,16px)!important;padding-right:max(5vw,16px)!important}
+nav.scroll .sx>a:first-child{margin-left:auto}nav.scroll .sx>a:last-child{margin-right:auto}
+#ctx .ctw.open .ct{max-height:none;overflow:visible}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+code.ht{margin:0 .2em;vertical-align:baseline;white-space:nowrap}
+.night code.ht{color:#9CC0FF;background:rgba(156,192,255,.1);border-color:rgba(156,192,255,.35)}
+/* 新構成（前提＋PREP）用 */
+.no{display:inline-grid;place-items:center;flex:none;width:1.5em;height:1.5em;border-radius:50%;background:var(--deep);color:#fff;font-style:normal;font-size:.78em;line-height:1;margin-right:.35em;vertical-align:.08em}
+h2 .no{font-size:.62em;vertical-align:.18em}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 24px;margin-top:18px}
+.three section{border-top:2px solid var(--line);padding:12px 0 6px;display:flex;flex-direction:column}
+.three h3{font-size:19px;display:flex;align-items:center;margin-bottom:6px}
+.three p{font-size:15px;margin:.2em 0 .6em}
+.three a.go{margin-top:auto;font-weight:700;font-size:14px;color:var(--primary-strong);text-underline-offset:3px}
+.rule p{margin:0}
+.rule strong{margin-bottom:2px}
+.why-more{margin-top:28px}
+.ex-steps{margin-top:8px}
+.ex-steps a{color:var(--primary-strong);font-weight:700;text-underline-offset:3px}
+.lv .note{margin:.2em 0 0}
+.lv h3 span{display:flex;align-items:center}
+.sum-lead{font-size:clamp(17px,2vw,21px);font-weight:700;margin:.2em 0 1em}
+#manner{margin-top:clamp(28px,4vw,48px)}
+#manner h3.mh{font-size:clamp(22px,3vw,30px);margin-bottom:.4em}
+@media(max-width:820px){.three{grid-template-columns:minmax(0,1fr)}}
+#ex3{padding-bottom:40px}#ex3>.in{padding-bottom:8px}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+<symbol id="i-trend" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></symbol>
+<symbol id="i-send" viewBox="0 0 24 24"><path d="M10 14L21 3"/><path d="M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1L21 3"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 12l2 2 4-4"/></symbol>
+<symbol id="i-seat" viewBox="0 0 24 24"><path d="M5 11V7a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v4"/><path d="M3 11a2 2 0 0 1 4 0v3h10v-3a2 2 0 0 1 4 0v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M6 18v2M18 18v2"/></symbol>
+<symbol id="i-msg" viewBox="0 0 24 24"><path d="M8 9h8M8 13h6"/><path d="M18 4a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3h-5l-5 3v-3H6a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3z"/></symbol>
+<symbol id="i-pencil" viewBox="0 0 24 24"><path d="M4 20h4L18.5 9.5a2.83 2.83 0 0 0-4-4L4 16v4"/><path d="M13.5 6.5l4 4"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="7" r="4"/><path d="M3 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/><path d="M16 3.13a4 4 0 0 1 0 7.75M21 21v-2a4 4 0 0 0-3-3.85"/></symbol>
+<symbol id="i-cal" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M16 3v4M8 3v4M4 11h16"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M19.5 12.57L12 20l-7.5-7.43A5 5 0 1 1 12 6.01a5 5 0 1 1 7.5 6.57"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></symbol>
+<symbol id="i-ticket" viewBox="0 0 24 24"><path d="M15 5v2M15 11v2M15 17v2"/><path d="M5 5h14a2 2 0 0 1 2 2v3a2 2 0 0 0 0 4v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-3a2 2 0 0 0 0-4V7a2 2 0 0 1 2-2"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><circle cx="12" cy="11" r="3"/><path d="M17.66 16.66L13.41 20.9a2 2 0 0 1-2.83 0l-4.24-4.24a8 8 0 1 1 11.32 0z"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4l11.73 16H20L8.27 4z"/><path d="M4 20l6.77-6.77M13.23 10.77L20 4"/></symbol>
+</defs></svg>
+
+<header class="band" style="padding-block:20px">
+ <div class="in"><a href="/">← ワンダンス応援ガイドに戻る</a></div>
+</header>
+<section class="band" style="padding-bottom:0">
+ <div class="in"><ul class="bl note"><li>このページは、応援上映（拍手・声出しOK回）を劇場にお願いしたい人のためのページです。</li><li>応援上映を嫌う人や、静かに観たい人もいます。決めるのは劇場と配給です。お願いは、自分が通う劇場に1人1回だけにしてください。</li></ul></div>
+</section>
+<section class="band" id="request">
+ <div class="in">
+  <h2 data-en="REQUEST">拍手・声出しOK回を、<wbr>劇場に<wbr>お願いする</h2>
+  <ul class="bl lead"><li>応援上映の実現を目指すなら、いちばん届くのは各劇場と配給のお問い合わせフォームです。</li><li>Xは「行きたい人がこれだけいる」を見せるために使い、劇場アカウントへのメンションは控えめにします。</li></ul>
+  <div class="req">
+   <div>
+    <h3>フォームを<wbr>おすすめする理由</h3>
+    <ul>
+     <li>応援上映は、通常の上映とは違うルールで開かれます。劇場ごとの追加ルールや、静かに観たい人との分け方、スタッフの声がけや中止の判断まで決めたうえで行われています。スタンディング応援上映の例では、本社の番組編成と劇場支配人の承諾、両隣のスクリーンに音が響かないことが条件として語られています。SNSの盛り上がりだけで決まるものではないと思います。</li>
+     <li>劇場のXは館ごとに運用されているものもありますが、担当の方に届くかどうかは分かりません。お問い合わせフォームは意見を受け付ける公式の窓口で、<a href="https://help.tohotheater.jp/helpdesk?category_id=2&amp;site_domain=default" target="_blank" rel="noopener">TOHOシネマズのフォーム</a>には劇場名を書く欄もあります。希望を記録として残すなら、フォームや劇場宛てのメールがいちばん確かだと思います。</li>
+     <li>同じ文面の大量送信やメンションの連打は、圧力やスパムに見えて、作品とファンの印象を下げてしまいます。</li>
+    </ul>
+    <ul class="bl note"><li>参考：<a href="https://www.soundhouse.co.jp/contents/feature/index?post=690" target="_blank" rel="noopener">スタンディング応援上映の実施条件</a>／<a href="https://uruwashi.toho-movie.jp/news/20261129001.html" target="_blank" rel="noopener">応援上映のルールの例（東宝）</a>／<a href="https://news.aniplex.co.jp/detail.html?id=71768" target="_blank" rel="noopener">応援上映のルールの例（アニプレックス）</a>／<a href="https://www.uplink.co.jp/info/map/" target="_blank" rel="noopener">アップリンク吉祥寺のお問い合わせ先</a>。</li><li>どの応援上映にも配給の許可が必要か、フォームが必ず編成担当に届くかまでは確かめられていません。</li></ul>
+    <h3>進め方</h3>
+    <ol class="flow">
+     <li>満席の回を作り、日付と時刻を事実として記録する</li>
+     <li>#ワンダンス応援上映希望 で「行きたい」を見えるようにする</li>
+     <li>自分が通う劇場へ、フォームで1回だけ送る</li>
+     <li>まずは1回だけの試し開催を提案する</li>
+     <li>決まったら満席にして、次の開催につなげる</li>
+    </ol>
+   </div>
+   <div>
+    <h3>お願いする形：<wbr>拍手・声出しOK回</h3>
+    <p>「応援上映」という言葉からペンライトを思い浮かべる人もいるので、映画好きやダンス関係者にも伝わるよう、中身を具体的に書きます。</p>
+    <p><b>OKにしたいこと</b>：ダンスバトルや決めの場面での拍手、リズムに合わせた手拍子、短い歓声</p>
+    <p><b>しないこと</b>：上映中ずっとの私語、歌うこと、立って踊ること、撮影。座ったまま観ます</p>
+    <p><b>ペンライトやうちわ</b>：劇場と配給の判断にまかせ、条件にはしません</p>
+    <p><b>試し方</b>：通常の上映とは別の回として、小さめのスクリーンで、週末の夕方か平日の夜に1回だけ。静かに観たい人の回とは分けます</p>
+   </div>
+  </div>
+  <h3 style="margin-top:24px">満席の報告<wbr>（12/12以降、<wbr>通常上映の回）</h3>
+  <ul class="bl note"><li>12/13 14:20〜14:28にXで12/12以降の満席報告を探し、上映回まで確認できたのは次の3件でした。個人の方の投稿は、ご本人への配慮からリンクしていません。</li><li>いずれも通常の上映回です。舞台挨拶などイベント回の満席は、通常回の需要とは分けて考えています。</li></ul>
+  <ul class="pri">
+   <li><b>アップリンク吉祥寺</b>：12/12 16:10の回が満席。劇場の公式アカウントが「満席」「劇場での販売も終了」と投稿（<a href="https://x.com/uplink_joji/status/2131640549644128315">投稿</a>）</li>
+   <li><b>TOHOシネマズ渋谷</b>：12/12 16:45の回が完売（Xでの報告を確認）</li>
+   <li><b>TOHOシネマズ梅田</b>：12/12 18:45の回が完売・満員。Xでの複数の報告と、チケットや掲示板の写真で確認</li>
+  </ul>
+  <h3 style="margin-top:20px">応援上映の<wbr>実績がある劇場<wbr>（参考）</h3>
+  <ul class="bl note"><li>応援上映の実績は、12/13時点でWebで確認できた範囲です。実績があっても、その劇場だけで開催を決められるとは限りません。</li><li>送るのは、自分が実際に通う劇場だけにしてください。このリストの劇場に集中して送る必要はありません。</li></ul>
+  <ul class="pri">
+   <li><b>アップリンク吉祥寺</b>：12/12の通常回が劇場の公式発表で満席。ミニシアターでイベント編成の実績があり、監督の登壇とも相性がよい劇場です。開業時には絶叫・応援上映の企画実績があります（<a href="https://eiga.com/news/20181128/1/" target="_blank" rel="noopener">映画.com</a>）<span class="lks"><span><a href="https://joji.uplink.co.jp/" target="_blank" rel="noopener">公式サイト</a></span><span>問い合わせ先は公式サイトに載っています</span></span></li>
+   <li><b>TOHOシネマズ梅田</b>：12/12 18:45の回が完売・満員で、満席の記録がはっきりしている劇場です。ただしチェーンの本部が判断することが多く、この劇場のフォームだけでは決まらないかもしれません。応援上映の開催実績が豊富な劇場です（配給主導の全国企画が中心）（<a href="https://www.tohotheater.jp/theater/037/info/event/godzillaminuszero-ouen.html" target="_blank" rel="noopener">例</a>）<span class="lks"><span><a href="https://www.tohotheater.jp/net/schedule/037/TNPI2000J01.do" target="_blank" rel="noopener">公式サイト</a></span><span><a href="https://help.tohotheater.jp/helpdesk?category_id=2&amp;site_domain=default" target="_blank" rel="noopener">問い合わせフォーム</a><small class="cc">（チェーン共通）</small></span><span><a href="https://x.com/tohocinemas_m" target="_blank" rel="noopener">@tohocinemas_m</a><small class="cc">（チェーン共通）</small></span></span></li>
+   <li><b>TOHOシネマズ渋谷</b>：12/12 16:45の回が完売。都心で観たい人が集まっている場所として考えます。応援上映の開催実績が豊富な劇場です（配給主導の全国企画が中心）（<a href="https://www.tohotheater.jp/theater/043/info/event/kimetsumugenjyohen1-ouen0215.html" target="_blank" rel="noopener">例</a>）<span class="lks"><span><a href="https://www.tohotheater.jp/net/schedule/043/TNPI2000J01.do" target="_blank" rel="noopener">公式サイト</a></span><span><a href="https://help.tohotheater.jp/helpdesk?category_id=2&amp;site_domain=default" target="_blank" rel="noopener">問い合わせフォーム</a><small class="cc">（チェーン共通）</small></span><span><a href="https://x.com/tohocinemas_m" target="_blank" rel="noopener">@tohocinemas_m</a><small class="cc">（チェーン共通）</small></span></span></li>
+   <li><b>立川シネマシティ</b>：12/15に監督と脚本家のトーク回。満席の記録は未確認ですが、イベント上映に積極的な劇場なので、拍手OK回の相談先に向いています。応援上映（ライブスタイル上映）の発祥の劇場です<span class="lks"><span><a href="https://cinemacity.co.jp/" target="_blank" rel="noopener">公式サイト</a></span><span><a href="https://cinemacity.co.jp/bmenu/contact.html" target="_blank" rel="noopener">問い合わせフォーム</a></span><span><a href="https://x.com/cinemacity_jp" target="_blank" rel="noopener">@cinemacity_jp</a></span></span></li>
+   <li><b>ローソン・ユナイテッドシネマ STYLE-S みなとみらい</b>：12/12の公開御礼イベントの会場で、通常回も比較的健闘しています。シネコンでの試し開催の候補です。ライブ映像の声出しOK応援上映などの実績があります（<a href="https://www.unitedcinemas.jp/minatomirai/information.php?info=80833" target="_blank" rel="noopener">例</a>）<span class="lks"><span><a href="https://www.unitedcinemas.jp/minatomirai/" target="_blank" rel="noopener">公式サイト</a></span><span><a href="https://www.unitedcinemas.jp/minatomirai/inquiry2.php" target="_blank" rel="noopener">問い合わせフォーム</a></span><span><a href="https://x.com/UNITED_CINEMAS" target="_blank" rel="noopener">@UNITED_CINEMAS</a><small class="cc">（チェーン共通）</small></span></span></li>
+  </ul>
+  <div class="paper" style="margin-top:20px">
+   <div>
+    <label for="ftxt" class="note">フォームに送る文の下書き（自分の言葉に直してから送ってください）</label>
+    <textarea id="ftxt" style="min-height:420px">件名：映画『ワンダンス』拍手・声出しOK回の開催希望
+
+（劇場名）ご担当者さま
+
+一人の観客として、ご相談させてください。公式や関係者ではありません。
+（○月○日○時）の回で『ワンダンス』を観ました。今回で（○）回目で、また観に行くつもりです。（満席やほぼ満席だった回があれば、日付と時刻だけを事実として）
+
+もし可能でしたら、通常の上映とは別に、座ったまま・撮影なしで、ダンスの場面で拍手や短い歓声を出せる回を、1回だけ試していただけないでしょうか。
+（週末の夕方／平日の夜）だと、（友人やダンス仲間○人）と一緒に伺えます。
+
+開催が難しい場合でも、上映の継続や再上映を考える際の参考にしていただけたらうれしいです。
+お返事はお気づかいなく。ご検討いただけたら幸いです。</textarea>
+    <div class="row"><button class="btn b" id="fcopy" type="button"><svg class="ic" aria-hidden="true"><use href="#i-copy"/></svg>コピーする</button><a class="btn y" href="/#contact"><svg class="ic" aria-hidden="true"><use href="#i-send"/></svg>送り先を探す</a></div>
+   </div>
+   <div class="tips">
+    <h3>送るときの約束</h3>
+    <ul>
+     <li>自分が実際に通う劇場へ、1人1回だけ</li>
+     <li>この下書きをそのまま大勢で送らない。必ず自分の言葉に直す</li>
+     <li>満席でなかった回を満席と書かない</li>
+     <li>配給のハピネットファントム・スタジオの一般向け窓口は、まだ確認できていません。報道関係者向けの連絡先には送らない</li>
+    </ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<footer class="band">
+ <div class="in">
+  <p><b>このサイトについて</b></p>
+  <ul class="dis"><li>映画『ワンダンス』のファン（<a href="https://twitter.com/yuya" target="_blank" rel="noopener">@yuya</a>）が作った非公式の応援ガイドです。</li><li>配給会社・製作委員会・劇場とは関係ありません。</li><li>情報は2026年12月13日時点で確認したもので、上映時間や劇場は変わります。</li><li>最新の情報は公式サイトと各劇場のサイトで確認してください。</li></ul>
+  <p><b>免責事項</b></p>
+  <ul class="dis">
+   <li>このページは、いちファンが個人で作ったものです。配給会社・製作委員会・出演者・劇場とは関係がないので、このページについて公式や劇場に問い合わせることはお控えください。</li>
+   <li>載せている情報はできるかぎり確かめていますが、正確さや最新であることは保証できません。</li>
+   <li>上映の延長や応援上映を開くかどうかは、劇場と配給が決めることです。このページの提案どおりになることを約束するものではありません。</li>
+   <li>このページを参考にした行動は、ご自身の判断と責任でお願いします。劇場のスタッフ、ほかのお客さん、出演者の方の迷惑になることはしないでください。</li>
+   <li>このページの利用によって起きたトラブルや損害について、作成者は責任を負えません。</li>
+   <li>作品名・画像・文章などの権利は、それぞれの権利者にあります。内容の誤りや、権利者の方からの修正・削除のご依頼は <a href="https://twitter.com/yuya" target="_blank" rel="noopener">@yuya</a> までご連絡ください。確認して対応します。</li>
+  </ul>
+  <p><b>出典</b></p>
+  <ul>
+   <li><a href="https://happinet-phantom.com/wandance/">映画『ワンダンス』公式サイト</a>（特典第2弾、Filmarks初日満足度2位）／ 公式X <a href="https://x.com/wandance_movie">@wandance_movie</a></li>
+   <li><a href="https://eiga.com/movie/106383/">映画.com 作品ページ</a>（公開日、上映時間、区分、ユーザー評価）</li>
+   <li><a href="https://movie.jorudan.co.jp/film/103111/schedule/">ジョルダン 上映館一覧</a>／<a href="https://movie.jorudan.co.jp/theater/1002039/schedule/">アップリンク吉祥寺の上映時間</a></li>
+   <li><a href="https://eigajoho.com/archives/286513">映画情報どっとこむ：『雪子 a.k.a.』劇場追加</a></li>
+   <li><a href="https://news.dellows.jp/1624745/">舞台「ワンダンス on STAGE」日程</a></li>
+   <li><a href="https://www.cinematoday.jp/page/A0007053">シネマトゥデイ：シネマ・ロサの記事</a></li>
+  </ul>
+ </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+(()=>{const toast=document.getElementById('toast');let tt;
+function say(m){toast.textContent=m;toast.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>toast.classList.remove('on'),1800)}
+function cp(el){const v=el.value;const fb=()=>{el.focus();el.select();try{document.execCommand('copy');say('コピーしました')}catch(e){say('選択したので、そのままコピーしてください')}};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(v).then(()=>say('コピーしました'),fb)}else fb()}
+document.getElementById('fcopy').addEventListener('click',()=>cp(document.getElementById('ftxt')));})();
+</script>
+<!-- 編集モード：URLに ?edit を付けたときだけ動く -->
+<style>
+.em-on [data-em]{outline:1px dashed rgba(26,102,232,.35);outline-offset:2px;cursor:text}
+.em-on [data-em]:focus{outline:2px solid #1A66E8;background:rgba(26,102,232,.06)}
+.em-on [data-em].em-ch{outline:2px solid #E8337A}
+#em-bar{position:fixed;left:50%;bottom:12px;transform:translateX(-50%);z-index:9999;display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:center;background:#0E1D4A;color:#fff;border-radius:14px;padding:8px 12px;font:700 14px/1.4 system-ui,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.3);max-width:calc(100vw - 24px)}
+#em-bar button{font:inherit;border:0;border-radius:10px;padding:8px 12px;cursor:pointer;background:#fff;color:#0E1D4A}
+#em-bar button.p{background:#E8337A;color:#fff}
+#em-bar .msg{font-weight:400;font-size:12px;opacity:.85}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+</style>
+<script>
+(()=>{
+if(!/[?&]edit\b/.test(location.search))return;
+const KEY='wd-edit-v1';
+const SEL='h1,h2,h3,h4,p,li,q,summary .in,dt,dd,td,th,figcaption,blockquote,.ev b,.ev span,.ev .d,.tc .do,.lead';
+const SKIP='nav,button,textarea,input,select,#em-bar,script,style,.tabs,#ctx';
+const norm=s=>s.replace(/\s+/g,' ').trim();
+let els=[],orig=[],saved={};
+try{saved=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+const sectionOf=el=>{const d=el.closest('details');if(d){const s=d.querySelector('summary');if(s)return norm(s.textContent)}
+ const sec=el.closest('section[id],header,footer');if(!sec)return '';const h=sec.querySelector('h2,h1');return h?norm(h.textContent):(sec.tagName==='FOOTER'?'フッター':'')};
+const bar=document.createElement('div');bar.id='em-bar';
+bar.innerHTML='<span>編集モード</span><span class="n">変更 0件</span><button class="p" data-a="copy">変更点をコピー</button><button data-a="reset">全部元に戻す</button><span class="msg"></span>';
+const say=t=>{const m=bar.querySelector('.msg');m.textContent=t;clearTimeout(say.t);say.t=setTimeout(()=>m.textContent='',2500)};
+const changes=()=>els.map((el,i)=>({i,el,a:orig[i],b:norm(el.innerText)})).filter(c=>c.a!==c.b);
+const update=()=>{const c=changes();bar.querySelector('.n').textContent='変更 '+c.length+'件';
+ els.forEach(el=>el.classList.remove('em-ch'));c.forEach(x=>x.el.classList.add('em-ch'));
+ const o={};c.forEach(x=>o[x.i]={a:x.a,h:x.el.innerHTML});localStorage.setItem(KEY,JSON.stringify(o))};
+const setup=()=>{
+ document.documentElement.classList.add('em-on');
+ const all=[...document.querySelectorAll(SEL)].filter(el=>!el.closest(SKIP)&&norm(el.textContent));
+ els=all.filter(el=>!all.some(o=>o!==el&&o.contains(el)));
+ els.forEach((el,i)=>{orig[i]=norm(el.innerText);el.dataset.em=i;el.contentEditable='true';el.spellcheck=false;
+  const s=saved[i];if(s&&s.a===orig[i])el.innerHTML=s.h;});
+ document.body.appendChild(bar);update();
+};
+document.addEventListener('click',e=>{if(e.target.closest('[data-em] a')){e.preventDefault()}
+ const sm=e.target.closest('summary');if(sm&&e.target.closest('[data-em]')){e.preventDefault()}},true);
+document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.closest&&e.target.closest('[data-em]')){e.preventDefault()}},true);
+document.addEventListener('input',e=>{if(e.target.closest&&e.target.closest('[data-em]'))update()});
+document.addEventListener('paste',e=>{const t=e.target.closest&&e.target.closest('[data-em]');if(!t)return;e.preventDefault();document.execCommand('insertText',false,(e.clipboardData||window.clipboardData).getData('text/plain'))});
+bar.addEventListener('click',e=>{const a=e.target.dataset.a;
+ if(a==='copy'){const c=changes();if(!c.length){say('変更はまだありません');return}
+  const t='ワンダンス応援ガイドの文言修正（'+c.length+'件）\n\n'+c.map((x,k)=>`[${k+1}] ${sectionOf(x.el)}\n元: ${x.a}\n新: ${x.b}`).join('\n\n');
+  const fb=()=>{const ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');say('コピーしました')}catch(_){say('コピーできませんでした')}ta.remove()};
+  navigator.clipboard&&navigator.clipboard.writeText?navigator.clipboard.writeText(t).then(()=>say('コピーしました'),fb):fb()}
+ if(a==='reset'){if(!confirm('このブラウザで行った変更を全部元に戻しますか？'))return;localStorage.removeItem(KEY);location.reload()}
+});
+// 劇場リストなどJSで作る部分が描かれてから有効にする
+const go=()=>setTimeout(setup,800);
+document.readyState==='complete'?go():addEventListener('load',go);
+})();
+</script>
+<script>
+/* 本文中の #ハッシュタグ を、トップのタグと同じ見た目にする */
+(()=>{const RE=/#[^\s#、。，,（）()「」『』！？!?：:・]+/g;
+const run=()=>{const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:n=>{const p=n.parentElement;if(!p||p.closest('textarea,script,style,code,.hero .tags,#em-bar,a'))return NodeFilter.FILTER_REJECT;return /#[^\s#]/.test(n.nodeValue)?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT}});
+const ns=[];while(w.nextNode())ns.push(w.currentNode);
+ns.forEach(n=>{const t=n.nodeValue;RE.lastIndex=0;if(!RE.test(t))return;const f=document.createDocumentFragment();let i=0;t.replace(RE,(m,o)=>{f.append(t.slice(i,o));const c=document.createElement('code');c.className='ht';c.textContent=m;f.append(c);i=o+m.length;return m});f.append(t.slice(i));n.replaceWith(f)})};
+document.readyState==='complete'?setTimeout(run,300):addEventListener('load',()=>setTimeout(run,300))})();
+</script>
+</body>
+</html>
