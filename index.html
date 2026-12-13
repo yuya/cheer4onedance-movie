@@ -321,8 +321,6 @@ mark,.take b{color:light-dark(#0E1D4A,#FFFFFF);font-weight:700;text-decoration:n
 /* 字間：cinemaladder と同じ指定 */
 :where(:root){text-autospace:normal;text-spacing-trim:trim-start;line-break:strict;overflow-wrap:anywhere}
 body{font-feature-settings:"palt" 1}
-:where(h1,h2,h3,h4){text-wrap:balance;word-break:auto-phrase}
-:where(p,li,dd,td,.note,.lead){font-feature-settings:"halt" 1}
 :where(textarea,input,pre){text-autospace:no-autospace;text-spacing-trim:space-all;font-feature-settings:normal}
 /* マーカー：ピンク */
 mark,.take b,.night mark{color:light-dark(#0E1D4A,#FFFFFF);background:linear-gradient(transparent 62%,light-dark(#FFB3D6,#C2185B) 62%)}
@@ -331,6 +329,11 @@ details.mo>section{padding-left:0!important;padding-right:0!important}
 details.mo>section>.in{max-width:1180px}
 #ctx .ctw .ct,details.mo .ct{width:100%!important;margin-left:0!important}
 details.mo .alert,details.mo .take,details.mo .paper,details.mo .vs{margin-left:0;margin-right:0}
+@media(max-width:700px){#ctx small.cc{display:block;margin-left:0}}
+#ctx .ctw .ct{max-height:max(240px,calc(100svh - 330px))}
+.vf{--ft:0px;--fb:0px;-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 var(--ft),#000 calc(100% - var(--fb)),transparent 100%);mask-image:linear-gradient(to bottom,transparent 0,#000 var(--ft),#000 calc(100% - var(--fb)),transparent 100%)}
+.vf.t{--ft:36px}.vf.b{--fb:36px}.ctw.open .ct.vf{-webkit-mask-image:none;mask-image:none}
+details.mo>section.night{padding-left:16px!important;padding-right:16px!important}
 </style>
 </head>
 <body>
@@ -928,6 +931,14 @@ if(location.hash)open(location.hash.slice(1));})();
 const add=el=>{if(!el||el.dataset.fd)return;el.dataset.fd=1;el.classList.add('fade');el.addEventListener('scroll',()=>upd(el),{passive:true});upd(el)};
 const scan=()=>{document.querySelectorAll('nav.scroll .sx,.tabs').forEach(add);document.querySelectorAll('.fade').forEach(upd)};
 scan();addEventListener('resize',scan);addEventListener('load',scan);setTimeout(scan,800)})();
+</script>
+<script>
+(()=>{const u=el=>{const m=el.scrollHeight-el.clientHeight;el.classList.toggle('t',el.scrollTop>2);el.classList.toggle('b',el.scrollTop<m-2)};
+const scan=()=>document.querySelectorAll('.ctw .ct').forEach(el=>{el.classList.add('vf');u(el)});
+document.addEventListener('scroll',e=>{const el=e.target;if(el&&el.classList&&el.classList.contains('vf'))u(el)},true);
+['change','click','toggle'].forEach(ev=>document.addEventListener(ev,()=>setTimeout(scan,50),true));
+addEventListener('resize',scan);addEventListener('load',scan);setTimeout(scan,600);setTimeout(scan,2000);
+new MutationObserver(()=>setTimeout(scan,30)).observe(document.getElementById('ctx')||document.body,{childList:true,subtree:true});})();
 </script>
 </body>
 </html>
