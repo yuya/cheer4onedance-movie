@@ -258,6 +258,35 @@ footer li{font-size:14px;margin:.2em 0}
  .facts div{padding:12px 0 0}
  .ev{grid-template-columns:5.6em 22px minmax(0,1fr)}
 }
+
+/* 箱を減らしてフラットに */
+.aud section,.lv section,.tc,.two section{background:none;border:0;border-top:2px solid var(--line);border-radius:0;padding:12px 0 6px}
+.aud,.lv,.two{gap:4px 24px}
+.aud q{border-radius:0;background:none;border-left:3px solid var(--primary);padding:2px 0 2px 10px}
+.vs div{border-radius:6px}
+.rule div{background:none;border-radius:0;border-top:1px solid var(--line);padding:10px 0}
+.take{border-radius:6px}
+.paper{background:none;border:0;border-radius:0;padding:0}
+.paper textarea{border-radius:6px}
+#contact .ct-toho,#contact .ct-more{background:none;border-radius:0;border-left:3px solid var(--primary);padding:4px 0 4px 14px}
+.ct{border-radius:6px}
+.stage{border-radius:12px}
+.btn{border-radius:8px}
+/* 投稿ボタンをスマホで1行に */
+@media(max-width:700px){.row:has(#rvfm){flex-wrap:nowrap;gap:8px}.row:has(#rvfm) .btn.f{flex:1 1 0;min-height:38px;padding:6px 8px;font-size:13px;white-space:nowrap}.row:has(#rvfm) .btn.f img{width:16px;height:16px;margin-right:.35em}}
+/* スマホの劇場一覧 */
+@media(max-width:700px){
+#ctx .ct tbody tr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 12px;padding:10px 12px;border-top:1px solid var(--line)}
+#ctx .ct tbody tr:first-child{border-top:0}
+#ctx .ct tbody th,#ctx .ct tbody td{border:0;padding:0;width:auto!important}
+#ctx .ct tbody th{grid-column:1/-1;margin-bottom:4px}
+#ctx .ct tbody th small{display:inline;font-size:13px;color:var(--sub)}
+#ctx .ct tbody th small::before{content:"（"}#ctx .ct tbody th small::after{content:"）"}
+#ctx .ct td::before{content:none}
+#ctx .ct td[data-l="備考"]{grid-column:1/-1;margin-top:4px;font-size:13px}
+#ctx .ct td[data-l="備考"]:empty{display:none}
+#ctx .ct td[data-l="X"]{white-space:normal;word-break:break-all}
+}
 </style>
 </head>
 <body>
@@ -634,7 +663,6 @@ footer li{font-size:14px;margin:.2em 0}
     <li>許可された回以外で、拍手や声出しを始める</li>
     <li>開催が決まったように見える告知をする。満席でない回を満席と書く</li>
     <li>席を買って行かない、特典を転売する</li>
-    <li>吃音のある人の気持ちを勝手に代弁する</li>
    </ul></section>
   </div>
  </div>
