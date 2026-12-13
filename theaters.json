@@ -3,7 +3,7 @@
   "checked": "2026-12-13",
   "about": [
     "いちファンがまとめた非公式のリストです。",
-    "上映状況は status.csv にあり、name で対応します。",
+    "上映状況は status.json にあり、name で対応します。",
     "chain が null でない劇場は、chains[chain] の共通窓口から送り、本文に劇場名を書きます。x と contact はその劇場個別の窓口です。",
     "site は劇場の公式サイト（見つからなかった劇場は null）。",
     "電話番号は載せていません。未確認の項目は空の配列です。",
@@ -22,10 +22,7 @@
       "x": [
         "https://x.com/UNITED_CINEMAS"
       ],
-      "contact": [],
-      "note": [
-        "問い合わせ: 劇場別フォーム（unitedcinemas.jp の各劇場ページ内 inquiry2.php 等。単一の共通フォームは未確認）"
-      ]
+      "contact": []
     },
     "イオンシネマ": {
       "x": [
@@ -62,10 +59,7 @@
       "x": [
         "https://x.com/UNITED_CINEMAS"
       ],
-      "contact": [],
-      "note": [
-        "問い合わせ: 劇場別ページ（unitedcinemas.jp の各劇場ページ内。単一の共通フォームは未確認）"
-      ]
+      "contact": []
     },
     "T・ジョイ系（東映）": {
       "x": [
