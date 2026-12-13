@@ -171,7 +171,7 @@ nav.scroll a{flex:none;text-decoration:none;font-weight:700;font-size:14px;paddi
 .group{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px)}
 .steps{counter-reset:s;list-style:none;padding:0;margin:0}
 .steps li{counter-increment:s;display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}
-.steps li::before{content:counter(s);font-family:"Dela Gothic One",sans-serif;width:36px;height:36px;border-radius:12px;background:var(--pbg);color:var(--pfg);display:grid;place-items:center}
+.steps li::before{content:counter(s,upper-alpha);font-family:"Dela Gothic One",sans-serif;width:36px;height:36px;border-radius:12px;background:var(--pbg);color:var(--pfg);display:grid;place-items:center}
 
 /* manners */
 .mn{background:var(--blue2)}
