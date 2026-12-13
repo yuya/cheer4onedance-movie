@@ -318,6 +318,19 @@ details.mo .paper,details.mo .vs div,details.mo .take,details.mo .alert{border-r
 /* マーカーをトップの見出しと同じ表現に */
 mark,.take b{color:light-dark(#0E1D4A,#FFFFFF);font-weight:700;text-decoration:none;background:linear-gradient(transparent 68%,light-dark(#FCF150,#B8A400) 68%);padding:0 .05em}
 .night mark{background:linear-gradient(transparent 68%,#B8A400 68%);color:#fff}
+/* 字間：cinemaladder と同じ指定 */
+:where(:root){text-autospace:normal;text-spacing-trim:trim-start;line-break:strict;overflow-wrap:anywhere}
+body{font-feature-settings:"palt" 1}
+:where(h1,h2,h3,h4){text-wrap:balance;word-break:auto-phrase}
+:where(p,li,dd,td,.note,.lead){font-feature-settings:"halt" 1}
+:where(textarea,input,pre){text-autospace:no-autospace;text-spacing-trim:space-all;font-feature-settings:normal}
+/* マーカー：ピンク */
+mark,.take b,.night mark{color:light-dark(#0E1D4A,#FFFFFF);background:linear-gradient(transparent 62%,light-dark(#FFB3D6,#C2185B) 62%)}
+/* 展開部：もっとできること と同じ幅にそろえる */
+details.mo>section{padding-left:0!important;padding-right:0!important}
+details.mo>section>.in{max-width:1180px}
+#ctx .ctw .ct,details.mo .ct{width:100%!important;margin-left:0!important}
+details.mo .alert,details.mo .take,details.mo .paper,details.mo .vs{margin-left:0;margin-right:0}
 </style>
 </head>
 <body>
