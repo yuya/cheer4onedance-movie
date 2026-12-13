@@ -290,6 +290,13 @@ footer li{font-size:14px;margin:.2em 0}
 ul.bl{margin:.4em 0 .9em;padding-left:1.2em}ul.bl li{margin:.25em 0}ul.lead.bl{max-width:46em}
 .pri .lks{display:flex;flex-wrap:wrap;gap:2px 14px;margin-top:4px;font-size:14px}.pri .lks a{color:var(--primary-strong);font-weight:700;text-underline-offset:3px}
 .night mark{--mk:#FCF150}
+details.mo{border-top:1px solid var(--line)}details.mo:last-child{border-bottom:1px solid var(--line)}
+details.mo>summary{cursor:pointer;list-style:none;padding:16px 0;font-weight:700;font-size:17px}
+details.mo>summary::-webkit-details-marker{display:none}
+details.mo>summary .in{display:flex;justify-content:space-between;align-items:center;gap:12px}
+details.mo>summary .in::after{content:"＋";font-size:20px;color:var(--primary-strong)}
+details.mo[open]>summary .in::after{content:"－"}
+#more{padding-bottom:40px}#more>.in{padding-bottom:8px}
 </style>
 </head>
 <body>
@@ -321,7 +328,7 @@ ul.bl{margin:.4em 0 .9em;padding-left:1.2em}ul.bl li{margin:.25em 0}ul.lead.bl{m
    <p>公開からここまで劇場がにぎわっているのは、出演者を応援するファンの熱量がとても大きいと思います。<span class="pb"></span>その熱を、映画好きやダンス好き、まだこの作品に出会っていない人にもつないでいけたら、上映はより長く続くかもしれません。<span class="pb"></span>今日からできることを、ここにまとめました。</p>
    <div class="cta">
     <a class="btn y" href="#reach">広げ方のヒントを見る</a>
-    <a class="btn w" href="https://movie.jorudan.co.jp/film/103111/schedule/">上映館を探す</a>
+    <a class="btn w" href="#posts">感想を書く</a>
    </div>
   </div>
   <span class="tag htag">いちファンが作った非公式ガイド</span>
@@ -355,17 +362,124 @@ ul.bl{margin:.4em 0 .9em;padding-left:1.2em}ul.bl li{margin:.25em 0}ul.lead.bl{m
 </header>
 
 <nav class="scroll" aria-label="ページ内リンク">
- <a href="#now"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg>いまの状況</a><a href="#why"><svg class="ic" aria-hidden="true"><use href="#i-trend"/></svg>過去の事例</a><a href="#reach"><svg class="ic" aria-hidden="true"><use href="#i-send"/></svg>届け方</a><a href="#todo"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>やることリスト</a><a href="#relay"><svg class="ic" aria-hidden="true"><use href="#i-seat"/></svg>満席リレー</a><a href="#request"><svg class="ic" aria-hidden="true"><use href="#i-msg"/></svg>拍手OK回</a><a href="#contact"><svg class="ic" aria-hidden="true"><use href="#i-send"/></svg>送り先</a><a href="#posts"><svg class="ic" aria-hidden="true"><use href="#i-pencil"/></svg>投稿テンプレ</a><a href="#group"><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg>仲間と観る</a><a href="#cal"><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg>カレンダー</a><a href="#manner"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg>マナー</a>
+ <a href="#reach"><svg class="ic" aria-hidden="true"><use href="#i-send"/></svg>届け方</a><a href="#posts"><svg class="ic" aria-hidden="true"><use href="#i-pencil"/></svg>感想を書く</a><a href="#group"><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg>友だちを誘う</a><a href="#manner"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg>マナー</a><a href="#more"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>もっとできること</a>
 </nav>
 
-<section class="band" id="now">
+<section class="band" id="reach">
+ <div class="in">
+  <h2 data-en="REACH">この熱を、まだ観ていない人へ</h2>
+  <ul class="bl lead"><li>ここまで上映が続いているのは、<mark>出演者を応援するファンの熱量がとても大きいと思います</mark>。</li><li>もう一段先へ進むには、その熱を、<mark>まだこの映画を知らない映画好きやダンス好きにもつないでいくことが大切</mark>になります。</li><li>そのとき入口になりやすいのが、物語やダンスといった作品そのものの話です。</li></ul>
+  <div class="aud">
+   <section><h3>映画好き</h3><p>監督は草場尚也さん。前作『雪子 a.k.a.』は1館から口コミで広がった作品です。映画.comのレビュー評価は4.5点（12/13時点）。</p><q>『雪子 a.k.a.』の監督の新作</q></section>
+   <section><h3>ダンス好き・ダンサー</h3><p>本気の即興バトルを、大きなスクリーンと劇場の音で浴びる体験。劇場の音で浴びる体験は、家では再現できません。</p><q>バトルは映画館の音で観てこそ</q></section>
+   <section><h3>学生・ダンス部</h3><p>大学のダンスサークルが舞台の青春映画。区分はGで、部活やスクールのみんなで観に行けます。</p><q>サークルのみんなで</q></section>
+   <section><h3>原作やアニメで知った人</h3><p>原作漫画が実写になった映画です。主演の吃音の演技を、原作者の珈琲さんが「完全にカボでした」と書いています（<a href="https://www.walkerplus.com/article/1438456/" target="_blank" rel="noopener">ウォーカープラス</a>）。本物のダンサーの体で踊るバトルも見どころ。</p><q>原作者が「完全にカボでした」</q></section>
+  </div>
+  <div class="vs">
+   <div class="a"><h3>まだ観ていない人に向けて書くなら</h3><ul>
+    <li>好きな場面や劇場での体験も一言入れると、出演者を知らない人にも伝わりやすくなります</li>
+    <li>映画好きやダンス好きの友だちを、劇場と日時を決めて誘う</li>
+    <li>映画好きやダンサーの感想を見つけたらリポストで広げる。初めて観た人の声は、次の初めての人に届きやすいです</li>
+   </ul></div>
+   <div class="b"><h3>推しへの気持ちは、そのままで</h3><ul>
+    <li>推しの魅力を語る投稿は、この映画をここまで支えてきた大事な力だと思います</li>
+    <li>推しの話に、好きな場面を一言足すだけで、出演者を知らない人の入口にもなります</li>
+    <li>2回目、3回目と観に行くことも、そのまま上映を支える力になります</li>
+   </ul></div>
+  </div>
+ </div>
+</section>
+
+<section class="band tpl" id="posts">
+ <div class="in">
+  <h2 data-en="REVIEW">感想を書いて、まだ観ていない人に届ける</h2>
+  <ul class="bl lead"><li>Xの投稿は、主にフォロワーに届きます。</li><li><a href="https://filmarks.com/movies/129377" target="_blank" rel="noopener">Filmarks</a>と<a href="https://eiga.com/movie/106383/" target="_blank" rel="noopener">映画.com</a>は、「次に何を観よう」と探している人が見る場所です。</li><li>同じ感想を、Xとレビューサイトの両方に置いてみてください。点数と一言だけでも届きます。</li></ul>
+  <p class="lead">文章は自由に書き換えてOK。（　）の中だけ自分の言葉に変えて、コピーするかXで投稿してください。</p>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div class="paper">
+   <div>
+    <label for="txt" class="note" id="tlabel">投稿文サンプル</label>
+    <textarea id="txt"></textarea>
+    <div class="row">
+     <button class="btn b" id="copy" type="button"><svg class="ic" aria-hidden="true"><use href="#i-copy"/></svg>コピー</button>
+     <a class="btn y" id="post" href="https://x.com/intent/tweet" aria-label="Xに投稿する"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>投稿する</a>
+     <span class="cnt" id="cnt"></span>
+    </div>
+    <div class="row">
+     <a class="btn f" id="rvfm" href="https://filmarks.com/movies/129377" target="_blank" rel="noopener"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAh1BMVEUAAAD/4QD/4gD/4wD/5wD/5QD/6wBaUAD/8ADIsQDWvQD/6ADv0gD/7QCejADexACMfAA8NgC9pwDozQA5MwDYvwCFdgCUggB2aAA2LwAyLAAJCAAPDQApJQAXFQB9bwBPRwBdUgD32gC1oABnWwCkkQAjHQDMtABFPQCqlwAiHwB7bQAUEgABQhBpAAABaklEQVQ4jb2S23aCMBBFM0kGE4gJEgxgwUtAq7b//31FQNDSy1p96HmDs5k5MwMh/y79o1uRBWhSbr/yyh0hW6sXKlsYR8h+MSOEP0jOQdsAeSrFbgYoEXsKlDMAXhtsZkAchwi9qMr06pN9DI1HoKwnGNh18owkEWvrg6F0QLhNH/1C8/Yt352OyBhrswKu95OthXA3IChtFSqldMYBX0OhRiKs5S0gdxXZpEWxtQyYdf5hF0nUdeYiVUEUBbes6KvJr4dotAN4/4DraQ7Vb4D6nBTpxg005COwssOOVCWNsV09upx84pzqV7QsbDtnXy3Tp7ufBz7rGqPdDCRgmAh5B86x7ACqdnJI2AIX3bxMTS6dQfF+L0BzfbpF7SNOYRRyXJ+fgOLgMhgJmrj8XJJnGe/Y/XtZw/yXY+JoEDlwpIHzQT4DwoY0gcniOAFJymQGdBO9vedLSZrbDT4nGCWv3zmD0l/8P+gDJxoTjzpr87cAAAAASUVORK5CYII=" alt="">Filmarksに投稿</a>
+     <a class="btn f" id="rvec" href="https://eiga.com/movie/106383/review/" target="_blank" rel="noopener"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAHX0lEQVRYha2Xe3CU1RnGf+f7vr0lu7myCeQKSUgCI2kIgSJIFATEKhE6kyniQKlAx9ZWmKl1BLHVaWfsTFvpjHRoGYuo7ZRWpIPDRSmWIGlMQKCJXCIN5AbrJuS+yV6//U7/2LAmJMilPDP7z7vPnOf53vO+7zlHAMLxxJsMYTywAigH8oEEwAoo3B0MwA/0AheBD4DdgBvAs28dwvHEm2KIPBv4FTAH0O5IRUqkBClBCFCEQIgxqTpQDbwI1DBMaA6wC8i7I2FDoiiC9ORYMpx2rGaVbk+AlnYPfYPBsYxoQBnwDrAGqNaIpP2XdyOemxbP+ken8EhpJhOSYtBUBW8gxIXWXv788UX2VjUxGAihjE5H3pDmStVSWL4eWMsd7LNhSGZPSWXHxgdZOjub5DgrZpOKpirYLBpZKXYWz8jEGW+j5kI7/qCOGG0iA/hStRSWvwbk3La4lEwc7+APG8r4Rk7yTXmqIijOTcaQkqqzbuRoigJYFCLVftsQCFYvLKA4d1w01jcY5PCpK+yubOTz5m7CRkROEYLvLiqgKCc5GrsB+RqRVrstSAlJcRYWz8iIxjp6fTy/41MOnmghqBukJtrYsnIGqxcVIICUBBsLp6dz6r/XxloyQSHS57cFQ0pSE2ykj7NHY3+tbGRv1WUCIQMAV5eXX7/3H5q+7I9yCrMS0dSRJRY2JHrYsGoMKz4pIyLXe3ksmFQFTRVR/ueXuwhLiUmJxFRF4O720dLhIWdCHAAWTUUREJYRYZtZJTctnoxxsUp04BhSkuW0s2phPh982kx9UzeqMtKEENAzEKB3IEii3YIQkJ3qYDjLMCTxsSZSEmKiMVfXIKFwJEOl+U42LJvGvGkTiI+1jGy9px7OZ9OKEl5/Zi6TxjtGFY4iBO4e34j9fHJ+HrOnpGJEUorNovH0kikUZERKKxgKU3XOjR6WPFSUxq7nF/DtB3JwxtswawqqpbD8FUNK0pJjeXXVTJwJNjKddrKcDo7VuxgMjOzhUNhgwBfi0ZmZWM0aSQ4rDxalkZ3qYHreOH649D6eWjAZi0kF4Gi9i9/trWdcnJXf/3geU7MTAdDDBu4eb2QUSwMWl2RQkPlVQzz2zWw6+nxs2lmL169HR6oQ8K+6q/xmTx0vrSzBZtaYmOrg2fL7RtVLQ1svv/jLKbo8AZY/kMP0vEjrev06v32/jj3HL6FICfF2MxVluSP2XAhYtTCfjcunoakCCUgpWTZnEptXlFB1zs3mnbU0tPWM2ipfQOfQyVbWb63k1MVrmDWFWQUp0cL+8FQbW/fW0+jqRwsbBvdPSWVmQcqoLzCpCs8tK8Ld42PnhxdIjrOycXkRpflO1i4p5MjpK2zffx6zppDptBNrNdHR66O2oZ3ahnY83hCKIlAVQUKsObruhdYe/EEdTVXQrGaNirJcYixjn8CxVo2XV87gkquPRIeFoqHxm5JgY+WCyZTfP5Gahnb2HL/MkdNXuNo5iBwyrwxlVDck1/p80TWLJiUTYzXhC+ioc5eufeUnFcXYraYxDQDYrBrnmrtZUprJ1KzEEf+ZTSo5E+JYUprJohmZpCTa6B0I0OMJoBsSIQThsCQuxsxjs7JRFUF2igOrWaWzzw+7DjfIW+GSq08++8Zx2ePx35JrSCldnYPyrY8a5LdeOiCdFW9J6+M7ZPqT78gjp9uivHDYkJ19Pil6BwIyftj+jIU/HjiPSVN4+pHCr+XdCI83RPV5N387domPz1whNdHGth/NY9awehNSyjGPqevo6vfz83c/44WKYrJS7F9HvSlCusHZ5m7eO36Js03dzC9OZ2FJBmlJMbc28I9/N9Ho6uOnFcV3JT4cUkqa2wc4dLKVY/Uu3N1eRLfHL0O6gS+o4wuEGfSHGPCF8PhCdPX7+eizNjatKGHapKT/28BwdPX7qT7vRlv6s0OGL6ArvoCOPxgmoIcJ6QZ62MAfNPje4oLo+LyXSI6zMr843dDONHb6BcQgGDrVIjdZKSHRbuY7D+WOOhXvFQ6eaPVrqiJ6gZgb/zQMSclkJ6WTR0/Ie4GOXh/vHrnYqxB5sYyCUOBK5wAHTrTQ1e+/5waO1rmoudB+UbUUlicBD3PDtVwIQVe/n0Mn2zha56JvMIgz3kZCrHmsK/YdwRfQeW33Gf1MY+c21VJY3gLMBCbeSBRCYEjJ1a5BKutc7K9tQVHFiEFyKwRCYQb8OmaTEjVefd7NG/vOftLnDb2qEHkobgEab7aIqkSM9HuD2MxfHVqGlARC4ZuKe/06L799kse3HGRvVRMQuYgcOXO1sbXds8VmUd3X014NrAY+IfKAHAFDSianx7N9QxlrFhVEv+ztw1+wbmslbdcGxjTQ0uHh78caOfFFB+9XXSZsSMMfDNcM+oJr5D9/UG0YEsWzb911fg2Rp/kLQCXgAryGlMbUrES2P1dG+eyJKIogqBts23eWF/9Uy8HaVprbPVFROfQDSEuONeZMHe+1mFRXXlpcpaqIzXabacXrz8ytBvDt/z7/A4KCVYfQPYJwAAAAAElFTkSuQmCC" alt="">映画.comに投稿</a>
+    </div>
+    <ul class="bl note" id="rvnote"><li>Filmarksと映画.comは作品ページが開きます。</li><li>先に文をコピーしておくと、レビュー欄にそのまま貼れます。</li></ul>
+   </div>
+   <div class="tips" id="tips"></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="group">
+ <div class="in group">
+  <div>
+   <h2 data-en="WITH FRIENDS">友だちや仲間を誘って観に行く</h2>
+   <ul class="bl lead"><li>ワンダンスは、大学のダンスサークルが舞台の青春映画です。</li><li>区分はG（だれでも観られる）なので、レッスン仲間や同じチームの友だちと一緒に観に行きやすい作品です。</li></ul>
+   <ol class="steps">
+    <li><div><b>行く劇場と回を決めてから誘う</b><br>「今度観に行かない？」より「土曜の○時、○○で観ない？」のほうが、返事をもらいやすくなります。</div></li>
+    <li><div><b>身近な仲間に声をかける</b><br>レッスンやチームの友だち、昔一緒に踊っていた人など。グループLINEで一声かけるくらいで十分です。</div></li>
+    <li><div><b>観たあとに話す</b><br>「言葉で言えないことを、どう体で表す？」は、ダンスをする人ならみんな話せるテーマです。感想を投稿するなら #映画ワンダンス感想 #ワンダンス で。</div></li>
+   </ol>
+  </div>
+  <div>
+   <h3 style="margin-bottom:8px">ダンス仲間に送る文（グループLINE・DM用）</h3>
+   <textarea id="gtxt" aria-label="ダンス仲間に送る文" style="width:100%;min-height:260px;border:1.5px solid var(--line);border-radius:14px;padding:14px;font:15px/1.75 'Noto Sans JP',sans-serif;background:var(--card);color:var(--ink)">みんなおつかれ！
+今やってる映画『ワンダンス』、一緒に観に行かない？
+
+吃音のある大学生が、ダンスとその仲間達に出会って、自分の殻を破っていく話。即興のダンスバトルが本当にすごくて、踊ってる人ほど刺さると思う。
+
+（○月○日 ○時〜）（劇場名）の回に行こうと思ってるので、来られる人は教えてね。
+上映が少しずつ減ってきてるから、観られるうちにみんなで行けたらうれしい。</textarea>
+   <div class="row"><button class="btn b" id="gcopy" type="button"><svg class="ic" aria-hidden="true"><use href="#i-copy"/></svg>コピーする</button></div>
+   <ul class="bl note"><li>無理に誘わず、気軽な声かけで。</li><li>チケットはそれぞれで買うと、あとでもめにくいです。</li></ul>
+  </div>
+ </div>
+</section>
+
+<section class="band mn" id="manner">
+ <div class="in">
+  <h2 data-en="MANNERS">気持ちよく応援するために</h2>
+  <div class="two">
+   <section class="ok"><h3>🙆‍♀️ やりたいこと</h3><ul>
+    <li>自分で観た感想を、自分の言葉で書く</li>
+    <li>劇場名と日時をはっきり書いて誘う</li>
+    <li>結末やバトルの勝ち負けは書かない</li>
+    <li>劇場や配給への要望は、フォームで1人1回、自分の言葉で</li>
+    <li>初めての人向けの投稿には、作品の話も一言</li>
+    <li>パンフレットやグッズは劇場で買う</li>
+   </ul></section>
+   <section class="ng"><h3>🙅‍♂️ やりたくないこと</h3><ul>
+    <li>興行収入や順位を決めつけて書く</li>
+    <li>ほかの映画やほかのファンを下げる</li>
+    <li>公式のふりをする、お金をもらったのに隠して投稿する</li>
+    <li>同じ文面のフォームを大勢で送る。メンションの連打、DMでの交渉、電話</li>
+    <li>許可された回以外で、拍手や声出しを始める</li>
+    <li>開催が決まったように見える告知をする。満席でない回を満席と書く</li>
+    <li>席を買って行かない、特典を転売する</li>
+   </ul></section>
+  </div>
+ </div>
+</section>
+
+<section class="band more" id="more">
+ <div class="in">
+  <h2 data-en="MORE">もっとできること</h2>
+  <p class="lead">劇場に直接声を届けたい人や、応援上映を目指したい人へ。開くと詳しい内容が出ます。</p>
+ </div>
+<details class="mo" id="d-now"><summary><span class="in">いまの上映状況</span></summary><section class="band" id="now">
  <div class="in status">
   <div>
    <h2 data-en="NOW">評価は高い。でも上映は減り始めています</h2>
    <ul class="bl lead"><li>11月27日の公開から、レビューの点数はずっと高いままです。</li><li>それでも映画館の上映は、毎週の入りを見て続けるかどうかが決まります。</li></ul>
    <div class="alert">
-    <h3>新宿ピカデリーは12/17（木）で終わる見込み</h3>
-    <p>劇場のスケジュールに「LAST」の表示が出ています。ほかの劇場の上映は、下の「満席リレー」で紹介しています。</p>
+    <h3>新宿ピカデリーのスケジュールに「LAST」の表示</h3>
+    <p>12/13時点で確認した表示です。ほかの劇場の上映は、下の「満席リレー」で紹介しています。</p>
    </div>
   </div>
   <div>
@@ -377,9 +491,8 @@ ul.bl{margin:.4em 0 .9em;padding-left:1.2em}ul.bl li{margin:.25em 0}ul.lead.bl{m
    </div>
   </div>
  </div>
-</section>
-
-<section class="band night" id="why">
+</section></details>
+<details class="mo" id="d-why"><summary><span class="in">過去の事例：小さな満席が全国に広がった</span></summary><section class="band night" id="why">
  <div class="in">
   <h2 data-en="CASE STUDY">小さな満席が、全国に広がった前例</h2>
   <p class="lead">ジワジワ長く上映された映画は、どれも「少ない劇場を毎回埋めた」ところから始まっています。</p>
@@ -400,50 +513,16 @@ ul.bl{margin:.4em 0 .9em;padding-left:1.2em}ul.bl li{margin:.25em 0}ul.lead.bl{m
   </div>
   <div class="take">ワンダンスは公開した時点で劇場が多く、これから減っていく途中です。目指すのは「全国に広がる」ことより、<b>小さくても毎回埋まる回を作って、次の劇場につなぐ</b>ことです。</div>
  </div>
-</section>
-
-<section class="band" id="reach">
- <div class="in">
-  <h2 data-en="REACH">この熱を、まだ観ていない人へ</h2>
-  <ul class="bl lead"><li>ここまで上映が続いているのは、<mark>出演者を応援するファンの熱量がとても大きいと思います</mark>。</li><li>もう一段先へ進むには、その熱を、<mark>まだこの映画を知らない映画好きやダンス好きにもつないでいくことが大切</mark>になります。</li><li>そのとき入口になりやすいのが、物語やダンスといった作品そのものの話です。</li></ul>
-  <div class="aud">
-   <section><h3>映画好き</h3><p>監督は草場尚也さん。前作『雪子 a.k.a.』は1館から口コミで広がった作品です。映画.comの評価は4.5点。</p><q>『雪子 a.k.a.』の監督の新作</q></section>
-   <section><h3>ダンス好き・ダンサー</h3><p>本気の即興バトルを、大きなスクリーンと劇場の音で浴びる体験。配信では半分も伝わりません。</p><q>バトルは映画館の音で観てこそ</q></section>
-   <section><h3>学生・ダンス部</h3><p>大学のダンスサークルが舞台の青春映画。区分はGで、部活やスクールのみんなで観に行けます。</p><q>部活の帰りにみんなで</q></section>
-   <section><h3>原作やアニメで知った人</h3><p>原作漫画が実写になった映画です。原作の名場面が、本物のダンサーの体でどう動くかが見どころ。</p><q>あの場面が実写で動く</q></section>
-  </div>
-  <div class="vs">
-   <div class="a"><h3>まだ観ていない人に向けて書くなら</h3><ul>
-    <li>好きな場面や劇場での体験も一言入れると、出演者を知らない人にも伝わりやすくなります</li>
-    <li>映画好きやダンス好きの友だちを、劇場と日時を決めて誘う</li>
-    <li>映画好きやダンサーの感想を見つけたらリポストで広げる。初めて観た人の声は、次の初めての人に届きやすいです</li>
-   </ul></div>
-   <div class="b"><h3>推しへの気持ちは、そのままで</h3><ul>
-    <li>推しの魅力を語る投稿は、この映画をここまで支えてきた大事な力だと思います</li>
-   </ul></div>
-  </div>
- </div>
-</section>
-
-<section class="band" id="todo">
- <div class="in">
-  <h2 data-en="TO DO">今日からのやることリスト</h2>
-  <p class="lead">できたものにチェックを入れてください。チェックはこのブラウザだけに保存されます。</p>
-  <div class="lv" id="lv"></div>
-  <div class="row" style="margin-top:14px"><button class="btn k" id="reset" type="button">チェックを全部外す</button></div>
- </div>
-</section>
-
-<section class="band cases" id="relay">
+</section></details>
+<details class="mo" id="d-relay"><summary><span class="in">満席リレー：この劇場のこの回を埋める</span></summary><section class="band cases" id="relay">
  <div class="in">
   <h2 data-en="提案｜RELAY">満席リレー：この劇場のこの回を埋める</h2>
   <ul class="bl lead"><li>劇場を1つ、回を1つ決めて、みんなでそこに集まります。</li><li>空席の多い回をたくさん作るより、満席の回を1つ作るほうが、劇場には強く伝わります。</li></ul>
   <div class="th" id="th"></div>
   <ul class="bl note" style="margin-top:14px"><li>上映時間は毎週変わります。</li><li>行く前に必ず劇場のサイトで確かめてください。</li><li>上の情報は2026年12月12〜13日に確認したものです。</li></ul>
  </div>
-</section>
-
-<section class="band" id="request">
+</section></details>
+<details class="mo" id="d-request"><summary><span class="in">応援上映（拍手・声出しOK回）を劇場にお願いする</span></summary><section class="band" id="request">
  <div class="in">
   <h2 data-en="提案｜REQUEST">拍手・声出しOK回を、劇場にお願いする</h2>
   <ul class="bl lead"><li>応援上映の実現を目指すなら、いちばん届くのは各劇場と配給のお問い合わせフォームです。</li><li>Xは「行きたい人がこれだけいる」を見せるために使い、劇場アカウントへのメンションは控えめにします。</li></ul>
@@ -518,9 +597,8 @@ ul.bl{margin:.4em 0 .9em;padding-left:1.2em}ul.bl li{margin:.25em 0}ul.lead.bl{m
    </div>
   </div>
  </div>
-</section>
-
-<section class="band" id="contact">
+</section></details>
+<details class="mo" id="d-contact"><summary><span class="in">劇場に要望を送る（全国の送り先リスト）</span></summary><section class="band" id="contact">
  <div class="in">
   <h2 data-en="提案｜CONTACT">じゃあ、要望を送ろう</h2>
   <ul class="bl lead"><li>実際に通う劇場を1つ選んで、自分の言葉で1回だけ送ります。本命はフォームやメール。</li><li>Xは「行きたい人がいる」を見せたり、劇場の情報を確かめたりするために使います。</li></ul>
@@ -584,91 +662,23 @@ ul.bl{margin:.4em 0 .9em;padding-left:1.2em}ul.bl li{margin:.25em 0}ul.lead.bl{m
   </div>
   <ul class="bl note"><li>2026年12月13日に確認した情報です。窓口は変わることがあるので、送る前に劇場のサイトで確かめてください。</li><li>電話での要望は劇場の負担になるので、フォームやメールを使います。</li></ul>
  </div>
-</section>
-
-<section class="band tpl" id="posts">
+</section></details>
+<details class="mo" id="d-todo"><summary><span class="in">やることリスト</span></summary><section class="band" id="todo">
  <div class="in">
-  <h2 data-en="TEMPLATES">そのまま使える投稿テンプレ</h2>
-  <p class="lead">文章は自由に書き換えてOK。（　）の中だけ自分の言葉に変えて、コピーするかXで投稿してください。</p>
-  <div class="tabs" role="tablist" id="tabs"></div>
-  <div class="paper">
-   <div>
-    <label for="txt" class="note" id="tlabel">投稿文サンプル</label>
-    <textarea id="txt"></textarea>
-    <div class="row">
-     <button class="btn b" id="copy" type="button"><svg class="ic" aria-hidden="true"><use href="#i-copy"/></svg>コピー</button>
-     <a class="btn y" id="post" href="https://x.com/intent/tweet" aria-label="Xに投稿する"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>投稿する</a>
-     <span class="cnt" id="cnt"></span>
-    </div>
-    <div class="row">
-     <a class="btn f" id="rvfm" href="https://filmarks.com/movies/129377" target="_blank" rel="noopener"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAh1BMVEUAAAD/4QD/4gD/4wD/5wD/5QD/6wBaUAD/8ADIsQDWvQD/6ADv0gD/7QCejADexACMfAA8NgC9pwDozQA5MwDYvwCFdgCUggB2aAA2LwAyLAAJCAAPDQApJQAXFQB9bwBPRwBdUgD32gC1oABnWwCkkQAjHQDMtABFPQCqlwAiHwB7bQAUEgABQhBpAAABaklEQVQ4jb2S23aCMBBFM0kGE4gJEgxgwUtAq7b//31FQNDSy1p96HmDs5k5MwMh/y79o1uRBWhSbr/yyh0hW6sXKlsYR8h+MSOEP0jOQdsAeSrFbgYoEXsKlDMAXhtsZkAchwi9qMr06pN9DI1HoKwnGNh18owkEWvrg6F0QLhNH/1C8/Yt352OyBhrswKu95OthXA3IChtFSqldMYBX0OhRiKs5S0gdxXZpEWxtQyYdf5hF0nUdeYiVUEUBbes6KvJr4dotAN4/4DraQ7Vb4D6nBTpxg005COwssOOVCWNsV09upx84pzqV7QsbDtnXy3Tp7ufBz7rGqPdDCRgmAh5B86x7ACqdnJI2AIX3bxMTS6dQfF+L0BzfbpF7SNOYRRyXJ+fgOLgMhgJmrj8XJJnGe/Y/XtZw/yXY+JoEDlwpIHzQT4DwoY0gcniOAFJymQGdBO9vedLSZrbDT4nGCWv3zmD0l/8P+gDJxoTjzpr87cAAAAASUVORK5CYII=" alt="">Filmarksに投稿</a>
-     <a class="btn f" id="rvec" href="https://eiga.com/movie/106383/review/" target="_blank" rel="noopener"><img src="data:image/png;base64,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" alt="">映画.comに投稿</a>
-    </div>
-    <ul class="bl note" id="rvnote"><li>Filmarksと映画.comは作品ページが開きます。</li><li>先に文をコピーしておくと、レビュー欄にそのまま貼れます。</li></ul>
-   </div>
-   <div class="tips" id="tips"></div>
-  </div>
+  <h2 data-en="TO DO">今日からのやることリスト</h2>
+  <p class="lead">できたものにチェックを入れてください。チェックはこのブラウザだけに保存されます。</p>
+  <div class="lv" id="lv"></div>
+  <div class="row" style="margin-top:14px"><button class="btn k" id="reset" type="button">チェックを全部外す</button></div>
  </div>
-</section>
-
-<section class="band" id="group">
- <div class="in group">
-  <div>
-   <h2 data-en="WITH FRIENDS">ダンス仲間と、誘い合って観に行く</h2>
-   <ul class="bl lead"><li>ワンダンスは、大学のダンスサークルが舞台の青春映画です。</li><li>区分はG（だれでも観られる）なので、レッスン仲間や同じチームの友だちと一緒に観に行きやすい作品です。</li></ul>
-   <ol class="steps">
-    <li><div><b>行く劇場と回を決めてから誘う</b><br>「今度観に行かない？」より「土曜の○時、○○で観ない？」のほうが、返事をもらいやすくなります。</div></li>
-    <li><div><b>身近な仲間に声をかける</b><br>レッスンやチームの友だち、昔一緒に踊っていた人など。グループLINEで一声かけるくらいで十分です。</div></li>
-    <li><div><b>観たあとに話す</b><br>「言葉で言えないことを、どう体で表す？」は、ダンスをする人ならみんな話せるテーマです。感想を投稿するなら #映画ワンダンス感想 #ワンダンス で。</div></li>
-   </ol>
-  </div>
-  <div>
-   <h3 style="margin-bottom:8px">ダンス仲間に送る文（グループLINE・DM用）</h3>
-   <textarea id="gtxt" aria-label="ダンス仲間に送る文" style="width:100%;min-height:260px;border:1.5px solid var(--line);border-radius:14px;padding:14px;font:15px/1.75 'Noto Sans JP',sans-serif;background:var(--card);color:var(--ink)">みんなおつかれ！
-今やってる映画『ワンダンス』、一緒に観に行かない？
-
-吃音のある大学生が、ダンスとその仲間達に出会って、自分の殻を破っていく話。即興のダンスバトルが本当にすごくて、踊ってる人ほど刺さると思う。
-
-（○月○日 ○時〜）（劇場名）の回に行こうと思ってるので、来られる人は教えてね。
-上映が少しずつ減ってきてるから、観られるうちにみんなで行けたらうれしい。</textarea>
-   <div class="row"><button class="btn b" id="gcopy" type="button"><svg class="ic" aria-hidden="true"><use href="#i-copy"/></svg>コピーする</button></div>
-   <ul class="bl note"><li>無理に誘わず、気軽な声かけで。</li><li>チケットはそれぞれで買うと、あとでもめにくいです。</li></ul>
-  </div>
- </div>
-</section>
-
-<section class="band cases" id="cal">
+</section></details>
+<details class="mo" id="d-cal"><summary><span class="in">これからの節目カレンダー</span></summary><section class="band cases" id="cal">
  <div class="in">
   <h2 data-en="SCHEDULE">これからの節目カレンダー</h2>
   <p class="lead">話題が戻ってくる日に合わせて、もう一度「観よう」と声をかけます。</p>
   <div class="cal" id="calx"></div>
   <ul class="bl note" style="margin-top:16px"><li>うまくいっているかの目安：#ワンダンス応援上映希望 の投稿数と、劇場名が書かれた投稿の割合。</li><li>フォームを送ったという投稿の数。劇場や配給からの返事。開催されなくても、上映を続けるかどうかの判断材料として残ります。</li></ul>
  </div>
-</section>
-
-<section class="band mn" id="manner">
- <div class="in">
-  <h2 data-en="MANNERS">気持ちよく応援するために</h2>
-  <div class="two">
-   <section class="ok"><h3>🙆‍♀️ やりたいこと</h3><ul>
-    <li>自分で観た感想を、自分の言葉で書く</li>
-    <li>劇場名と日時をはっきり書いて誘う</li>
-    <li>結末やバトルの勝ち負けは書かない</li>
-    <li>劇場や配給への要望は、フォームで1人1回、自分の言葉で</li>
-    <li>初めての人向けの投稿には、作品の話も一言</li>
-    <li>パンフレットやグッズは劇場で買う</li>
-   </ul></section>
-   <section class="ng"><h3>🙅‍♂️ やりたくないこと</h3><ul>
-    <li>興行収入や順位を決めつけて書く</li>
-    <li>ほかの映画やほかのファンを下げる</li>
-    <li>公式のふりをする、お金をもらったのに隠して投稿する</li>
-    <li>同じ文面のフォームを大勢で送る。メンションの連打、DMでの交渉、電話</li>
-    <li>許可された回以外で、拍手や声出しを始める</li>
-    <li>開催が決まったように見える告知をする。満席でない回を満席と書く</li>
-    <li>席を買って行かない、特典を転売する</li>
-   </ul></section>
-  </div>
- </div>
+</section></details>
 </section>
 
 <footer class="band">
@@ -755,22 +765,16 @@ document.getElementById('th').innerHTML=th.map(t=>`<article class="tc"><span cla
 const tp=[
  {t:'感想',x:`映画 #ワンダンス 観てきました。\n吃音のある大学生が、ダンスとその仲間達に出会って、自分の殻を破っていく話。\n（いちばん残った場面を、結末に触れずに一言）\nダンスシーンは大きいスクリーンで観て正解でした。\n劇場で観られるうちに、ぜひ。\n#映画ワンダンス感想`,
   tips:['結末とバトルの勝ち負けは書かない','「どんな人に観てほしいか」を1つ入れると届きやすい','観た劇場の名前を入れると、近くの人が動きやすい']},
+ {t:'初めての人へ',x:`マンガ原作でアイドルが主演、と聞いて迷っている人にこそ観てほしい。\nごまかしなしのダンスバトルは、劇場で拍手しながら観たくなる熱量でした。\n#映画ワンダンス感想 #ワンダンス`,
+  tips:['出演者を知らない人に向けた投稿です','ほかの作品やファンと比べて下げる言い方はしない']},
  {t:'映画好きへ',x:`『雪子 a.k.a.』の草場尚也監督の新作 #ワンダンス\n吃音のある大学生が、ダンスとその仲間達に出会って、自分の殻を破っていく話。\n（気に入った場面や演出を一言、結末には触れずに）\n出演者を知らなくても、映画として楽しめました。\n#映画ワンダンス感想`,
   tips:['物語や演出の話を入れると、映画好きに届きやすい','監督の前作を知っている人には、それがいちばんの入口','ほかの作品と比べて下げる言い方はしない']},
  {t:'ダンス好きへ',x:`即興のダンスバトルを、映画館の大きなスクリーンと音で浴びる体験。\nダンスをやっている人、昔やっていた人にこそ観てほしい映画でした。\n（印象に残ったダンスを一言）\n#映画ワンダンス感想 #ワンダンス`,
-  tips:['ジャンルや技の名前を入れると、ダンサーに届きやすい','「配信を待つより劇場で」は、決めつけず自分の感想として書く']},
- {t:'満席リレー',x:`【ワンダンス満席リレー】\n（12/○（○）○:○○〜）（劇場名）の回に行きます。\nこの回をみんなで埋めませんか。初めての人も、2回目の人も歓迎です。\n#映画ワンダンス #ワンダンス広めよう`,
-  tips:['劇場と回は1つにしぼる','座席表が埋まってきたら、その画面も投稿する','満席になったら、お礼の投稿まですると次につながる']},
+  tips:['ジャンルや技の名前を入れると、ダンサーに届きやすい','「劇場で観てほしい」は、決めつけず自分の感想として書く']},
  {t:'2回目',x:`#ワンダンス 2回目。\n1回目は話を追うのに夢中で、2回目はやっとダンスを見られました。（2回目で気づいたことを一言）\n12/11から入場者特典の第2弾も始まっています。\n#映画ワンダンス感想`,
   tips:['特典は数に限りがあるので、ある・なしは断定しない','何回目かを書くと、リピートしたくなる映画だと伝わる']},
  {t:'友だちを誘う',x:`今度の週末、映画『ワンダンス』行かない？\n吃音のある大学生が、ダンスとその仲間達に出会って殻を破っていく話で、ダンスシーンが本当にすごかった。\n上映が減ってきてるから、観られるうちに一緒に行きたい。`,
-  tips:['LINEやDM用の文です','ファンではない友だちほど、誘う価値があります','劇場と時間をこちらで決めて誘うと、返事がもらいやすい'],dm:true},
- {t:'拍手OK回希望',x:`（劇場名）の #ワンダンス （○時）の回は（ほぼ満席／満席）でした。\nバトルの場面、拍手したくて手がうずうずした。拍手OK回があったら絶対行きます。\n#映画ワンダンス #ワンダンス広めよう #ワンダンス応援上映希望`,
-  tips:['劇場名、時刻、席の埋まり方は、自分で確かめたことだけ書く','座席表の画像を使うときは、購入番号や名前が写っていないか確かめる','劇場アカウントへのメンションはしない']},
- {t:'フォーム送った',x:`（劇場名）へ、拍手・声出しOK回の希望をフォームで送りました。\n1回だけの試し開催でも、満席にできる気がしています。\n#映画ワンダンス #ワンダンス広めよう #ワンダンス応援上映希望`,
-  tips:['送った数が見えると、どこに観たい人がいるかが伝わります','「開催決定」に見える書き方はしない']},
- {t:'初めての人へ',x:`マンガ原作でアイドルが主演、と聞いて迷っている人にこそ観てほしい。\nごまかしなしのダンスバトルは、劇場で拍手しながら観たくなる熱量でした。\n#映画ワンダンス感想 #ワンダンス`,
-  tips:['出演者を知らない人に向けた投稿です','ほかの作品やファンと比べて下げる言い方はしない']}
+  tips:['LINEやDM用の文です','ファンではない友だちほど、誘う価値があります','劇場と時間をこちらで決めて誘うと、返事がもらいやすい'],dm:true}
 ];
 const tabs=document.getElementById('tabs'),txt=document.getElementById('txt'),post=document.getElementById('post'),cnt=document.getElementById('cnt'),tips=document.getElementById('tips'),tlabel=document.getElementById('tlabel');
 tabs.innerHTML=tp.map((t,i)=>`<button type="button" role="tab" id="tab${i}" aria-selected="${i===0}" data-i="${i}">${t.t}</button>`).join('');
@@ -882,6 +886,11 @@ const pick=()=>{let best=null;for(const s of map.keys()){if(vis.has(s)){best=s;b
  links.forEach(x=>{if(x!==a)x.removeAttribute('aria-current')})};
 const io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?vis.add(e.target):vis.delete(e.target));pick()},{rootMargin:'-30% 0px -60% 0px'});
 map.forEach((a,s)=>io.observe(s))})();
+</script>
+<script>
+(()=>{const open=id=>{const t=id&&document.getElementById(id);if(!t)return;const d=t.closest('details');if(d&&!d.open)d.open=true;};
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const id=a.getAttribute('href').slice(1);const t=document.getElementById(id);if(t&&t.closest('details')){open(id);setTimeout(()=>t.scrollIntoView({block:'start'}),0)}});
+if(location.hash)open(location.hash.slice(1));})();
 </script>
 </body>
 </html>
