@@ -306,6 +306,18 @@ nav.scroll .sx::-webkit-scrollbar{display:none}
 #ctx .ctw .ct{width:calc(100vw - 24px);max-width:none;margin-left:calc(50% - 50vw + 12px)}
 #ctx .ctw .more{display:block;margin-left:auto;margin-right:auto}
 details.mo>section>.in{max-width:none}
+/* 展開部：枠なし・全幅 */
+details.mo>section{padding-left:16px;padding-right:16px}
+#ctx .ctw .ct,details.mo .ct{border:0;border-radius:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);width:100vw;margin-left:calc(50% - 50vw)}
+details.mo .paper,details.mo .vs div,details.mo .take,details.mo .alert{border-radius:0}
+/* ハッシュタグをコード風に */
+.hero .tags b{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-weight:600;font-size:.92em;background:rgba(26,102,232,.08);border:1px solid rgba(26,102,232,.25);border-radius:4px;padding:1px 6px;display:inline-block;margin:4px .5em 0 0}
+/* 見出しにアクセント、引用は標準ウェイト */
+.aud h3{border-left:4px solid var(--primary);padding-left:10px;line-height:1.2}
+.aud q{font-weight:400;color:var(--sub);border-left-width:2px}
+/* マーカーをトップの見出しと同じ表現に */
+mark,.take b{color:light-dark(#0E1D4A,#FFFFFF);font-weight:700;text-decoration:none;background:linear-gradient(transparent 68%,light-dark(#FCF150,#B8A400) 68%);padding:0 .05em}
+.night mark{background:linear-gradient(transparent 68%,#B8A400 68%);color:#fff}
 </style>
 </head>
 <body>
@@ -788,7 +800,7 @@ tabs.innerHTML=tp.map((t,i)=>`<button type="button" role="tab" id="tab${i}" aria
 function wlen(s){let n=0;for(const c of s){n+=/[\u0000-ჿ -‍‐-‟′-‷]/.test(c)?1:2}return n}
 function upd(){const s=txt.value;const w=wlen(s);cnt.textContent=`X の文字数めやす ${w}/280`;cnt.style.color=w>280?'var(--hot)':'';post.href='https://x.com/intent/tweet?text='+encodeURIComponent(s)}
 let cur=0;
-function show(i){cur=i;tabs.querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',String(+b.dataset.i===i)));txt.value=tp[i].x;post.hidden=!!tp[i].dm;['rvfm','rvec','rvnote'].forEach(id=>document.getElementById(id).hidden=!!tp[i].dm);tlabel.textContent=tp[i].dm?'LINE・DM用の文サンプル':'投稿文サンプル';tips.innerHTML='<h3>書くときのコツ</h3><ul>'+tp[i].tips.map(t=>`<li>${t}</li>`).join('')+'</ul>';upd()}
+function show(i){cur=i;tabs.querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',String(+b.dataset.i===i)));txt.value=tp[i].x;post.hidden=!!tp[i].dm;cnt.hidden=!!tp[i].dm;['rvfm','rvec','rvnote'].forEach(id=>document.getElementById(id).hidden=!!tp[i].dm);tlabel.textContent=tp[i].dm?'LINE・DM用の文サンプル':'投稿文サンプル';tips.innerHTML='<h3>書くときのコツ</h3><ul>'+tp[i].tips.map(t=>`<li>${t}</li>`).join('')+'</ul>';upd()}
 tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(+b.dataset.i)});
 txt.addEventListener('input',upd);
 show(0);
