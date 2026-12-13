@@ -324,7 +324,7 @@ mark,.take b{color:light-dark(#0E1D4A,#FFFFFF);font-weight:700;text-decoration:n
 :where(time){text-autospace:no-autospace}
 :where(input:not([type="button" i],[type="submit" i],[type="reset" i]),textarea,[contenteditable]){text-autospace:no-autospace}
 :where(h1,h2,h3,h4,h5,h6){text-wrap:balance}
-h1{word-break:auto-phrase}
+:where(h1,h2,h3){word-break:auto-phrase}
 /* マーカー：ピンク */
 mark,.take b,.night mark{color:light-dark(#0E1D4A,#FFFFFF);background:linear-gradient(transparent 62%,light-dark(#FFB3D6,#C2185B) 62%)}
 /* 展開部：もっとできること と同じ幅にそろえる */
@@ -944,6 +944,59 @@ document.addEventListener('scroll',e=>{const el=e.target;if(el&&el.classList&&el
 ['change','click','toggle'].forEach(ev=>document.addEventListener(ev,()=>setTimeout(scan,50),true));
 addEventListener('resize',scan);addEventListener('load',scan);setTimeout(scan,600);setTimeout(scan,2000);
 new MutationObserver(()=>setTimeout(scan,30)).observe(document.getElementById('ctx')||document.body,{childList:true,subtree:true});})();
+</script>
+<!-- 編集モード：URLに ?edit を付けたときだけ動く -->
+<style>
+.em-on [data-em]{outline:1px dashed rgba(26,102,232,.35);outline-offset:2px;cursor:text}
+.em-on [data-em]:focus{outline:2px solid #1A66E8;background:rgba(26,102,232,.06)}
+.em-on [data-em].em-ch{outline:2px solid #E8337A}
+#em-bar{position:fixed;left:50%;bottom:12px;transform:translateX(-50%);z-index:9999;display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:center;background:#0E1D4A;color:#fff;border-radius:14px;padding:8px 12px;font:700 14px/1.4 system-ui,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.3);max-width:calc(100vw - 24px)}
+#em-bar button{font:inherit;border:0;border-radius:10px;padding:8px 12px;cursor:pointer;background:#fff;color:#0E1D4A}
+#em-bar button.p{background:#E8337A;color:#fff}
+#em-bar .msg{font-weight:400;font-size:12px;opacity:.85}
+</style>
+<script>
+(()=>{
+if(!/[?&]edit\b/.test(location.search))return;
+const KEY='wd-edit-v1';
+const SEL='h1,h2,h3,h4,p,li,q,summary .in,dt,dd,td,th,figcaption,blockquote,.ev b,.ev span,.ev .d,.tc .do,.lead';
+const SKIP='nav,button,textarea,input,select,#em-bar,script,style,.tabs,#ctx';
+const norm=s=>s.replace(/\s+/g,' ').trim();
+let els=[],orig=[],saved={};
+try{saved=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+const sectionOf=el=>{const d=el.closest('details');if(d){const s=d.querySelector('summary');if(s)return norm(s.textContent)}
+ const sec=el.closest('section[id],header,footer');if(!sec)return '';const h=sec.querySelector('h2,h1');return h?norm(h.textContent):(sec.tagName==='FOOTER'?'フッター':'')};
+const bar=document.createElement('div');bar.id='em-bar';
+bar.innerHTML='<span>編集モード</span><span class="n">変更 0件</span><button class="p" data-a="copy">変更点をコピー</button><button data-a="reset">全部元に戻す</button><span class="msg"></span>';
+const say=t=>{const m=bar.querySelector('.msg');m.textContent=t;clearTimeout(say.t);say.t=setTimeout(()=>m.textContent='',2500)};
+const changes=()=>els.map((el,i)=>({i,el,a:orig[i],b:norm(el.innerText)})).filter(c=>c.a!==c.b);
+const update=()=>{const c=changes();bar.querySelector('.n').textContent='変更 '+c.length+'件';
+ els.forEach(el=>el.classList.remove('em-ch'));c.forEach(x=>x.el.classList.add('em-ch'));
+ const o={};c.forEach(x=>o[x.i]={a:x.a,h:x.el.innerHTML});localStorage.setItem(KEY,JSON.stringify(o))};
+const setup=()=>{
+ document.documentElement.classList.add('em-on');
+ const all=[...document.querySelectorAll(SEL)].filter(el=>!el.closest(SKIP)&&norm(el.textContent));
+ els=all.filter(el=>!all.some(o=>o!==el&&o.contains(el)));
+ els.forEach((el,i)=>{orig[i]=norm(el.innerText);el.dataset.em=i;el.contentEditable='true';el.spellcheck=false;
+  const s=saved[i];if(s&&s.a===orig[i])el.innerHTML=s.h;});
+ document.body.appendChild(bar);update();
+};
+document.addEventListener('click',e=>{if(e.target.closest('[data-em] a')){e.preventDefault()}
+ const sm=e.target.closest('summary');if(sm&&e.target.closest('[data-em]')){e.preventDefault()}},true);
+document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.closest&&e.target.closest('[data-em]')){e.preventDefault()}},true);
+document.addEventListener('input',e=>{if(e.target.closest&&e.target.closest('[data-em]'))update()});
+document.addEventListener('paste',e=>{const t=e.target.closest&&e.target.closest('[data-em]');if(!t)return;e.preventDefault();document.execCommand('insertText',false,(e.clipboardData||window.clipboardData).getData('text/plain'))});
+bar.addEventListener('click',e=>{const a=e.target.dataset.a;
+ if(a==='copy'){const c=changes();if(!c.length){say('変更はまだありません');return}
+  const t='ワンダンス応援ガイドの文言修正（'+c.length+'件）\n\n'+c.map((x,k)=>`[${k+1}] ${sectionOf(x.el)}\n元: ${x.a}\n新: ${x.b}`).join('\n\n');
+  const fb=()=>{const ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');say('コピーしました')}catch(_){say('コピーできませんでした')}ta.remove()};
+  navigator.clipboard&&navigator.clipboard.writeText?navigator.clipboard.writeText(t).then(()=>say('コピーしました'),fb):fb()}
+ if(a==='reset'){if(!confirm('このブラウザで行った変更を全部元に戻しますか？'))return;localStorage.removeItem(KEY);location.reload()}
+});
+// 劇場リストなどJSで作る部分が描かれてから有効にする
+const go=()=>setTimeout(setup,800);
+document.readyState==='complete'?go():addEventListener('load',go);
+})();
 </script>
 </body>
 </html>
