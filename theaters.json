@@ -161,8 +161,7 @@
       "x": [],
       "contact": [],
       "note": [
-        "X: 未確認（公式サイトに公式Xへのリンクあり。ハンドルは未特定）",
-        "問い合わせ: 劇場別フォーム（alex-cinemas.com の各劇場ページ内）"
+        "X: 未確認（公式サイトに公式Xへのリンクあり。ハンドルは未特定）"
       ]
     },
     "ミッドランドシネマ（中日本興業）": {
@@ -3353,7 +3352,9 @@
       "site": "https://alex-cinemas.com/sabae/",
       "chain": "アレックスシネマ",
       "x": [],
-      "contact": []
+      "contact": [
+        "https://alex-cinemas.com/sabae/inquiry/"
+      ]
     },
     {
       "name": "テアトルサンク",
@@ -3374,7 +3375,9 @@
       "x": [
         "https://x.com/alexcinemas_t"
       ],
-      "contact": [],
+      "contact": [
+        "https://alex-cinemas.com/turuga/inquiry/"
+      ],
       "note": "食べログの公式アカウント欄で確認（公式サイトでの確認は弱い）"
     },
     {
@@ -4038,7 +4041,9 @@
       "site": "https://alex-cinemas.com/minakuti/",
       "chain": "アレックスシネマ",
       "x": [],
-      "contact": []
+      "contact": [
+        "https://alex-cinemas.com/minakuti/inquiry/"
+      ]
     },
     {
       "name": "彦根ビバシティシネマ",
