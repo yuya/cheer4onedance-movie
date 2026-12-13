@@ -237,8 +237,8 @@ mark{color:inherit;background:none;font-weight:700;text-decoration:underline;tex
 .un{color:var(--sub);font-size:13px}#contact small.cc{display:inline;font-size:12px;color:var(--sub);margin-left:.3em}#ctx .ct tbody th small{font-weight:400}
 @media(max-width:700px){.ct thead{display:none}.ct tr,.ct th,.ct td{display:block;width:auto !important}.ct tbody th{border-top:1px solid var(--line);padding-bottom:2px}.ct td{border-top:0;padding-top:4px}.ct td::before{content:attr(data-l);display:block;font-size:12px;color:var(--sub)}}
 /* 英字ラベル：明るい地では黄色チップ＋墨色、暗い地では黄色文字 */
-h2[data-en]::before{content:attr(data-en);display:table;margin-bottom:12px;padding:5px 12px 5px 14px;font:900 12px/1.2 "Noto Sans JP",sans-serif;letter-spacing:.2em;color:#222;background:var(--accent);border-radius:3px}
-.night h2[data-en]::before{color:var(--accent);background:var(--plum2)}
+h2[data-en]::before{content:attr(data-en);display:table;margin-bottom:12px;padding:5px 12px 5px 14px;font:900 12px/1.2 "Noto Sans JP",sans-serif;color:#fff;background:#D81B72;border-radius:3px}
+.night h2[data-en]::before{color:#fff;background:#D81B72}
 footer{background:var(--night);color:#d3ddf5}
 footer a{color:#fff}
 footer ul{padding-left:1.2em;margin:.4em 0}
@@ -557,7 +557,7 @@ h2 .no{font-size:.62em;vertical-align:.18em}
   <ul class="bl lead"><li>劇場にいちばん伝わるのは、満席の回と、フォームやメールで届く一人ひとりの声だと思います。</li><li>Xは「観たい人がこれだけいる」を見せるために使い、劇場アカウントへのメンションは控えめにします。</li></ul>
   <ol class="steps ex-steps">
    <li><div><b>満席の回を作る</b><br>劇場を1つ、回を1つ決めて、みんなでそこに集まります。<a href="#relay">満席リレーの劇場</a></div></li>
-   <li><div><b>通っている劇場に、自分の言葉で1回だけ届ける</b><br>本命はフォームやメール。電話は劇場の負担になるので使いません。<a href="#contact">全国の送り先リスト</a></div></li>
+   <li><div><b>通っている劇場に、自分の言葉で1回だけ届ける</b><br>本命はフォームやメール。電話は劇場の負担になるので使いません。問い合わせ先が電話番号だけの劇場は、Xで届けましょう。<a href="#contact">全国の送り先リスト</a></div></li>
    <li><div><b>拍手・声出しOK回を、まず1回だけお願いしてみる</b><br>応援上映を目指すなら、中身を具体的に、小さく試す形で。<a href="#request">お願いの仕方と下書き</a></div></li>
   </ol>
  </div>
@@ -583,7 +583,7 @@ h2 .no{font-size:.62em;vertical-align:.18em}
     <li>チェーンの公式Xアカウント：109シネマズ <a href="https://x.com/109CINEMAS_O" target="_blank" rel="noopener">@109CINEMAS_O</a>、イオンシネマ <a href="https://x.com/AEON_CINEMA" target="_blank" rel="noopener">@AEON_CINEMA</a>、ヒューマックスシネマ <a href="https://x.com/HUMAX_CINEMA" target="_blank" rel="noopener">@HUMAX_CINEMA</a></li>
    </ul>
   </div>
-  <ul class="bl note"><li>2026年12月13日に確認した情報です。窓口は変わることがあるので、送る前に劇場のサイトで確かめてください。</li><li>電話での要望は劇場の負担になるので、フォームやメールを使います。</li></ul>
+  <ul class="bl note"><li>2026年12月13日に確認した情報です。窓口は変わることがあるので、送る前に劇場のサイトで確かめてください。</li><li>電話での要望は劇場の負担になるので、フォームやメールを使います。</li><li>問い合わせページに電話番号しかない劇場は、電話ではなくXで声を届けましょう（例：グランドシネマサンシャイン 池袋）。</li></ul>
  </div>
 </section></details>
 <details class="mo" id="d-request"><summary><span class="in">応援上映（拍手・声出しOK回）を劇場にお願いする</span></summary><section class="band" id="request">
@@ -861,7 +861,7 @@ function render({rows,date}){
  let h=`<ul class="bl note"><li>全国${rows.length}館（上映中${on.length}館・まだ上映していない${off.length}館）。${date?date+'時点、':''}ジョルダンの上映館一覧などをもとに確認したリストです。</li><li>上映は毎週変わるので、送る前に劇場のサイトで確かめてください。</li><li>チェーンの劇場は共通の窓口から送り、本文に劇場名を書きます。</li></ul>`;
  const bar=(id,list)=>`<div class="ctf"><label>地方<select id="${id}R">${regs.filter(g=>list.some(r=>r.reg===g)).map(g=>`<option>${esc(g)}</option>`).join('')}</select></label><label>都道府県<select id="${id}P"></select></label></div><div class="ctw" id="${id}W"><div class="ct" id="${id}"></div><button class="btn k more" type="button" id="${id}M">リストを全部ひらく</button></div>`;
  h+=`<h3 style="margin-top:20px">上映中の劇場（${on.length}館）</h3>`+bar('ctOn',on);
- h+=`<h3 style="margin-top:24px">まだ上映していない劇場（${off.length}館）</h3><ul class="bl note"><li>「ここでも上映してほしい」という声を届ける先です。</li><li>拍手OK回より前に、まず上映そのものをお願いする内容で送ります。</li></ul>`+bar('ctOff',off);
+ h+=`<h3 style="margin-top:24px">まだ上映していない劇場（${off.length}館）</h3><ul class="bl note"><li>「ここでも上映してほしい」という声を届ける先です。</li></ul>`+bar('ctOff',off);
  box.innerHTML=h;
  const wire=(id,list)=>{const sr=document.getElementById(id+'R'),sp=document.getElementById(id+'P'),out=document.getElementById(id);
   const fillP=()=>{const ps=[...new Set(list.filter(r=>r.reg===sr.value).map(r=>r.pref))];sp.innerHTML='<option value="">すべて</option>'+ps.map(p=>`<option>${esc(p)}</option>`).join('')};
@@ -876,8 +876,8 @@ function render({rows,date}){
 (async()=>{try{const r=await fetch('theaters.json',{cache:'no-store'});const j=await r.json();const st={};
  try{const s=await fetch('status.json',{cache:'no-store'});if(s.ok){const o=(await s.json()).showing||{};for(const k in o)st[k]=o[k]?'上映中':'非上映'}}catch(e){}
  const J=a=>(a||[]).join('／');
- const rows=j.theaters.map(t=>{const ch=(t.chain&&j.chains[t.chain])||{};const cx=(ch.x||[]).map(u=>u+'（チェーン共通）'),cq=(ch.contact||[]).map(u=>u+'（チェーン共通）');
-  if(!cq.length&&ch.note){const n=ch.note.find(s=>s.startsWith('問い合わせ: ')&&!s.startsWith('問い合わせ: 未確認'));if(n)cq.push(n.slice(7)+'（チェーン共通）')}
+ const rows=j.theaters.map(t=>{const ch=(t.chain&&j.chains[t.chain])||{};const cx=(ch.x||[]).map(u=>u+'（チェーン共通）'),cq=t.contact.length?[]:(ch.contact||[]).map(u=>u+'（チェーン共通）');
+  if(!t.contact.length&&!cq.length&&ch.note){const n=ch.note.find(s=>s.startsWith('問い合わせ: ')&&!s.startsWith('問い合わせ: 未確認'));if(n)cq.push(n.slice(7)+'（チェーン共通）')}
   return {reg:t.region,pref:t.prefecture,n:t.name,u:/^https?:\/\//.test(t.site||'')?t.site:'',on:st[t.name]==='上映中',k:t.chain||'独立系',x:J([...t.x,...cx]),q:J([...t.contact,...cq]),b:t.note||''}});
  if(rows.length){render({rows,date:j.checked||''});return}}catch(e){}
  box.innerHTML='<p class="note">劇場リストを読み込めませんでした。ページを開き直してみてください。</p>'})();
