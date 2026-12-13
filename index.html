@@ -324,7 +324,8 @@ mark,.take b{color:light-dark(#0E1D4A,#FFFFFF);font-weight:700;text-decoration:n
 :where(time){text-autospace:no-autospace}
 :where(input:not([type="button" i],[type="submit" i],[type="reset" i]),textarea,[contenteditable]){text-autospace:no-autospace}
 :where(h1,h2,h3,h4,h5,h6){text-wrap:balance}
-:where(h1,h2,h3){word-break:auto-phrase}
+/* 見出しは <wbr> の位置と句読点の後でだけ改行する（Safari は auto-phrase 非対応のため） */
+:where(h1,h2,h3),details.mo>summary{word-break:keep-all;overflow-wrap:anywhere}
 /* 大見出しは行の長さをそろえず、幅いっぱいまで使って折り返す */
 h2{text-wrap:pretty}
 /* マーカー：ピンク */
@@ -340,6 +341,9 @@ details.mo .alert,details.mo .take,details.mo .paper,details.mo .vs{margin-left:
 .vf.t{--ft:36px}.vf.b{--fb:36px}.ctw.open .ct.vf{-webkit-mask-image:none;mask-image:none}
 details.mo>section.night,details.mo>section.cases{padding-left:16px!important;padding-right:16px!important}
 details.mo>section{padding-top:24px;padding-bottom:40px}
+/* ページ直下の折りたたみは .band の外にあるので、左右の余白を .band と同じにする */
+body>details.mo>summary{padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+body>details.mo>section{padding-left:max(5vw,16px)!important;padding-right:max(5vw,16px)!important}
 nav.scroll .sx>a:first-child{margin-left:auto}nav.scroll .sx>a:last-child{margin-right:auto}
 #ctx .ctw.open .ct{max-height:none;overflow:visible}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
@@ -434,23 +438,23 @@ h2 .no{font-size:.62em;vertical-align:.18em}
 
 <section class="band" id="plan">
  <div class="in">
-  <h2 data-en="POINT">推しファンの熱量を、ほかの「好き」を持つ人にもつなぐ</h2>
+  <h2 data-en="POINT">推しファンの<wbr>熱量を、<wbr>ほかの<wbr>「好き」を<wbr>持つ人にも<wbr>つなぐ</h2>
   <ul class="bl lead">
    <li>ここまで上映を支えてきたのは、出演者を応援するファンの大きな熱量なのは確かだと思います。ただ、<mark>それ以外の人たちにも広めていく必要がある</mark>と感じています。</li>
    <li>ダンス好きや映画好きにも刺さる本格的な作りなのはもちろん、<mark>それ以外の「好き」を持つ人にも、この作品は響く</mark>と思っています。</li>
    <li>そこで、私たちでもできそうなことを3つ考えてみました。</li>
   </ul>
   <div class="three">
-   <section><h3><i class="no">1</i>レビューサイトにも感想を書く</h3><p>Xに書いた感想を、FilmarksやEiga.comなどのレビューサイトにも。点数と一言だけでも大丈夫です。</p><a class="go" href="#ex1">書き方とサンプル文 →</a></section>
-   <section><h3><i class="no">2</i>友だちや仲間を誘って観に行く</h3><p>まわりの友だち、部活やサークル、レッスンの仲間を、劇場と回を決めて誘います。</p><a class="go" href="#ex2">誘い方と送る文 →</a></section>
-   <section><h3><i class="no">3</i>映画館にも声を届けてみる</h3><p>満席の回を作り、通っている劇場にフォームやメールで、自分の言葉で1回だけ届けます。</p><a class="go" href="#ex3">届け方と送り先 →</a></section>
+   <section><h3><i class="no">1</i>レビューサイトにも<wbr>感想を書く</h3><p>Xに書いた感想を、FilmarksやEiga.comなどのレビューサイトにも。点数と一言だけでも大丈夫です。</p><a class="go" href="#ex1">書き方とサンプル文 →</a></section>
+   <section><h3><i class="no">2</i>友だちや仲間を<wbr>誘って<wbr>観に行く</h3><p>まわりの友だち、部活やサークル、レッスンの仲間を、劇場と回を決めて誘います。</p><a class="go" href="#ex2">誘い方と送る文 →</a></section>
+   <section><h3><i class="no">3</i>映画館にも<wbr>声を<wbr>届けてみる</h3><p>満席の回を作り、通っている劇場にフォームやメールで、自分の言葉で1回だけ届けます。</p><a class="go" href="#ex3">届け方と送り先 →</a></section>
   </div>
  </div>
 </section>
 
 <section class="band" id="why" style="background:var(--blue2)">
  <div class="in">
-  <h2 data-en="REASON">なぜ、この3つなのか</h2>
+  <h2 data-en="REASON">なぜ、<wbr>この3つなのか</h2>
   <div class="rule">
    <div><i>1</i><p><strong>Xの外にいる人にも届くから</strong>Xの投稿は、同じ趣味や好みを持つ人のあいだでは広がりやすい一方で、それ以外の人にはなかなか届きにくいと感じています。そこで、「次に何を観よう」と探している映画好きが集まるレビューサイトに書くことも、あわせて大事だと考えました。</p></div>
    <div><i>2</i><p><strong>身の回りの人は、レビューサイトを見ているとは限らないから</strong>レビューサイトに来るのは、もともと映画に興味がある人です。家族や友だち、部活やサークルの仲間がそこを見ているとは限りません。だからこそ、リアルの、あなた自身が発する口コミやお誘いも大事だと思っています。</p></div>
@@ -458,17 +462,17 @@ h2 .no{font-size:.62em;vertical-align:.18em}
   </div>
  </div>
 </section>
-<details class="mo" id="d-why"><summary><span class="in">理由3の参考：小さな満席が全国に広がった前例</span></summary><section class="band night" id="case">
+<details class="mo" id="d-why"><summary><span class="in">理由3の参考：<wbr>小さな満席が<wbr>全国に<wbr>広がった前例</span></summary><section class="band night" id="case">
  <div class="in">
-  <h2 data-en="CASE STUDY">小さな満席が、全国に広がった前例</h2>
+  <h2 data-en="CASE STUDY">小さな満席が、<wbr>全国に<wbr>広がった前例</h2>
   <p class="lead">ジワジワ長く上映された映画は、どれも「少ない劇場を毎回埋めた」ところから始まっています。</p>
   <div class="case">
-   <div><h3>侍タイムスリッパー</h3><div class="sm">2024年8月公開</div></div>
+   <div><h3>侍<wbr>タイムスリッパー</h3><div class="sm">2024年8月公開</div></div>
    <div><div class="bar"><div class="e" style="width:100%"></div><div class="s" style="width:9%">1館</div><div class="t" style="color:#fff">300館超</div></div>
    <p>池袋シネマ・ロサの1館から。満席が続き、約1カ月で新宿ピカデリーなど全国の劇場へ。翌年、日本アカデミー賞の最優秀作品賞。</p></div>
   </div>
   <div class="case">
-   <div><h3>カメラを止めるな！</h3><div class="sm">2018年公開</div></div>
+   <div><h3>カメラを<wbr>止めるな！</h3><div class="sm">2018年公開</div></div>
    <div><div class="bar"><div class="e" style="width:100%"></div><div class="s" style="width:9%">2館</div><div class="t" style="color:#fff">300館超</div></div>
    <p>都内2館から。「ネタバレしないで、とにかく観て」という口コミが広がりました。</p></div>
   </div>
@@ -480,18 +484,18 @@ h2 .no{font-size:.62em;vertical-align:.18em}
   <div class="take">ワンダンスは公開した時点で劇場が多く、これから減っていく途中です。目指すのは「全国に広がる」ことより、<b>小さくても毎回埋まる回を作って、次の劇場につなぐ</b>ことです。</div>
  </div>
 </section></details>
-<details class="mo" id="d-now"><summary><span class="in">参考：いまの上映状況と、劇場が上映を続けるかどうか</span></summary><section class="band" id="now">
+<details class="mo" id="d-now"><summary><span class="in">参考：<wbr>いまの上映状況と、<wbr>劇場が<wbr>上映を<wbr>続けるかどうか</span></summary><section class="band" id="now">
  <div class="in status">
   <div>
-   <h2 data-en="NOW">評価は高い。でも上映は減り始めています</h2>
+   <h2 data-en="NOW">評価は高い。<wbr>でも上映は<wbr>減り始めています</h2>
    <ul class="bl lead"><li>11月27日の公開から、レビューの点数はずっと高いままです。</li><li>それでも映画館の上映は、毎週の入りを見て続けるかどうかが決まると言われています。</li></ul>
    <div class="alert">
-    <h3>新宿ピカデリーのスケジュールに「LAST」の表示</h3>
+    <h3>新宿ピカデリーの<wbr>スケジュールに<wbr>「LAST」の表示</h3>
     <p>12/13時点で確認した表示です。</p>
    </div>
   </div>
   <div>
-   <h3>劇場が「続けよう」と考えるときの材料と言われているもの</h3>
+   <h3>劇場が<wbr>「続けよう」と<wbr>考えるときの<wbr>材料と<wbr>言われているもの</h3>
    <div class="rule">
     <div><i>1</i><p><strong>週ごとの入り</strong>劇場はだいたい週単位で番組を組み直すと言われています。1日1回の上映は、終わりが近いサインのことが多いです。</p></div>
     <div><i>2</i><p><strong>満席の回があるか</strong>回数が少なくても、毎回埋まる映画は残りやすいと言われています。</p></div>
@@ -503,7 +507,7 @@ h2 .no{font-size:.62em;vertical-align:.18em}
 
 <section class="band tpl" id="ex1">
  <div class="in">
-  <h2 data-en="EXAMPLE 1"><i class="no">1</i>レビューサイトにも感想を書く</h2>
+  <h2 data-en="EXAMPLE 1"><i class="no">1</i>レビューサイトにも<wbr>感想を書く</h2>
   <ul class="bl lead"><li><a href="https://filmarks.com/movies/129377" target="_blank" rel="noopener">Filmarks</a>や<a href="https://eiga.com/movie/106383/" target="_blank" rel="noopener">映画.com</a>などのレビューは、「次に何の映画を観よう」と探している人たちが見る場所です。</li><li>Xに書いたのと同じ感想でいいので、レビューサイトにも書いてみるのはどうでしょうか？点数と一言だけでも、ふだんは届かない人に届く可能性が増えると考えています。</li><li>推しの話に、好きな場面を一言足すだけでも、出演者を知らない人の入口になります。</li><li>まだ観ていないけれど気になっている人は、<a href="https://filmarks.com/movies/129377" target="_blank" rel="noopener">Filmarks</a>で『ワンダンス』をクリップ（観たい登録）してみてください。映画館が上映を検討する際に、この数も参考にされるとも言われています（<a href="https://x.com/B73M7VRMTkLgp8L/status/2117438439373279694" target="_blank" rel="noopener">映画監督・相馬雄太さんの投稿</a>より）。</li></ul>
   <p class="lead">以下は、その際のサンプル文章です。自由に書き換えてOKです。（　）の中だけ自分の言葉に変えて、レビューサイトやXなどの投稿に使ってみてください。</p>
   <div class="tabs" role="tablist" id="tabs"></div>
@@ -530,7 +534,7 @@ h2 .no{font-size:.62em;vertical-align:.18em}
 <section class="band" id="ex2">
  <div class="in group">
   <div>
-   <h2 data-en="EXAMPLE 2"><i class="no">2</i>友だちや仲間を誘って観に行く</h2>
+   <h2 data-en="EXAMPLE 2"><i class="no">2</i>友だちや仲間を<wbr>誘って<wbr>観に行く</h2>
    <ul class="bl lead"><li>ワンダンスは、大学のダンスサークルが舞台の青春映画です。</li><li>区分はG（だれでも観られる）なので、友だちや、部活・サークル・レッスンの仲間と一緒に観に行きやすい作品です。</li></ul>
    <ol class="steps">
     <li><div><b>行く劇場と回を決めてから誘う</b><br>「今度観に行かない？」より「土曜の○時、○○で観ない？」のほうが、返事をもらいやすくなります。</div></li>
@@ -539,7 +543,7 @@ h2 .no{font-size:.62em;vertical-align:.18em}
    </ol>
   </div>
   <div>
-   <h3 style="margin-bottom:8px">友だち・仲間に送る文（グループLINE・DM用）</h3>
+   <h3 style="margin-bottom:8px">友だち・仲間に<wbr>送る文<wbr>（グループLINE・DM用）</h3>
    <textarea id="gtxt" aria-label="友だち・仲間に送る文" style="width:100%;min-height:260px;border:1.5px solid var(--line);border-radius:14px;padding:14px;font:15px/1.75 'Noto Sans JP',sans-serif;background:var(--card);color:var(--ink)">みんなおつかれ！
 今やってる映画『ワンダンス』、一緒に観に行かない？
 
@@ -555,7 +559,7 @@ h2 .no{font-size:.62em;vertical-align:.18em}
 
 <section class="band more" id="ex3">
  <div class="in">
-  <h2 data-en="EXAMPLE 3"><i class="no">3</i>映画館にも声を届けてみる</h2>
+  <h2 data-en="EXAMPLE 3"><i class="no">3</i>映画館にも<wbr>声を<wbr>届けてみる</h2>
   <ul class="bl lead"><li>劇場にいちばん伝わるのは、満席の回と、フォームやメールで届く一人ひとりの声だと思います。</li><li>Xは「観たい人がこれだけいる」を見せるために使い、劇場アカウントへのメンションは控えめにします。</li></ul>
   <ol class="steps ex-steps">
    <li><div><b>満席の回を作る</b><br>劇場を1つ、回を1つ決めて、みんなでそこに集まります。<a href="#relay">満席リレーの劇場</a></div></li>
@@ -563,21 +567,21 @@ h2 .no{font-size:.62em;vertical-align:.18em}
    <li><div><b>拍手・声出しOK回を、まず1回だけお願いしてみる</b><br>応援上映を目指すなら、中身を具体的に、小さく試す形で。<a href="#request">お願いの仕方と下書き</a></div></li>
   </ol>
  </div>
-<details class="mo" id="d-relay"><summary><span class="in">満席リレー：この劇場のこの回を埋める</span></summary><section class="band cases" id="relay">
+<details class="mo" id="d-relay"><summary><span class="in">満席リレー：<wbr>この劇場の<wbr>この回を埋める</span></summary><section class="band cases" id="relay">
  <div class="in">
-  <h2 data-en="RELAY">満席リレー：この劇場のこの回を埋める</h2>
+  <h2 data-en="RELAY">満席リレー：<wbr>この劇場の<wbr>この回を埋める</h2>
   <ul class="bl lead"><li>劇場を1つ、回を1つ決めて、みんなでそこに集まります。</li><li>空席の多い回をたくさん作るより、満席の回を1つ作るほうが、劇場には強く伝わります。</li></ul>
   <div class="th" id="th"></div>
   <ul class="bl note" style="margin-top:14px"><li>上映時間は毎週変わります。</li><li>行く前に必ず劇場のサイトで確かめてください。</li><li>上の情報は2026年12月12〜13日に確認したものです。</li></ul>
  </div>
 </section></details>
-<details class="mo" id="d-contact"><summary><span class="in">劇場に要望を送る（全国の送り先リスト）</span></summary><section class="band" id="contact">
+<details class="mo" id="d-contact"><summary><span class="in">劇場に<wbr>要望を送る<wbr>（全国の送り先リスト）</span></summary><section class="band" id="contact">
  <div class="in">
   <h2 data-en="CONTACT">要望の送り先</h2>
   <ul class="bl lead"><li>実際に通う劇場を1つ選んで、自分の言葉で1回だけ送ります。本命はフォームやメール。</li><li>Xは「行きたい人がいる」を見せたり、劇場の情報を確かめたりするために使います。</li></ul>
   <div id="ctx"><p class="note">劇場リストを読み込んでいます…</p></div>
   <div class="ct-more">
-   <h3>配給・チェーンの窓口</h3>
+   <h3>配給・チェーンの<wbr>窓口</h3>
    <ul>
     <li>映画『ワンダンス』<a href="https://happinet-phantom.com/wandance/" target="_blank" rel="noopener">公式サイト</a>／公式X <a href="https://x.com/wandance_movie" target="_blank" rel="noopener">@wandance_movie</a></li>
     <li>配給のハピネットファントム・スタジオの、一般向けの問い合わせ窓口はまだ確認できていません。報道関係者向けの連絡先には送らないでください</li>
@@ -588,13 +592,13 @@ h2 .no{font-size:.62em;vertical-align:.18em}
   <ul class="bl note"><li>2026年12月13日に確認した情報です。窓口は変わることがあるので、送る前に劇場のサイトで確かめてください。</li><li>電話での要望は劇場の負担になるので、フォームやメールを使います。</li><li>問い合わせページに電話番号しかない劇場は、電話ではなくXで声を届けましょう（例：グランドシネマサンシャイン 池袋）。</li></ul>
  </div>
 </section></details>
-<details class="mo" id="d-request"><summary><span class="in">応援上映（拍手・声出しOK回）を劇場にお願いする</span></summary><section class="band" id="request">
+<details class="mo" id="d-request"><summary><span class="in">応援上映<wbr>（拍手・声出しOK回）を<wbr>劇場に<wbr>お願いする</span></summary><section class="band" id="request">
  <div class="in">
-  <h2 data-en="REQUEST">拍手・声出しOK回を、劇場にお願いする</h2>
+  <h2 data-en="REQUEST">拍手・声出しOK回を、<wbr>劇場に<wbr>お願いする</h2>
   <ul class="bl lead"><li>応援上映の実現を目指すなら、いちばん届くのは各劇場と配給のお問い合わせフォームです。</li><li>Xは「行きたい人がこれだけいる」を見せるために使い、劇場アカウントへのメンションは控えめにします。</li></ul>
   <div class="req">
    <div>
-    <h3>フォームをおすすめする理由</h3>
+    <h3>フォームを<wbr>おすすめする理由</h3>
     <ul>
      <li>応援上映は、通常の上映とは違うルールで開かれます。劇場ごとの追加ルールや、静かに観たい人との分け方、スタッフの声がけや中止の判断まで決めたうえで行われています。スタンディング応援上映の例では、本社の番組編成と劇場支配人の承諾、両隣のスクリーンに音が響かないことが条件として語られています。SNSの盛り上がりだけで決まるものではないと思います。</li>
      <li>劇場のXは館ごとに運用されているものもありますが、担当の方に届くかどうかは分かりません。お問い合わせフォームは意見を受け付ける公式の窓口で、<a href="https://help.tohotheater.jp/helpdesk?category_id=2&amp;site_domain=default" target="_blank" rel="noopener">TOHOシネマズのフォーム</a>には劇場名を書く欄もあります。希望を記録として残すなら、フォームや劇場宛てのメールがいちばん確かだと思います。</li>
@@ -611,7 +615,7 @@ h2 .no{font-size:.62em;vertical-align:.18em}
     </ol>
    </div>
    <div>
-    <h3>お願いする形：拍手・声出しOK回</h3>
+    <h3>お願いする形：<wbr>拍手・声出しOK回</h3>
     <p>「応援上映」という言葉からペンライトを思い浮かべる人もいるので、映画好きやダンス関係者にも伝わるよう、中身を具体的に書きます。</p>
     <p><b>OKにしたいこと</b>：ダンスバトルや決めの場面での拍手、リズムに合わせた手拍子、短い歓声</p>
     <p><b>しないこと</b>：上映中ずっとの私語、歌うこと、立って踊ること、撮影。座ったまま観ます</p>
@@ -619,14 +623,14 @@ h2 .no{font-size:.62em;vertical-align:.18em}
     <p><b>試し方</b>：通常の上映とは別の回として、小さめのスクリーンで、週末の夕方か平日の夜に1回だけ。静かに観たい人の回とは分けます</p>
    </div>
   </div>
-  <h3 style="margin-top:24px">満席の報告（12/12以降、通常上映の回）</h3>
+  <h3 style="margin-top:24px">満席の報告<wbr>（12/12以降、<wbr>通常上映の回）</h3>
   <ul class="bl note"><li>12/13 14:20〜14:28にXで12/12以降の満席報告を探し、上映回まで確認できたのは次の3件でした。</li><li>いずれも通常の上映回です。舞台挨拶などイベント回の満席は、通常回の需要とは分けて考えています。</li></ul>
   <ul class="pri">
    <li><b>アップリンク吉祥寺</b>：12/12 16:10の回が満席。劇場の公式アカウントが「満席」「劇場での販売も終了」と投稿（<a href="https://x.com/uplink_joji/status/2131640549644128315">投稿</a>）</li>
    <li><b>TOHOシネマズ渋谷</b>：12/12 16:45の回が完売（<a href="https://x.com/rietnk7/status/2131658280699351498">投稿</a>）</li>
    <li><b>TOHOシネマズ梅田</b>：12/12 18:45の回が完売・満員。別々の2人の投稿と、チケットや掲示板の写真で確認（<a href="https://x.com/maharu_rvs/status/2131756778232971562">投稿1</a>、<a href="https://x.com/julla714_RANNER/status/2131976808799358997">投稿2</a>）</li>
   </ul>
-  <h3 style="margin-top:20px">相談先の優先順位</h3>
+  <h3 style="margin-top:20px">相談先の<wbr>優先順位</h3>
   <ul class="bl note"><li>応援上映の実績は、12/13時点でWebで確認できた範囲です。実績があっても、その劇場だけで開催を決められるとは限りません。</li></ul>
   <ol class="pri">
    <li><b>アップリンク吉祥寺</b>：12/12の通常回が劇場の公式発表で満席、12/16のティーチイン回も実質満席。ミニシアターでイベント編成の実績があり、監督の登壇とも相性がよい。最優先の候補です。開業時には絶叫・応援上映の企画実績があります（<a href="https://eiga.com/news/20181128/1/" target="_blank" rel="noopener">映画.com</a>）<span class="lks"><span><a href="https://joji.uplink.co.jp/" target="_blank" rel="noopener">公式サイト</a></span><span>問い合わせ <a href="mailto:joji@uplink.co.jp">joji@uplink.co.jp</a></span><span><a href="https://x.com/uplink_joji" target="_blank" rel="noopener">@uplink_joji</a></span></span></li>
@@ -669,7 +673,7 @@ h2 .no{font-size:.62em;vertical-align:.18em}
 
 <section class="band" id="sum">
  <div class="in">
-  <h2 data-en="SUMMARY">まとめ：3つの応援で、年明けもスクリーンに</h2>
+  <h2 data-en="SUMMARY">まとめ：<wbr>3つの応援で、<wbr>年明けも<wbr>スクリーンに</h2>
   <p class="sum-lead">推しファンの熱量を、ほかの「好き」を持つ人にもつないでいけたら、上映はより長く続くかもしれません。</p>
   <ul class="bl lead">
    <li><b>1 レビューサイトにも書く</b>：Xの外にいる、映画を探している人に届けるため。</li>
@@ -681,7 +685,7 @@ h2 .no{font-size:.62em;vertical-align:.18em}
   <div class="row" style="margin-top:14px"><button class="btn k" id="reset" type="button">チェックを全部外す</button></div>
 
   <div id="manner">
-   <h3 class="mh">気持ちよく応援するために</h3>
+   <h3 class="mh">気持ちよく<wbr>応援するために</h3>
    <ul class="bl lead"><li>映画館は年末年始にかけて忙しい時期です。劇場のスタッフやほかのお客さんの負担にならない範囲で応援しましょう。</li></ul>
   <div class="two">
    <section class="ok"><h3>🙆‍♀️ やりたいこと</h3><ul>
@@ -692,7 +696,7 @@ h2 .no{font-size:.62em;vertical-align:.18em}
     <li>初めての人向けの投稿には、作品の話も一言</li>
     <li>パンフレットやグッズは劇場で買う</li>
    </ul></section>
-   <section class="ng"><h3>🙅‍♂️ やりたくないこと</h3><ul>
+   <section class="ng"><h3>🙅‍♂️ やりたく<wbr>ないこと</h3><ul>
     <li>興行収入や順位を決めつけて書く</li>
     <li>ほかの映画やほかのファンを下げる</li>
     <li>同じ文面のフォームを大勢で送る。メンションの連打、DMでの交渉、電話</li>
@@ -736,15 +740,15 @@ h2 .no{font-size:.62em;vertical-align:.18em}
 const K='wandance-todo-v1';
 const ic=n=>`<svg class="ic" aria-hidden="true"><use href="#i-${n}"/></svg>`;
 const todo=[
- {n:1,h:'レビューサイトにも書く',w:'Xの外にいる、映画を探している人に届く',items:[
+ {n:1,h:'レビューサイトにも<wbr>書く',w:'Xの外にいる、映画を探している人に届く',items:[
   ['r1','ネタバレなしの感想をXに投稿する','#映画ワンダンス感想 #ワンダンス をつけて。サンプル文は「<a href="#ex1">①感想を書く</a>」にあります'],
   ['r2','映画.comかFilmarksにもレビューを書く','点数と一言だけでも、探している人の背中を押します。<a href="https://eiga.com/movie/106383/" target="_blank" rel="noopener">映画.com</a>・<a href="https://filmarks.com/movies/129377" target="_blank" rel="noopener">Filmarks</a>の作品ページ'],
   ['r3','ファン以外の人の感想を広げる','推しファン以外の人の感想を見つけたらリポスト。初めて観た人の声は、次の初めての人に届きやすいです']]},
- {n:2,h:'友だちや仲間を誘う',w:'身の回りの人には、あなたの声がいちばん届く',items:[
+ {n:2,h:'友だちや仲間を<wbr>誘う',w:'身の回りの人には、あなたの声がいちばん届く',items:[
   ['w3','ファンではない友だちを1人誘う','映画好きでも、ダンス好きでも、それ以外の友だちでも。「一緒に行こう」は投稿より強い誘いです'],
   ['g1','部活・サークル・レッスンの仲間を誘う','グループLINEで使える文は「<a href="#ex2">②誘って観に行く</a>」にあります'],
   ['w2','2回目を観に行く','12/11から入場者特典の第2弾が始まっています']]},
- {n:3,h:'映画館に声を届ける',w:'劇場の後押しで、じわじわ広がることがある',items:[
+ {n:3,h:'映画館に<wbr>声を届ける',w:'劇場の後押しで、じわじわ広がることがある',items:[
   ['w1','満席リレーの回を1つ決めて行く','劇場と回をみんなで1つにしぼるのがコツ'],
   ['g2','通う劇場にフォームで希望を送る','1人1回、自分の言葉で。送り先と下書きは「<a href="#ex3">③映画館に声を</a>」にあります'],
   ['w4','パンフレットやグッズを劇場で買う','劇場の売り上げになり、続ける理由のひとつになります']]}
@@ -863,7 +867,7 @@ function render({rows,date}){
  let h=`<ul class="bl note"><li>全国${rows.length}館（上映中${on.length}館・まだ上映していない${off.length}館）。${date?date+'時点、':''}ジョルダンの上映館一覧などをもとに確認したリストです。</li><li>上映は毎週変わるので、送る前に劇場のサイトで確かめてください。</li><li>チェーンの劇場は共通の窓口から送り、本文に劇場名を書きます。</li></ul>`;
  const bar=(id,list)=>`<div class="ctf"><label>地方<select id="${id}R">${regs.filter(g=>list.some(r=>r.reg===g)).map(g=>`<option>${esc(g)}</option>`).join('')}</select></label><label>都道府県<select id="${id}P"></select></label></div><div class="ctw" id="${id}W"><div class="ct" id="${id}"></div><button class="btn k more" type="button" id="${id}M">リストを全部ひらく</button></div>`;
  h+=`<h3 style="margin-top:20px">上映中の劇場（${on.length}館）</h3>`+bar('ctOn',on);
- h+=`<h3 style="margin-top:24px">まだ上映していない劇場（${off.length}館）</h3><ul class="bl note"><li>「ここでも上映してほしい」という声を届ける先です。</li></ul>`+bar('ctOff',off);
+ h+=`<h3 style="margin-top:24px">まだ上映して<wbr>いない劇場（${off.length}館）</h3><ul class="bl note"><li>「ここでも上映してほしい」という声を届ける先です。</li></ul>`+bar('ctOff',off);
  box.innerHTML=h;
  const wire=(id,list)=>{const sr=document.getElementById(id+'R'),sp=document.getElementById(id+'P'),out=document.getElementById(id);
   const fillP=()=>{const ps=[...new Set(list.filter(r=>r.reg===sr.value).map(r=>r.pref))];sp.innerHTML='<option value="">すべて</option>'+ps.map(p=>`<option>${esc(p)}</option>`).join('')};
