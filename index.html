@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ワンダンス応援ガイド</title>
+<meta name="claude:search" content="映画『ワンダンス』を少しでも長く映画館で上映してもらうための、ファン向けの非公式応援ガイド。満席リレーの劇場一覧、コピーしてそのまま使える投稿文、ダンス仲間を誘う文、推し活をしていない人に届けるコツ、これからの節目カレンダーを1ページにまとめている。">
+<meta property="og:title" content="年明けも、スクリーンでワンダンスを。">
+<meta property="og:description" content="この熱を、まだ観ていない人にも。ファンが今日からできる応援ガイド（非公式）。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=LINE+Seed+JP:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+/* 公式サイト由来の色（配色の構造だけを参照） */
+--primary:#4785EF;
+--accent:#FCF150;
+--pink:#FF48A7;
+--logo-blue:#1412FF;
+--plum:#3A1F4E;--plum2:#493862;--mauve:#855B93;
+/* 文字・リンク用の青。ダークでは読めるよう明度を上げた派生色 */
+--primary-strong:light-dark(#1A66E8,#9CC2FF);
+/* 白文字を載せるボタン・バッジ用の青。両モード共通で白文字が5:1以上 */
+--deep:#1A66E8;
+/* ピンクの文字用派生色。公式色のままでは白地で読めないため明度を調整 */
+--hot:light-dark(#B3125F,#FF8FC2);
+--bg:light-dark(#F4FAFF,#1D1230);
+--blue2:light-dark(#EAF3FF,#2A1746);
+--card:light-dark(#FFFFFF,#2E1D4A);
+--ink:light-dark(#333333,#F7F3FF);
+--sub:light-dark(#5B6478,#CFC6E6);
+--line:light-dark(#C9D9F2,#55406F);
+--blue:var(--primary);
+--sun2:var(--accent);
+--night:var(--plum);
+--navy:#1B2A6B;
+--pbg:var(--deep);--pfg:#fff;
+/* ヒーロー専用。ライト・ダーク共通の固定配色 */
+--hero-ink:#1B2A6B;--hero-sub:#3A466E}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{font-family:"Dela Gothic One","Noto Sans JP",sans-serif;font-weight:400;line-height:1.15;margin:0}
+h2{font-size:clamp(28px,4.4vw,44px);margin-bottom:.4em}
+h3{font-size:20px}
+p{margin:.4em 0 .9em}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1180px;margin:0 auto}
+.lead{font-size:clamp(16px,1.8vw,19px);color:var(--sub);max-width:46em}
+small,.note{font-size:13px;color:var(--sub)}
+
+/* hero */
+.hero{background:linear-gradient(160deg,#F7FDFF 0%,#DDF4FF 55%,#E7E9FF 100%);color:var(--hero-ink);border-bottom:1px solid #C9D9F2;padding-top:clamp(20px,3vw,36px)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,4vw,56px);align-items:center}
+.tag{display:inline-block;background:#fff;border:1.5px solid var(--primary);color:#1A66E8;font-weight:700;font-size:13px;padding:3px 10px;border-radius:99px}
+.hero h1{font-size:clamp(36px,5.6vw,64px);margin:.35em 0 .3em;color:var(--hero-ink)}
+.hero h1 em{font-style:normal;color:var(--logo-blue);background:linear-gradient(transparent 70%,var(--accent) 70%);padding:0 .05em}
+.hero p{color:var(--hero-sub);font-size:17px;font-weight:500}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 18px;border-radius:12px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font:inherit;font-weight:700}
+.btn.y{background:var(--accent);color:#222}
+.hero .btn.y{background:#1A66E8;color:#fff}
+.btn.w{background:var(--navy);color:#fff}
+.hero .btn.w{background:#fff;color:var(--hero-ink);box-shadow:inset 0 0 0 2px var(--hero-ink)}
+.btn:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.stage{position:relative;background:var(--plum);border-radius:20px;padding:clamp(10px,2vw,18px)}
+.stage svg{display:block;width:100%;height:auto}
+.hero p.slogan{display:inline-block;font-family:"Dela Gothic One","Noto Sans JP",sans-serif;font-weight:400;font-size:clamp(18px,2.4vw,26px);color:var(--hero-ink);background:none;border-left:6px solid var(--primary);border-radius:0;padding:2px 0 2px 14px;margin:.1em 0 .7em;line-height:1.35}
+.aud{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:8px}
+.aud section{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:16px 18px}
+.aud h3{font-size:18px;margin-bottom:6px}
+.aud p{font-size:15px;margin:.3em 0}
+.aud q{display:block;margin-top:8px;padding:10px 12px;border-radius:12px;background:var(--blue2);font-weight:700;font-size:15px;quotes:"「" "」"}
+.vs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;margin-top:20px}
+.vs div{border-radius:18px;padding:16px 18px}
+.vs .a{background:var(--deep);color:#fff}.vs .b{background:var(--blue2)}
+.vs h3{font-size:17px;margin-bottom:6px}.vs .a h3{color:#fff}
+.vs ul{margin:0;padding-left:1.2em}.vs li{margin:.3em 0}
+@media(max-width:980px){.aud{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.aud,.vs{grid-template-columns:minmax(0,1fr)}}
+.meter{display:flex;align-items:center;gap:12px;margin-top:10px;color:#d3ddf5;font-weight:700}
+.meter b{font-family:"Dela Gothic One",sans-serif;font-weight:400;font-size:30px;color:var(--sun2)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:clamp(24px,4vw,44px);border-top:1.5px solid rgba(27,42,107,.18)}
+.facts div{padding:16px 14px 4px 0}
+.facts b{display:block;font-family:"Dela Gothic One",sans-serif;font-weight:400;font-size:clamp(24px,3.2vw,36px);color:var(--logo-blue);line-height:1.1}
+.facts span{font-size:14px;color:var(--hero-sub);font-weight:500}
+
+nav.scroll{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:6px;padding:8px max(5vw,16px);overflow-x:auto;white-space:nowrap}
+nav.scroll a{flex:none;text-decoration:none;font-weight:700;font-size:14px;padding:8px 12px;border-radius:99px;background:var(--blue2)}
+@media(max-width:900px){nav.scroll{position:static}}
+
+/* status */
+.status{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start}
+.alert{border:0;background:var(--night);color:#fff;border-radius:12px;padding:20px 22px}
+.alert h3{color:#fff;margin-bottom:6px}
+.alert p{color:#fff;margin:0}
+.rule{display:grid;gap:10px;margin-top:16px}
+.rule div{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:start;background:var(--blue2);border-radius:14px;padding:14px 16px}
+.rule i{font-style:normal;font-family:"Dela Gothic One",sans-serif;background:var(--deep);color:#fff;width:34px;height:34px;border-radius:50%;display:grid;place-items:center}
+.rule strong{display:block}
+
+/* cases */
+.cases{background:var(--blue2)}
+.case{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr);gap:16px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}
+.case:last-of-type{border-bottom:0}
+.case h3{font-size:18px}
+.case .sm{font-size:13px;color:var(--sub)}
+.bar{position:relative;height:40px;background:var(--bg);border-radius:10px;overflow:hidden}
+.bar .s{position:absolute;inset:0 auto 0 0;background:var(--deep);display:flex;align-items:center;padding:0 10px;font-weight:900;color:#fff;white-space:nowrap}
+.bar .e{position:absolute;inset:0 auto 0 0;background:var(--mauve)}
+.bar .t{position:absolute;right:10px;top:50%;transform:translateY(-50%);font-weight:900;color:var(--ink);white-space:nowrap}
+.case p{margin:.4em 0 0;font-size:15px}
+.take{margin-top:20px;background:var(--night);border:1.5px solid var(--blue);color:#fff;border-radius:18px;padding:20px 22px;font-size:17px}
+.take b{color:#fff;text-decoration:underline;text-decoration-color:var(--sun2);text-decoration-thickness:3px;text-underline-offset:4px}
+
+/* checklist */
+.lv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.lv section{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:18px}
+.lv h3{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+.lv h3 small{font-family:"Noto Sans JP",sans-serif;font-weight:700}
+.lv ul{list-style:none;margin:10px 0 0;padding:0}
+.lv li{border-top:1px solid var(--line)}
+.lv label{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;padding:12px 0;cursor:pointer}
+.lv input{width:24px;height:24px;margin:2px 0 0;accent-color:var(--deep)}
+.lv label b{display:block}
+.lv label span{font-size:14px;color:var(--sub)}
+.lv input:checked+div b{text-decoration:line-through;text-decoration-color:var(--deep);text-decoration-thickness:2px}
+
+/* theaters */
+.th{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.tc{border-radius:18px;padding:18px;background:var(--card);border:1.5px solid var(--line);display:flex;flex-direction:column;gap:6px}
+.tc .st{align-self:flex-start;font-size:13px;font-weight:700;padding:3px 10px;border-radius:99px}
+.st.go{background:var(--accent);color:#222}.st.end{background:#B3125F;color:#fff}.st.ask{background:var(--deep);color:#fff}
+.tc h3{font-size:19px}
+.tc p{margin:0;font-size:15px}
+.tc .do{margin-top:auto;padding-top:8px;font-weight:700;font-size:15px}
+.tc a.lk{font-size:14px;font-weight:700;color:var(--primary-strong);text-underline-offset:3px}
+.tc a.lk:hover{text-decoration-thickness:3px}
+
+/* templates */
+.tpl{background:var(--blue2)}
+.tpl h2{color:var(--ink)}
+.tpl .lead{color:var(--sub)}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin:16px 0}
+.tabs button{flex:none;min-height:44px;border-radius:99px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-weight:700;padding:8px 16px;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--pbg);border-color:var(--pbg);color:var(--pfg)}
+.paper{background:var(--card);border:1.5px solid var(--line);color:var(--ink);border-radius:20px;padding:clamp(16px,3vw,28px);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px}
+.paper textarea{width:100%;min-height:230px;border:1.5px solid var(--line);border-radius:14px;padding:14px;font:16px/1.7 "Noto Sans JP",sans-serif;background:var(--card);color:var(--ink);resize:vertical}
+.paper .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;align-items:center}
+.btn.b{background:var(--deep);color:#fff}
+.btn.k{background:var(--ink);color:var(--bg)}
+.cnt{font-size:13px;color:var(--sub)}
+.tips h3{font-size:18px;margin-bottom:6px}
+.tips ul{margin:0;padding-left:1.2em}
+.tips li{margin:.3em 0}
+
+/* calendar */
+.cal{display:grid;gap:0;position:relative}
+.ev{display:grid;grid-template-columns:7.5em 22px minmax(0,1fr);gap:12px;align-items:start;padding:10px 0}
+.ev .d{font-family:"Dela Gothic One",sans-serif;font-size:17px;text-align:right;line-height:1.3}
+.ev .dot{width:22px;height:22px;border-radius:50%;background:var(--blue);margin-top:2px;position:relative}
+.ev .dot::after{content:"";position:absolute;left:10px;top:22px;width:2px;height:48px;background:var(--line)}
+.ev:last-child .dot::after{display:none}
+.ev.hot .dot{background:var(--pink)}.ev.gold .dot{background:var(--sun2);box-shadow:inset 0 0 0 4px var(--night)}
+.ev b{display:block}
+.ev span{font-size:14px;color:var(--sub)}
+
+/* group */
+.group{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px)}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0}
+.steps li{counter-increment:s;display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.steps li::before{content:counter(s);font-family:"Dela Gothic One",sans-serif;width:36px;height:36px;border-radius:12px;background:var(--pbg);color:var(--pfg);display:grid;place-items:center}
+
+/* manners */
+.mn{background:var(--blue2)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.two section{background:var(--card);border-radius:18px;padding:18px 20px;border:1.5px solid var(--line)}
+.two ul{margin:8px 0 0;padding-left:1.2em}
+.two li{margin:.35em 0}
+.ok h3{color:var(--primary-strong)}
+.ng h3{color:var(--hot)}
+
+/* 夜のステージ帯（プラム） */
+.night{background:var(--plum);color:#F7F3FF}
+.night h2{color:#fff}
+.night .lead,.night .case .sm{color:#CFC6E6}
+.night .case{border-bottom:1px dashed #6E86C8}
+.night .bar{background:rgba(255,255,255,.1)}
+.night .bar .t{color:#fff}
+.night .take{background:var(--plum2);border-color:var(--mauve)}
+/* フォント：LINE Seed JP に統一 */
+*,*::before,*::after{font-family:"LINE Seed JP",system-ui,sans-serif !important}
+h1,h2,h3,.meter b,.facts b,.ev .d,.rule i,.steps li::before,.hero p.slogan{font-weight:800}
+/* 線アイコン（ページ内に埋め込み、外部読み込みなし） */
+.ic{width:1.1em;height:1.1em;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.18em;margin-right:.35em}
+/* ヒーローの数字は3列（.hero .in の2列指定より優先） */
+.hero .facts{grid-template-columns:repeat(3,minmax(0,1fr))}
+.facts a{color:inherit;text-underline-offset:3px}
+@media(max-width:520px){.hero .facts{grid-template-columns:minmax(0,1fr)}}
+[hidden]{display:none !important}
+.hero{position:relative}
+@media(min-width:821px){.hero .tag{position:absolute;top:clamp(14px,2vw,24px);right:max(5vw,16px)}.hero h1{margin-top:0}}
+mark{color:inherit;background:linear-gradient(transparent 60%,light-dark(#FCF150,#6B5F00) 60%);padding:0 .05em}
+@media(max-width:700px){.ct td[data-l="X"]::before{content:"Xアカウント"}}
+.btn.f{background:var(--card);color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+.btn.f img{width:18px;height:18px;margin-right:.45em;border-radius:3px}
+/* 拍手OK回のお願い */
+.hero .tags{font-size:14px;color:var(--hero-sub);margin-top:-.2em}
+.hero .tags b{color:#1A66E8;margin-right:.7em}
+.req{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px)}
+.req h3{margin-top:4px}
+.req ul,.pri,.flow{padding-left:1.3em;margin:.5em 0 1.2em}
+.req li,.pri li,.flow li{margin:.45em 0}
+.pri a{color:var(--primary-strong);text-underline-offset:3px}
+@media(max-width:820px){.req{grid-template-columns:minmax(0,1fr)}}
+/* 要望の送り先 */
+#contact .ct-toho,#contact .ct-more{background:var(--blue2);border-radius:14px;padding:16px 18px;margin:16px 0}
+#contact .ct-toho p{margin:.3em 0 0}
+#contact small{display:block;font-size:13px;color:var(--sub);margin-top:2px}
+#contact a{color:var(--primary-strong);text-underline-offset:3px}
+.ct{margin:12px 0;border:1.5px solid var(--line);border-radius:14px;background:var(--card);overflow:hidden}
+.ct summary{cursor:pointer;padding:14px 18px;font-weight:800;font-size:17px;display:flex;justify-content:space-between;align-items:center}
+.ct summary span{font-size:13px;font-weight:700;color:var(--sub)}
+.ct table{width:100%;border-collapse:collapse;font-size:15px}
+.ct th,.ct td{padding:10px 14px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+.ct thead th{background:var(--blue2);font-size:13px;color:var(--sub)}
+.ct tbody th{width:30%;font-weight:700}
+.ct td:last-child{width:22%;white-space:nowrap}
+#ctx .ct td:last-child{width:auto;white-space:normal;font-size:14px;color:var(--sub)}#ctx .ct tbody th{width:24%}#ctx .ct td[data-l="X"]{white-space:nowrap}
+.ctf{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0}.ctf label{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:700;color:var(--sub)}.ctf select{min-height:44px;min-width:10em;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:inherit;font-size:16px;padding:6px 10px}
+.un{color:var(--sub);font-size:13px}#contact small.cc{display:inline;font-size:12px;color:var(--sub)}
+@media(max-width:700px){.ct thead{display:none}.ct tr,.ct th,.ct td{display:block;width:auto !important}.ct tbody th{border-top:1px solid var(--line);padding-bottom:2px}.ct td{border-top:0;padding-top:4px}.ct td::before{content:attr(data-l);display:block;font-size:12px;color:var(--sub)}}
+/* 英字ラベル：明るい地では黄色チップ＋墨色、暗い地では黄色文字 */
+h2[data-en]::before{content:attr(data-en);display:table;margin-bottom:12px;padding:5px 12px 5px 14px;font:900 12px/1.2 "Noto Sans JP",sans-serif;letter-spacing:.2em;color:#222;background:var(--accent);border-radius:3px}
+.night h2[data-en]::before{color:var(--accent);background:var(--plum2)}
+footer{background:var(--night);color:#d3ddf5}
+footer a{color:#fff}
+footer ul{padding-left:1.2em;margin:.4em 0}
+footer li{font-size:14px;margin:.2em 0}
+
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--accent);color:#222;padding:10px 18px;border-radius:99px;font-weight:700;opacity:0;pointer-events:none;transition:opacity .2s}
+.toast.on{opacity:1}
+@media(prefers-reduced-motion:reduce){.toast{transition:none}}
+
+@media(max-width:820px){
+ .hero .in,.status,.paper,.group,.two{grid-template-columns:minmax(0,1fr)}
+ .lv{grid-template-columns:minmax(0,1fr)}
+ .case{grid-template-columns:minmax(0,1fr);gap:8px}
+}
+@media(max-width:520px){
+ .facts{grid-template-columns:minmax(0,1fr)}
+ .facts div{padding:12px 0 0}
+ .ev{grid-template-columns:5.6em 22px minmax(0,1fr)}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+<symbol id="i-trend" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></symbol>
+<symbol id="i-send" viewBox="0 0 24 24"><path d="M10 14L21 3"/><path d="M21 3l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1L21 3"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 12l2 2 4-4"/></symbol>
+<symbol id="i-seat" viewBox="0 0 24 24"><path d="M5 11V7a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v4"/><path d="M3 11a2 2 0 0 1 4 0v3h10v-3a2 2 0 0 1 4 0v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M6 18v2M18 18v2"/></symbol>
+<symbol id="i-msg" viewBox="0 0 24 24"><path d="M8 9h8M8 13h6"/><path d="M18 4a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3h-5l-5 3v-3H6a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3z"/></symbol>
+<symbol id="i-pencil" viewBox="0 0 24 24"><path d="M4 20h4L18.5 9.5a2.83 2.83 0 0 0-4-4L4 16v4"/><path d="M13.5 6.5l4 4"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="7" r="4"/><path d="M3 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/><path d="M16 3.13a4 4 0 0 1 0 7.75M21 21v-2a4 4 0 0 0-3-3.85"/></symbol>
+<symbol id="i-cal" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M16 3v4M8 3v4M4 11h16"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M19.5 12.57L12 20l-7.5-7.43A5 5 0 1 1 12 6.01a5 5 0 1 1 7.5 6.57"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></symbol>
+<symbol id="i-ticket" viewBox="0 0 24 24"><path d="M15 5v2M15 11v2M15 17v2"/><path d="M5 5h14a2 2 0 0 1 2 2v3a2 2 0 0 0 0 4v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-3a2 2 0 0 0 0-4V7a2 2 0 0 1 2-2"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><circle cx="12" cy="11" r="3"/><path d="M17.66 16.66L13.41 20.9a2 2 0 0 1-2.83 0l-4.24-4.24a8 8 0 1 1 11.32 0z"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4l11.73 16H20L8.27 4z"/><path d="M4 20l6.77-6.77M13.23 10.77L20 4"/></symbol>
+</defs></svg>
+
+<header class="band hero">
+ <div class="in">
+  <div>
+   <span class="tag">いちファンが作った非公式ガイド</span>
+   <h1>年明けも、<br>スクリーンで<br><em>ワンダンス</em>を。</h1>
+   <p class="slogan">この熱を、もっと遠くまで。</p>
+   <p class="tags">ファンからの提案タグ（公式ではありません）<br><b>#ワンダンス広めよう</b><b>#ワンダンス応援上映希望</b></p>
+   <p>公開からここまで劇場がにぎわっているのは、出演者を応援するファンの熱量がとても大きいと思います。その熱を、映画好きやダンス好き、まだこの作品に出会っていない人にもつないでいけたら、上映はより長く続くかもしれません。今日からできることを、ここにまとめました。</p>
+   <div class="cta">
+    <a class="btn y" href="#reach">広げ方のヒントを見る</a>
+    <a class="btn w" href="https://movie.jorudan.co.jp/film/103111/schedule/">上映館を探す</a>
+   </div>
+  </div>
+  <div class="stage">
+   <svg id="hall" viewBox="0 0 600 430" role="img" aria-label="ダンスの軌跡が流れるスクリーンと、客席のイラスト">
+    <defs>
+     <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".5"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+     <linearGradient id="scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1430"/><stop offset="1" stop-color="#18337a"/></linearGradient>
+    </defs>
+    <rect x="60" y="14" width="480" height="196" rx="10" fill="#4685ef"/>
+    <rect x="72" y="24" width="456" height="176" rx="6" fill="url(#scr)"/>
+    <polygon points="300,24 170,200 430,200" fill="url(#beam)" opacity=".4"/>
+    
+    <g fill="none" stroke-linecap="round">
+     <path d="M84 168 C150 60 220 190 300 108 S440 40 520 120" stroke="#ffffff" stroke-width="10" opacity=".95"/>
+     <path d="M84 132 C170 196 230 52 310 140 S450 176 520 70" stroke="#6a79ff" stroke-width="7"/>
+     <path d="M90 92 C160 120 210 160 290 74 S430 140 516 160" stroke="#fcf14f" stroke-width="4" opacity=".9"/>
+    </g>
+    <g fill="#fff"><circle cx="300" cy="108" r="7"/><circle cx="310" cy="140" r="5" fill="#6a79ff"/><circle cx="420" cy="62" r="3" fill="#fcf14f"/><circle cx="180" cy="150" r="2.5" opacity=".7"/><circle cx="470" cy="150" r="2" opacity=".6"/></g>
+    <g id="seats"></g>
+   </svg>
+   
+  </div>
+ </div>
+ <div class="in facts">
+  <div><b>4.5点</b><span><a href="https://eiga.com/movie/106383/" target="_blank" rel="noopener">映画.com</a>のユーザー評価（274件、12/12時点）</span></div>
+  <div><b>★4.1</b><span><a href="https://filmarks.com/movies/129377" target="_blank" rel="noopener">Filmarks</a>の平均スコア（1,384件のレビュー、12/13時点）</span></div>
+  <div><b>2位</b><span><a href="https://filmarks.com/movies/129377" target="_blank" rel="noopener">Filmarks</a> 初日満足度ランキング（<a href="https://happinet-phantom.com/wandance/" target="_blank" rel="noopener">公式サイト</a>より）</span></div>
+  
+ </div>
+</header>
+
+<nav class="scroll" aria-label="ページ内リンク">
+ <a href="#now"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg>いまの状況</a><a href="#why"><svg class="ic" aria-hidden="true"><use href="#i-trend"/></svg>なぜ効くか</a><a href="#reach"><svg class="ic" aria-hidden="true"><use href="#i-send"/></svg>届け方</a><a href="#todo"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>やることリスト</a><a href="#relay"><svg class="ic" aria-hidden="true"><use href="#i-seat"/></svg>満席リレー</a><a href="#request"><svg class="ic" aria-hidden="true"><use href="#i-msg"/></svg>拍手OK回</a><a href="#contact"><svg class="ic" aria-hidden="true"><use href="#i-send"/></svg>送り先</a><a href="#posts"><svg class="ic" aria-hidden="true"><use href="#i-pencil"/></svg>投稿テンプレ</a><a href="#group"><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg>仲間と観る</a><a href="#cal"><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg>カレンダー</a><a href="#manner"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg>マナー</a>
+</nav>
+
+<section class="band" id="now">
+ <div class="in status">
+  <div>
+   <h2 data-en="NOW">評価は高い。でも上映は減り始めています</h2>
+   <p class="lead">11月27日の公開から、レビューの点数はずっと高いままです。それでも映画館の上映は、毎週の入りを見て続けるかどうかが決まります。</p>
+   <div class="alert">
+    <h3>新宿ピカデリーは12/17（木）で終わる見込み</h3>
+    <p>劇場のスケジュールに「LAST」の表示が出ています。ほかの劇場の上映は、下の「満席リレー」で紹介しています。</p>
+   </div>
+  </div>
+  <div>
+   <h3>劇場が「続けよう」と決める3つの材料</h3>
+   <div class="rule">
+    <div><i>1</i><p><strong>週ごとの入り</strong>劇場はだいたい週単位で番組を組み直します。1日1回の上映は、終わりが近いサインです。</p></div>
+    <div><i>2</i><p><strong>満席の回があるか</strong>回数が少なくても、毎回埋まる映画は残りやすくなります。</p></div>
+    <div><i>3</i><p><strong>話題になっているか</strong>感想の投稿やレビューの数は、配給や劇場が延長を考えるときの判断材料になります。</p></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band night" id="why">
+ <div class="in">
+  <h2 data-en="CASE STUDY">小さな満席が、全国に広がった前例</h2>
+  <p class="lead">ジワジワ長く上映された映画は、どれも「少ない劇場を毎回埋めた」ところから始まっています。</p>
+  <div class="case">
+   <div><h3>侍タイムスリッパー</h3><div class="sm">2024年8月公開</div></div>
+   <div><div class="bar"><div class="e" style="width:100%"></div><div class="s" style="width:9%">1館</div><div class="t" style="color:#fff">300館超</div></div>
+   <p>池袋シネマ・ロサの1館から。満席が続き、約1カ月で新宿ピカデリーなど全国の劇場へ。翌年、日本アカデミー賞の最優秀作品賞。</p></div>
+  </div>
+  <div class="case">
+   <div><h3>カメラを止めるな！</h3><div class="sm">2018年公開</div></div>
+   <div><div class="bar"><div class="e" style="width:100%"></div><div class="s" style="width:9%">2館</div><div class="t" style="color:#fff">300館超</div></div>
+   <p>都内2館から。「ネタバレしないで、とにかく観て」という口コミが広がりました。</p></div>
+  </div>
+  <div class="case">
+   <div><h3>雪子 a.k.a.</h3><div class="sm">2025年1月公開・草場尚也監督</div></div>
+   <div><div class="bar"><div class="e" style="width:13%"></div><div class="s" style="width:9%">1館</div><div class="t">38館</div></div>
+   <p>ワンダンスと同じ監督の前作。1館1日1回で始まり、SNSと口コミで約3カ月後に38館まで広がりました。</p></div>
+  </div>
+  <div class="take">ワンダンスは公開した時点で劇場が多く、これから減っていく途中です。目指すのは「全国に広がる」ことより、<b>小さくても毎回埋まる回を作って、次の劇場につなぐ</b>ことです。</div>
+ </div>
+</section>
+
+<section class="band" id="reach">
+ <div class="in">
+  <h2 data-en="REACH">この熱を、まだ観ていない人へ</h2>
+  <p class="lead">ここまで上映が続いているのは、<mark>出演者を応援するファンの熱量がとても大きいと思います</mark>。もう一段先へ進むには、その熱を、<mark>まだこの映画を知らない映画好きやダンス好きにもつないでいくことが大切</mark>になります。そのとき入口になりやすいのが、物語やダンスといった作品そのものの話です。</p>
+  <div class="aud">
+   <section><h3>映画好き</h3><p>監督は草場尚也さん。前作『雪子 a.k.a.』は1館から口コミで広がった作品です。映画.comの評価は4.5点。</p><q>『雪子 a.k.a.』の監督の新作</q></section>
+   <section><h3>ダンス好き・ダンサー</h3><p>本気の即興バトルを、大きなスクリーンと劇場の音で浴びる体験。配信では半分も伝わりません。</p><q>バトルは映画館の音で観てこそ</q></section>
+   <section><h3>学生・ダンス部</h3><p>大学のダンスサークルが舞台の青春映画。区分はGで、部活やスクールのみんなで観に行けます。</p><q>部活の帰りにみんなで</q></section>
+   <section><h3>原作やアニメで知った人</h3><p>原作漫画が実写になった映画です。原作の名場面が、本物のダンサーの体でどう動くかが見どころ。</p><q>あの場面が実写で動く</q></section>
+  </div>
+  <div class="vs">
+   <div class="a"><h3>まだ観ていない人に向けて書くなら</h3><ul>
+    <li>好きな場面や劇場での体験も一言入れると、出演者を知らない人にも伝わりやすくなります</li>
+    <li>映画好きやダンス好きの友だちを、劇場と日時を決めて誘う</li>
+    <li>映画好きやダンサーの感想を見つけたらリポストで広げる。初めて観た人の声は、次の初めての人に届きやすいです</li>
+   </ul></div>
+   <div class="b"><h3>推しへの気持ちは、そのままで</h3><ul>
+    <li>推しの魅力を語る投稿は、この映画をここまで支えてきた大事な力だと思います</li>
+   </ul></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="todo">
+ <div class="in">
+  <h2 data-en="TO DO">今日からのやることリスト</h2>
+  <p class="lead">できたものにチェックを入れてください。チェックはこのブラウザだけに保存されます。</p>
+  <div class="lv" id="lv"></div>
+  <div class="row" style="margin-top:14px"><button class="btn k" id="reset" type="button">チェックを全部外す</button></div>
+ </div>
+</section>
+
+<section class="band cases" id="relay">
+ <div class="in">
+  <h2 data-en="RELAY">満席リレー：この劇場のこの回を埋める</h2>
+  <p class="lead">劇場を1つ、回を1つ決めて、みんなでそこに集まります。空席の多い回をたくさん作るより、満席の回を1つ作るほうが、劇場には強く伝わります。</p>
+  <div class="th" id="th"></div>
+  <p class="note" style="margin-top:14px">上映時間は毎週変わります。行く前に必ず劇場のサイトで確かめてください。上の情報は2026年12月12〜13日に確認したものです。</p>
+ </div>
+</section>
+
+<section class="band" id="request">
+ <div class="in">
+  <h2 data-en="REQUEST">拍手・声出しOK回を、劇場にお願いする</h2>
+  <p class="lead">応援上映の実現を目指すなら、いちばん届くのは各劇場と配給のお問い合わせフォームです。Xは「行きたい人がこれだけいる」を見せるために使い、劇場アカウントへのメンションは控えめにします。</p>
+  <div class="req">
+   <div>
+    <h3>フォームをおすすめする理由</h3>
+    <ul>
+     <li>応援上映は、通常の上映とは違うルールで開かれます。劇場ごとの追加ルールや、静かに観たい人との分け方、スタッフの声がけや中止の判断まで決めたうえで行われています。スタンディング応援上映の例では、本社の番組編成と劇場支配人の承諾、両隣のスクリーンに音が響かないことが条件として語られています。SNSの盛り上がりだけで決まるものではないと思います。</li>
+     <li>劇場のXは館ごとに運用されているものもありますが、担当の方に届くかどうかは分かりません。お問い合わせフォームは意見を受け付ける公式の窓口で、<a href="https://help.tohotheater.jp/helpdesk?category_id=2&amp;site_domain=default" target="_blank" rel="noopener">TOHOシネマズのフォーム</a>には劇場名を書く欄もあります。希望を記録として残すなら、フォームや劇場宛てのメールがいちばん確かだと思います。</li>
+     <li>同じ文面の大量送信やメンションの連打は、圧力やスパムに見えて、作品とファンの印象を下げてしまいます。</li>
+    </ul>
+    <p class="note">参考：<a href="https://www.soundhouse.co.jp/contents/feature/index?post=690" target="_blank" rel="noopener">スタンディング応援上映の実施条件</a>／<a href="https://uruwashi.toho-movie.jp/news/20261129001.html" target="_blank" rel="noopener">応援上映のルールの例（東宝）</a>／<a href="https://news.aniplex.co.jp/detail.html?id=71768" target="_blank" rel="noopener">応援上映のルールの例（アニプレックス）</a>／<a href="https://www.uplink.co.jp/info/map/" target="_blank" rel="noopener">アップリンク吉祥寺のお問い合わせ先</a>。どの応援上映にも配給の許可が必要か、フォームが必ず編成担当に届くかまでは確かめられていません。</p>
+    <h3>進め方</h3>
+    <ol class="flow">
+     <li>満席の回を作り、日付と時刻を事実として記録する</li>
+     <li>#ワンダンス応援上映希望 で「行きたい」を見えるようにする</li>
+     <li>自分が通う劇場へ、フォームで1回だけ送る</li>
+     <li>まずは1回だけの試し開催を提案する</li>
+     <li>決まったら満席にして、次の開催につなげる</li>
+    </ol>
+   </div>
+   <div>
+    <h3>お願いする形：拍手・声出しOK回</h3>
+    <p>「応援上映」という言葉からペンライトを思い浮かべる人もいるので、映画好きやダンス関係者にも伝わるよう、中身を具体的に書きます。</p>
+    <p><b>OKにしたいこと</b>：ダンスバトルや決めの場面での拍手、リズムに合わせた手拍子、短い歓声</p>
+    <p><b>しないこと</b>：上映中ずっとの私語、歌うこと、立って踊ること、撮影。座ったまま観ます</p>
+    <p><b>ペンライトやうちわ</b>：劇場と配給の判断にまかせ、条件にはしません</p>
+    <p><b>試し方</b>：通常の上映とは別の回として、小さめのスクリーンで、週末の夕方か平日の夜に1回だけ。静かに観たい人の回とは分けます</p>
+   </div>
+  </div>
+  <h3 style="margin-top:24px">満席の報告（12/12以降、通常上映の回）</h3>
+  <p class="note">12/13 14:20〜14:28にXで12/12以降の満席報告を探し、上映回まで確認できたのは次の3件でした。いずれも通常の上映回です。舞台挨拶などイベント回の満席は、通常回の需要とは分けて考えています。</p>
+  <ul class="pri">
+   <li><b>アップリンク吉祥寺</b>：12/12 16:10の回が満席。劇場の公式アカウントが「満席」「劇場での販売も終了」と投稿（<a href="https://x.com/uplink_joji/status/2131640549644128315">投稿</a>）</li>
+   <li><b>TOHOシネマズ渋谷</b>：12/12 16:45の回が完売（<a href="https://x.com/rietnk7/status/2131658280699351498">投稿</a>）</li>
+   <li><b>TOHOシネマズ梅田</b>：12/12 18:45の回が完売・満員。別々の2人の投稿と、チケットや掲示板の写真で確認（<a href="https://x.com/maharu_rvs/status/2131756778232971562">投稿1</a>、<a href="https://x.com/julla714_RANNER/status/2131976808799358997">投稿2</a>）</li>
+  </ul>
+  <h3 style="margin-top:20px">相談先の優先順位</h3>
+  <ol class="pri">
+   <li><b>アップリンク吉祥寺</b>：12/12の通常回が劇場の公式発表で満席、12/16のティーチイン回も実質満席。ミニシアターでイベント編成の実績があり、監督の登壇とも相性がよい。最優先の候補です</li>
+   <li><b>TOHOシネマズ梅田</b>：12/12 18:45の回が完売・満員で、証拠がいちばん厚い劇場です。ただしチェーンの本部が判断することが多く、この劇場のフォームだけでは決まらないかもしれません</li>
+   <li><b>TOHOシネマズ渋谷</b>：12/12 16:45の回が完売。都心で観たい人が集まっている場所として考えます</li>
+   <li><b>立川シネマシティ</b>：12/15に監督と脚本家のトーク回。満席の証拠は未確認ですが、イベント上映に積極的な劇場なので、拍手OK回の相談先に向いています</li>
+   <li><b>ローソン・ユナイテッドシネマ STYLE-S みなとみらい</b>：12/12の公開御礼イベントの会場で、通常回も比較的健闘しています。シネコンでの試し開催の候補です</li>
+  </ol>
+  <div class="paper" style="margin-top:20px">
+   <div>
+    <label for="ftxt" class="note">フォームに送る文の下書き（自分の言葉に直してから送ってください）</label>
+    <textarea id="ftxt" style="min-height:420px">件名：映画『ワンダンス』拍手・声出しOK回の開催希望
+
+（劇場名）ご担当者さま
+
+一人の観客として、ご相談させてください。公式や関係者ではありません。
+（○月○日○時）の回で『ワンダンス』を観ました。今回で（○）回目で、また観に行くつもりです。（満席やほぼ満席だった回があれば、日付と時刻だけを事実として）
+
+もし可能でしたら、通常の上映とは別に、座ったまま・撮影なしで、ダンスの場面で拍手や短い歓声を出せる回を、1回だけ試していただけないでしょうか。
+（週末の夕方／平日の夜）だと、（友人やダンス仲間○人）と一緒に伺えます。
+
+開催が難しい場合でも、上映を続けていただくか、もう一度上映していただく際の参考にしていただけたらうれしいです。
+お返事はお気づかいなく。ご検討いただけたら幸いです。</textarea>
+    <div class="row"><button class="btn b" id="fcopy" type="button"><svg class="ic" aria-hidden="true"><use href="#i-copy"/></svg>コピーする</button><a class="btn y" href="#contact"><svg class="ic" aria-hidden="true"><use href="#i-send"/></svg>送り先を探す</a></div>
+   </div>
+   <div class="tips">
+    <h3>送るときの約束</h3>
+    <ul>
+     <li>自分が実際に通う劇場へ、1人1回だけ</li>
+     <li>この下書きをそのまま大勢で送らない。必ず自分の言葉に直す</li>
+     <li>満席でなかった回を満席と書かない</li>
+     <li>配給のハピネットファントム・スタジオの一般向け窓口は、まだ確認できていません。報道関係者向けの連絡先には送らない</li>
+     <li>送ったら #ワンダンス応援上映希望 で「送った」と投稿すると、どこに観たい人がいるかが見えます</li>
+    </ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="contact">
+ <div class="in">
+  <h2 data-en="CONTACT">じゃあ、要望を送ろう</h2>
+  <p class="lead">実際に通う劇場を1つ選んで、自分の言葉で1回だけ送ります。本命はフォームやメール。Xは「行きたい人がいる」を見せたり、劇場の情報を確かめたりするために使います。</p>
+  <div id="ctx"><p class="note">劇場リストを読み込んでいます…</p></div>
+  <div hidden>
+  <h3 style="margin-top:20px">上映中の劇場</h3>
+  <p class="note"><a href="https://movie.jorudan.co.jp/film/103111/schedule/" target="_blank" rel="noopener">ジョルダンの上映館一覧</a>（12月11日時点）で分けています。上映は毎週変わるので、送る前に確かめてください。</p>
+  <div class="ct-toho">
+   <h3>TOHOシネマズ（渋谷・新宿・日比谷・海老名・小田原・梅田など）</h3>
+   <p>どの劇場も共通の<a href="https://help.tohotheater.jp/helpdesk?category_id=2&amp;site_domain=default" target="_blank" rel="noopener">ご意見・お問い合わせフォーム</a>から送り、フォームの中で劇場名を選びます。<small>公式Xアカウント：<a href="https://x.com/tohocinemas_m" target="_blank" rel="noopener">@tohocinemas_m</a></small></p>
+  </div>
+  <div class="ct">
+   <table><thead><tr><th>劇場</th><th>送り先</th><th>Xアカウント</th></tr></thead><tbody>
+    <tr><th scope="row">アップリンク吉祥寺</th><td data-l="送り先"><a href="mailto:joji@uplink.co.jp">joji@uplink.co.jp</a>（上映・イベントの問い合わせ）<small><a href="https://www.uplink.co.jp/info/map/" target="_blank" rel="noopener">連絡先</a></small></td><td data-l="X"><a href="https://x.com/uplink_joji" target="_blank" rel="noopener">@uplink_joji</a></td></tr>
+    <tr><th scope="row">立川シネマシティ</th><td data-l="送り先"><a href="https://cinemacity.co.jp/bmenu/contact.html" target="_blank" rel="noopener">お問い合わせ</a></td><td data-l="X"><a href="https://x.com/cinemacity_jp" target="_blank" rel="noopener">@cinemacity_jp</a><small>（半公式）</small></td></tr>
+    <tr><th scope="row">ローソン・ユナイテッドシネマ STYLE-S みなとみらい</th><td data-l="送り先"><a href="https://www.unitedcinemas.jp/minatomirai/inquiry2.php" target="_blank" rel="noopener">劇場お問い合わせフォーム</a></td><td data-l="X"><a href="https://x.com/UNITED_CINEMAS" target="_blank" rel="noopener">@UNITED_CINEMAS</a></td></tr>
+    <tr><th scope="row">新宿ピカデリー</th><td data-l="送り先"><a href="https://inquiry.smt-cinema.com/form/smt01.html" target="_blank" rel="noopener">お問い合わせフォーム</a>（劇場名を選ぶ）</td><td data-l="X"><a href="https://x.com/shinpicca" target="_blank" rel="noopener">@shinpicca</a></td></tr>
+    <tr><th scope="row">T・ジョイ PRINCE品川</th><td data-l="送り先"><a href="https://help.tjoy.jp/?site_domain=default" target="_blank" rel="noopener">T・ジョイ お問い合わせ</a></td><td data-l="X"><a href="https://x.com/TPShinagawa" target="_blank" rel="noopener">@TPShinagawa</a></td></tr>
+    <tr><th scope="row">グランドシネマサンシャイン池袋</th><td data-l="送り先"><a href="https://www.cinemasunshine.co.jp/pages/contact-list/" target="_blank" rel="noopener">劇場お問い合わせ先一覧</a><small>フォームは未確認</small></td><td data-l="X"><a href="https://x.com/cs_ikebukuro" target="_blank" rel="noopener">@cs_ikebukuro</a></td></tr>
+    <tr><th scope="row">イオンシネマみなとみらい</th><td data-l="送り先"><a href="https://cinema.aeoncinema.com/wmtoiawase/app?JobID=pc.toiawase.agreement" target="_blank" rel="noopener">ご意見・ご要望フォーム</a>（チェーン共通）</td><td data-l="X"><a href="https://x.com/ac_minatomirai" target="_blank" rel="noopener">@ac_minatomirai</a></td></tr>
+    <tr><th scope="row">横浜ブルク13</th><td data-l="送り先"><a href="https://help.tjoy.jp/?site_domain=default" target="_blank" rel="noopener">T・ジョイ お問い合わせ</a></td><td data-l="X"><small><a href="https://tjoy.jp/yokohama_burg13" target="_blank" rel="noopener">劇場サイト</a>内のリンクから</small></td></tr>
+    <tr><th scope="row">109シネマズ湘南</th><td data-l="送り先"><a href="https://109cinemas.net/contact/" target="_blank" rel="noopener">お問い合わせフォーム</a>（劇場を選ぶ）</td><td data-l="X"><a href="https://x.com/109Shonan" target="_blank" rel="noopener">@109Shonan</a></td></tr>
+   </tbody></table></div>
+  <h3 style="margin-top:24px">まだ上映していない劇場</h3>
+  <p class="note">「ここでも上映してほしい」という声を届ける先です。拍手OK回より前に、まず上映そのものをお願いする内容で送ります。</p>
+  <details class="ct"><summary>神奈川<span>3館</span></summary>
+   <table><thead><tr><th>劇場</th><th>送り先</th><th>Xアカウント</th></tr></thead><tbody>
+    <tr><th scope="row">あつぎのえいがかんkiki</th><td data-l="送り先"><a href="https://atsuginoeigakan-kiki.com/contact/" target="_blank" rel="noopener">お問い合わせ</a><small>Webやメールでの上映リクエストには個別に対応できないとの案内があります。館内の要望シートに来場時に書くのが確実です</small></td><td data-l="X"><a href="https://x.com/atsuginoeigakan" target="_blank" rel="noopener">@atsuginoeigakan</a></td></tr>
+    <tr><th scope="row">kino cinéma横浜みなとみらい</th><td data-l="送り先"><a href="mailto:kinocinema-yokohama@kinocinema.jp">kinocinema-yokohama@kinocinema.jp</a><small><a href="https://kinocinema.jp/minatomirai/access/" target="_blank" rel="noopener">アクセス・連絡先</a></small></td><td data-l="X"><a href="https://x.com/kinocinma1" target="_blank" rel="noopener">@kinocinma1</a></td></tr>
+    <tr><th scope="row">T・ジョイ横浜</th><td data-l="送り先"><a href="https://help.tjoy.jp/?site_domain=default" target="_blank" rel="noopener">T・ジョイ お問い合わせ</a></td><td data-l="X"><a href="https://x.com/TjoyYokohama" target="_blank" rel="noopener">@TjoyYokohama</a></td></tr>
+   </tbody></table></details>
+  <details class="ct"><summary>東京・シネコン<span>3館</span></summary>
+   <table><thead><tr><th>劇場</th><th>送り先</th><th>Xアカウント</th></tr></thead><tbody>
+    <tr><th scope="row">新宿バルト9</th><td data-l="送り先"><a href="https://help.tjoy.jp/?site_domain=default" target="_blank" rel="noopener">T・ジョイ お問い合わせ</a></td><td data-l="X"><a href="https://x.com/wald_9" target="_blank" rel="noopener">@wald_9</a></td></tr>
+    <tr><th scope="row">渋谷HUMAXシネマ</th><td data-l="送り先"><a href="https://humax-cinema.co.jp/contact/" target="_blank" rel="noopener">お問い合わせフォーム</a></td><td data-l="X"><a href="https://x.com/HUMAX_SHIBUYA" target="_blank" rel="noopener">@HUMAX_SHIBUYA</a></td></tr>
+    <tr><th scope="row">池袋HUMAXシネマズ</th><td data-l="送り先"><a href="https://humax-cinema.co.jp/contact/" target="_blank" rel="noopener">お問い合わせフォーム</a></td><td data-l="X"><a href="https://x.com/HUMAX_IKEBUKURO" target="_blank" rel="noopener">@HUMAX_IKEBUKURO</a></td></tr>
+   </tbody></table></details>
+  <details class="ct"><summary>東京・ミニシアター<span>11館</span></summary>
+   <table><thead><tr><th>劇場</th><th>送り先</th><th>Xアカウント</th></tr></thead><tbody>
+    <tr><th scope="row">テアトル新宿</th><td data-l="送り先"><a href="https://ttcg.jp/theatre_shinjuku/access/" target="_blank" rel="noopener">アクセス・連絡先</a></td><td data-l="X"><a href="https://x.com/theatreshinjuku" target="_blank" rel="noopener">@theatreshinjuku</a></td></tr>
+    <tr><th scope="row">ヒューマントラストシネマ渋谷</th><td data-l="送り先"><a href="mailto:ht_shibuya@ttcg.jp">ht_shibuya@ttcg.jp</a></td><td data-l="X"><a href="https://x.com/htc_shibuya" target="_blank" rel="noopener">@htc_shibuya</a></td></tr>
+    <tr><th scope="row">ヒューマントラストシネマ有楽町</th><td data-l="送り先"><a href="mailto:ht_yurakucyo@ttcg.jp">ht_yurakucyo@ttcg.jp</a></td><td data-l="X"><a href="https://x.com/htc_yurakucho" target="_blank" rel="noopener">@htc_yurakucho</a></td></tr>
+    <tr><th scope="row">角川シネマ有楽町</th><td data-l="送り先"><a href="https://www.kadokawa-cinema.jp/theaters/yurakucho/access/" target="_blank" rel="noopener">アクセス・連絡先</a><small>フォームは未確認</small></td><td data-l="X"><a href="https://x.com/Ykadokawacinema" target="_blank" rel="noopener">@Ykadokawacinema</a></td></tr>
+    <tr><th scope="row">SPACE PART 3 by PARCO（旧シネクイント）</th><td data-l="送り先">フォーム・メールは未確認<small>2026年9月1日にシネクイントから名前が変わりました</small></td><td data-l="X"><a href="https://x.com/cinequinto" target="_blank" rel="noopener">@cinequinto</a></td></tr>
+    <tr><th scope="row">ホワイトシネクイント</th><td data-l="送り先">フォーム・メールは未確認</td><td data-l="X"><a href="https://x.com/whitecinequinto" target="_blank" rel="noopener">@whitecinequinto</a></td></tr>
+    <tr><th scope="row">kino cinéma新宿</th><td data-l="送り先"><a href="mailto:kinocinema-shinjuku@kinocinema.jp">kinocinema-shinjuku@kinocinema.jp</a><small>Xでは個別に対応できないとの案内があります</small></td><td data-l="X"><a href="https://x.com/kinocinema05" target="_blank" rel="noopener">@kinocinema05</a></td></tr>
+    <tr><th scope="row">恵比寿ガーデンシネマ</th><td data-l="送り先"><a href="https://www.unitedcinemas.jp/ygc/inquiry2.php" target="_blank" rel="noopener">お問い合わせフォーム</a><small>Xでの問い合わせはできないとの案内があります</small></td><td data-l="X"><a href="https://x.com/ygc_minitheater" target="_blank" rel="noopener">@ygc_minitheater</a></td></tr>
+    <tr><th scope="row">新宿武蔵野館</th><td data-l="送り先"><a href="mailto:info9635@musashino-k.co.jp">info9635@musashino-k.co.jp</a><small>2026年9月のビル火災の影響で臨時休館中（再開時期は未定）</small></td><td data-l="X"><a href="https://x.com/musashinokan123" target="_blank" rel="noopener">@musashinokan123</a></td></tr>
+    <tr><th scope="row">Stranger</th><td data-l="送り先"><a href="mailto:info@stranger.jp">info@stranger.jp</a></td><td data-l="X"><a href="https://x.com/strangelove2022" target="_blank" rel="noopener">@strangelove2022</a></td></tr>
+    <tr><th scope="row">ユーロスペース</th><td data-l="送り先"><a href="mailto:member@eurospace.co.jp">member@eurospace.co.jp</a></td><td data-l="X"><a href="https://x.com/eurospace_d" target="_blank" rel="noopener">@eurospace_d</a></td></tr>
+   </tbody></table></details>
+  </div>
+  <div class="ct-more">
+   <h3>配給・チェーンの窓口</h3>
+   <ul>
+    <li>映画『ワンダンス』<a href="https://happinet-phantom.com/wandance/" target="_blank" rel="noopener">公式サイト</a>／公式X <a href="https://x.com/wandance_movie" target="_blank" rel="noopener">@wandance_movie</a></li>
+    <li>配給のハピネットファントム・スタジオの、一般向けの問い合わせ窓口はまだ確認できていません。報道関係者向けの連絡先には送らないでください</li>
+    <li>松竹マルチプレックスシアターズ（MOVIXなど）：<a href="https://inquiry.smt-cinema.com/form/smt01.html" target="_blank" rel="noopener">お問い合わせフォーム</a></li>
+    <li>チェーンの公式Xアカウント：109シネマズ <a href="https://x.com/109CINEMAS_O" target="_blank" rel="noopener">@109CINEMAS_O</a>、イオンシネマ <a href="https://x.com/AEON_CINEMA" target="_blank" rel="noopener">@AEON_CINEMA</a>、ヒューマックスシネマ <a href="https://x.com/HUMAX_CINEMA" target="_blank" rel="noopener">@HUMAX_CINEMA</a></li>
+   </ul>
+  </div>
+  <p class="note">2026年12月13日に確認した情報です。窓口は変わることがあるので、送る前に劇場のサイトで確かめてください。電話での要望は劇場の負担になるので、フォームやメールを使います。</p>
+ </div>
+</section>
+
+<section class="band tpl" id="posts">
+ <div class="in">
+  <h2 data-en="TEMPLATES">そのまま使える投稿テンプレ</h2>
+  <p class="lead">文章は自由に書き換えてOK。（　）の中だけ自分の言葉に変えて、コピーするかXで投稿してください。</p>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div class="paper">
+   <div>
+    <label for="txt" class="note" id="tlabel">投稿文サンプル</label>
+    <textarea id="txt"></textarea>
+    <div class="row">
+     <button class="btn b" id="copy" type="button"><svg class="ic" aria-hidden="true"><use href="#i-copy"/></svg>コピー</button>
+     <a class="btn y" id="post" href="https://x.com/intent/tweet" aria-label="Xに投稿する"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>投稿する</a>
+     <span class="cnt" id="cnt"></span>
+    </div>
+    <div class="row">
+     <a class="btn f" id="rvfm" href="https://filmarks.com/movies/129377" target="_blank" rel="noopener"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAh1BMVEUAAAD/4QD/4gD/4wD/5wD/5QD/6wBaUAD/8ADIsQDWvQD/6ADv0gD/7QCejADexACMfAA8NgC9pwDozQA5MwDYvwCFdgCUggB2aAA2LwAyLAAJCAAPDQApJQAXFQB9bwBPRwBdUgD32gC1oABnWwCkkQAjHQDMtABFPQCqlwAiHwB7bQAUEgABQhBpAAABaklEQVQ4jb2S23aCMBBFM0kGE4gJEgxgwUtAq7b//31FQNDSy1p96HmDs5k5MwMh/y79o1uRBWhSbr/yyh0hW6sXKlsYR8h+MSOEP0jOQdsAeSrFbgYoEXsKlDMAXhtsZkAchwi9qMr06pN9DI1HoKwnGNh18owkEWvrg6F0QLhNH/1C8/Yt352OyBhrswKu95OthXA3IChtFSqldMYBX0OhRiKs5S0gdxXZpEWxtQyYdf5hF0nUdeYiVUEUBbes6KvJr4dotAN4/4DraQ7Vb4D6nBTpxg005COwssOOVCWNsV09upx84pzqV7QsbDtnXy3Tp7ufBz7rGqPdDCRgmAh5B86x7ACqdnJI2AIX3bxMTS6dQfF+L0BzfbpF7SNOYRRyXJ+fgOLgMhgJmrj8XJJnGe/Y/XtZw/yXY+JoEDlwpIHzQT4DwoY0gcniOAFJymQGdBO9vedLSZrbDT4nGCWv3zmD0l/8P+gDJxoTjzpr87cAAAAASUVORK5CYII=" alt="">Filmarksに投稿</a>
+     <a class="btn f" id="rvec" href="https://eiga.com/movie/106383/review/" target="_blank" rel="noopener"><img src="data:image/png;base64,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" alt="">映画.comに投稿</a>
+    </div>
+    <p class="note" id="rvnote">Filmarksと映画.comは作品ページが開きます。先に文をコピーしておくと、レビュー欄にそのまま貼れます。</p>
+   </div>
+   <div class="tips" id="tips"></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="group">
+ <div class="in group">
+  <div>
+   <h2 data-en="WITH FRIENDS">ダンス仲間と、誘い合って観に行く</h2>
+   <p class="lead">ワンダンスは、大学のダンスサークルが舞台の青春映画です。区分はG（だれでも観られる）なので、レッスン仲間や同じチームの友だちと一緒に観に行きやすい作品です。</p>
+   <ol class="steps">
+    <li><div><b>行く劇場と回を決めてから誘う</b><br>「今度観に行かない？」より「土曜の○時、○○で観ない？」のほうが、返事をもらいやすくなります。</div></li>
+    <li><div><b>身近な仲間に声をかける</b><br>レッスンやチームの友だち、昔一緒に踊っていた人など。グループLINEで一声かけるくらいで十分です。</div></li>
+    <li><div><b>観たあとに話す</b><br>「言葉で言えないことを、どう体で表す？」は、ダンスをする人ならみんな話せるテーマです。感想を投稿するなら #映画ワンダンス感想 #ワンダンス で。</div></li>
+   </ol>
+  </div>
+  <div>
+   <h3 style="margin-bottom:8px">ダンス仲間に送る文（グループLINE・DM用）</h3>
+   <textarea id="gtxt" aria-label="ダンス仲間に送る文" style="width:100%;min-height:260px;border:1.5px solid var(--line);border-radius:14px;padding:14px;font:15px/1.75 'Noto Sans JP',sans-serif;background:var(--card);color:var(--ink)">みんなおつかれ！
+今やってる映画『ワンダンス』、一緒に観に行かない？
+
+吃音のある大学生が、ダンスとその仲間達に出会って、自分の殻を破っていく話。即興のダンスバトルが本当にすごくて、踊ってる人ほど刺さると思う。
+
+（○月○日 ○時〜）（劇場名）の回に行こうと思ってるので、来られる人は教えてね。
+上映が少しずつ減ってきてるから、観られるうちにみんなで行けたらうれしい。</textarea>
+   <div class="row"><button class="btn b" id="gcopy" type="button"><svg class="ic" aria-hidden="true"><use href="#i-copy"/></svg>コピーする</button></div>
+   <p class="note">無理に誘わず、気軽な声かけで。チケットはそれぞれで買うと、あとでもめにくいです。</p>
+  </div>
+ </div>
+</section>
+
+<section class="band cases" id="cal">
+ <div class="in">
+  <h2 data-en="SCHEDULE">これからの節目カレンダー</h2>
+  <p class="lead">話題が戻ってくる日に合わせて、もう一度「観よう」と声をかけます。</p>
+  <div class="cal" id="calx"></div>
+  <p class="note" style="margin-top:16px">うまくいっているかの目安：#ワンダンス応援上映希望 の投稿数と、劇場名が書かれた投稿の割合。フォームを送ったという投稿の数。劇場や配給からの返事。開催されなくても、上映を続けるかどうかの判断材料として残ります。</p>
+ </div>
+</section>
+
+<section class="band mn" id="manner">
+ <div class="in">
+  <h2 data-en="MANNERS">守りたいこと</h2>
+  <div class="two">
+   <section class="ok"><h3>🙆‍♀️ やりたいこと</h3><ul>
+    <li>自分で観た感想を、自分の言葉で書く</li>
+    <li>劇場名と日時をはっきり書いて誘う</li>
+    <li>結末やバトルの勝ち負けは書かない</li>
+    <li>劇場や配給への要望は、フォームで1人1回、自分の言葉で</li>
+    <li>初めての人向けの投稿には、作品の話も一言</li>
+    <li>パンフレットやグッズは劇場で買う</li>
+   </ul></section>
+   <section class="ng"><h3>🙅‍♂️ やりたくないこと</h3><ul>
+    <li>興行収入や順位を決めつけて書く</li>
+    <li>ほかの映画やほかのファンを下げる</li>
+    <li>公式のふりをする、お金をもらったのに隠して投稿する</li>
+    <li>同じ文面のフォームを大勢で送る。メンションの連打、DMでの交渉、電話</li>
+    <li>許可された回以外で、拍手や声出しを始める</li>
+    <li>開催が決まったように見える告知をする。満席でない回を満席と書く</li>
+    <li>席を買って行かない、特典を転売する</li>
+    <li>吃音のある人の気持ちを勝手に代弁する</li>
+   </ul></section>
+  </div>
+ </div>
+</section>
+
+<footer class="band">
+ <div class="in">
+  <p><b>このページについて</b><br>映画『ワンダンス』を好きなファンが作った非公式の応援ガイドです。配給会社・製作委員会・劇場とは関係ありません。情報は2026年12月13日時点で確認したもので、上映時間や劇場は変わります。最新の情報は公式サイトと各劇場のサイトで確認してください。</p>
+  <p><b>出典</b></p>
+  <ul>
+   <li><a href="https://happinet-phantom.com/wandance/">映画『ワンダンス』公式サイト</a>（特典第2弾、Filmarks初日満足度2位）／ 公式X <a href="https://x.com/wandance_movie">@wandance_movie</a></li>
+   <li><a href="https://eiga.com/movie/106383/">映画.com 作品ページ</a>（公開日、上映時間、区分、ユーザー評価）</li>
+   <li><a href="https://movie.jorudan.co.jp/film/103111/schedule/">ジョルダン 上映館一覧</a>／<a href="https://movie.jorudan.co.jp/theater/1002039/schedule/">アップリンク吉祥寺の上映時間</a></li>
+   <li><a href="https://eigajoho.com/archives/286513">映画情報どっとこむ：『雪子 a.k.a.』劇場追加</a></li>
+   <li><a href="https://news.dellows.jp/1624745/">舞台「ワンダンス on STAGE」日程</a></li>
+   <li><a href="https://www.cinematoday.jp/page/A0007053">シネマトゥデイ：シネマ・ロサの記事</a></li>
+  </ul>
+ </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+{
+const K='wandance-todo-v1';
+const ic=n=>`<svg class="ic" aria-hidden="true"><use href="#i-${n}"/></svg>`;
+const todo=[
+ {h:'1分でできる',i:'clock',s:'今すぐ',items:[
+  ['r1','ネタバレなしの感想を投稿する','#映画ワンダンス感想 #ワンダンス をつけて。テンプレは下にあります'],
+  ['r2','映画.comかFilmarksにレビューを書く','点数と一言だけでも、探している人の背中を押します。<a href="https://eiga.com/movie/106383/" target="_blank" rel="noopener">映画.com</a>・<a href="https://filmarks.com/movies/129377" target="_blank" rel="noopener">Filmarks</a>の作品ページ'],
+  ['r3','ファン以外の人の感想を広げる','映画好きやダンサーの感想を見つけたらリポスト。いちばん効く宣伝です']]},
+ {h:'今週やる',i:'ticket',s:'劇場へ',items:[
+  ['w1','満席リレーの回を1つ決めて行く','劇場と回をみんなで1つにしぼるのがコツ'],
+  ['w2','2回目を観に行く','12/11から入場者特典の第2弾が始まっています'],
+  ['w3','ファンではない友だちを1人誘う','映画好きやダンス好きの友だちに。「一緒に行こう」は投稿より強い誘いです'],
+  ['w4','パンフレットやグッズを劇場で買う','劇場の売り上げになり、続ける理由になります']]},
+ {h:'仲間とやる',i:'users',s:'広げる',items:[
+  ['g1','ダンス仲間を誘って観に行く','グループLINEで使える文は下にあります'],
+  ['g2','通う劇場にフォームで希望を送る','1人1回、自分の言葉で。下書きは「拍手OK回」、送り先は「送り先」の節にあります'],
+  ['g3','ダンスの動画で応援する','踊ってみた動画に #映画ワンダンス を添えて']]}
+];
+let done={};
+try{done=JSON.parse(localStorage.getItem(K)||'{}')||{}}catch(e){done={}}
+const total=todo.reduce((n,g)=>n+g.items.length,0);
+const lv=document.getElementById('lv');
+lv.innerHTML=todo.map(g=>`<section><h3><span>${ic(g.i)}${g.h}</span><small>${g.s}</small></h3><ul>${g.items.map(([id,t,d])=>`<li><label for="${id}"><input type="checkbox" id="${id}" ${done[id]?'checked':''}><div><b>${t}</b><span>${d}</span></div></label></li>`).join('')}</ul></section>`).join('');
+
+/* seats */
+const rows=[{y:236,n:14,w:30},{y:270,n:15,w:31},{y:306,n:16,w:32},{y:344,n:17,w:33},{y:384,n:18,w:34}];
+const seats=[];
+let svgs='';
+rows.forEach((r,ri)=>{const span=r.n*r.w;const x0=300-span/2;for(let i=0;i<r.n;i++){const x=x0+i*r.w+3;const sw=r.w-6;const h=18+ri*2;seats.push(seats.length);svgs+=`<g class="seat" data-i="${seats.length-1}"><rect x="${x}" y="${r.y}" width="${sw}" height="${h}" rx="6"/><rect x="${x+2}" y="${r.y+h-6}" width="${sw-4}" height="6" rx="3" opacity=".35"/></g>`}});
+document.getElementById('seats').innerHTML=svgs;
+const order=seats.map(i=>({i,k:Math.sin(i*12.9898)*43758.5453%1})).sort((a,b)=>Math.abs(a.k)-Math.abs(b.k)).map(o=>o.i);
+const seatEls=[...document.querySelectorAll('#seats .seat')];
+function paint(){
+ const fill=Math.round(seatEls.length*0.65);
+ const on=new Set(order.slice(0,fill));
+ seatEls.forEach((g,i)=>{g.setAttribute('fill',on.has(i)?'#fcf14f':'#2f68d6')});
+}
+paint();
+lv.addEventListener('change',e=>{if(e.target.type!=='checkbox')return;done[e.target.id]=e.target.checked;try{localStorage.setItem(K,JSON.stringify(done))}catch(_){}paint()});
+document.getElementById('reset').addEventListener('click',()=>{done={};try{localStorage.removeItem(K)}catch(_){}lv.querySelectorAll('input').forEach(c=>c.checked=false);paint()});
+
+/* theaters */
+const th=[
+ {st:'go',sl:'上映中・いちばん狙い目',n:'アップリンク吉祥寺',p:'12/14〜17は1日1回、夕方の上映（12/12時点）。12/16（水）は草場監督のQ&A付き。席数の少ない独立系の劇場なので、満席が作りやすい場所です。',d:'Q&Aの回を埋めて、そのあとも週1回の集中回を続ける',u:'https://joji.uplink.co.jp/schedule',ul:'上映時間を見る'},
+ {st:'go',sl:'上映中・渋谷',n:'TOHOシネマズ渋谷',p:'12/12 16:45の回が完売。都心で観たい人が集まっている劇場です。',d:'同じくらいの時間帯の回にまた集まって、満席を続ける',u:'https://hlo.tohotheater.jp/net/schedule/043/TNPI2000J01.do',ul:'上映時間を見る'},
+ {st:'go',sl:'上映中・大阪',n:'TOHOシネマズ梅田',p:'12/12 18:45の回が完売・満員。満席の記録がいちばんはっきりしている劇場です。',d:'関西の仲間で、週末の夕方の回に集まる',u:'https://hlo.tohotheater.jp/net/schedule/037/TNPI2000J01.do',ul:'上映時間を見る'},
+ {st:'go',sl:'上映中・音で観るなら',n:'立川シネマシティ',p:'12/15（火）に草場監督と脚本家のトーク。音響にこだわる劇場で、爆音上映や応援上映をやってきた実績があります。',d:'「爆音で観たい」「声を出して応援したい」の声を集める',u:'https://cinemacity.co.jp/',ul:'劇場サイト'},
+ {st:'go',sl:'上映中・横浜',n:'ローソン・ユナイテッドシネマ STYLE-S みなとみらい',p:'みなとみらいで上映が続いている劇場。週末の回を守るのが目標です。',d:'週末の同じ回に集まる。買い物やデートのついでに誘う',u:'https://www.unitedcinemas.jp/minatomirai/index.html',ul:'劇場サイト'},
+ {st:'ask',sl:'まだ上映していない',n:'池袋シネマ・ロサ',p:'侍タイムスリッパーやカメラを止めるな！が始まった劇場。番組を1〜2週ごとに替え、ミニシアターらしい作品を増やしたいと支配人が話しています。いまの上映館の満席が、こうした劇場が上映を考える材料になります。',d:'要望は1人1回の投稿だけ。まずは今の上映館を満席にするのが先',u:'https://movie.jorudan.co.jp/theater/1000458/schedule/',ul:'上映作品を見る'}
+];
+document.getElementById('th').innerHTML=th.map(t=>`<article class="tc"><span class="st ${t.st}">${t.sl}</span><h3>${ic('pin')}${t.n}</h3><p>${t.p}</p><p class="do">→ ${t.d}</p><a class="lk" href="${t.u}">${ic('clock')}${t.ul}</a></article>`).join('');
+
+/* templates */
+const tp=[
+ {t:'感想',x:`映画 #ワンダンス 観てきました。\n吃音のある大学生が、ダンスとその仲間達に出会って、自分の殻を破っていく話。\n（いちばん残った場面を、結末に触れずに一言）\nダンスシーンは大きいスクリーンで観て正解でした。\n劇場で観られるうちに、ぜひ。\n#映画ワンダンス感想`,
+  tips:['結末とバトルの勝ち負けは書かない','「どんな人に観てほしいか」を1つ入れると届きやすい','観た劇場の名前を入れると、近くの人が動きやすい']},
+ {t:'映画好きへ',x:`『雪子 a.k.a.』の草場尚也監督の新作 #ワンダンス\n吃音のある大学生が、ダンスとその仲間達に出会って、自分の殻を破っていく話。\n（気に入った場面や演出を一言、結末には触れずに）\n出演者を知らなくても、映画として楽しめました。\n#映画ワンダンス感想`,
+  tips:['物語や演出の話を入れると、映画好きに届きやすい','監督の前作を知っている人には、それがいちばんの入口','ほかの作品と比べて下げる言い方はしない']},
+ {t:'ダンス好きへ',x:`即興のダンスバトルを、映画館の大きなスクリーンと音で浴びる体験。\nダンスをやっている人、昔やっていた人にこそ観てほしい映画でした。\n（印象に残ったダンスを一言）\n#映画ワンダンス感想 #ワンダンス`,
+  tips:['ジャンルや技の名前を入れると、ダンサーに届きやすい','「配信を待つより劇場で」は、決めつけず自分の感想として書く']},
+ {t:'満席リレー',x:`【ワンダンス満席リレー】\n（12/○（○）○:○○〜）（劇場名）の回に行きます。\nこの回をみんなで埋めませんか。初めての人も、2回目の人も歓迎です。\n#映画ワンダンス #ワンダンス広めよう`,
+  tips:['劇場と回は1つにしぼる','座席表が埋まってきたら、その画面も投稿する','満席になったら、お礼の投稿まですると次につながる']},
+ {t:'2回目',x:`#ワンダンス 2回目。\n1回目は話を追うのに夢中で、2回目はやっとダンスを見られました。（2回目で気づいたことを一言）\n12/11から入場者特典の第2弾も始まっています。\n#映画ワンダンス感想`,
+  tips:['特典は数に限りがあるので、ある・なしは断定しない','何回目かを書くと、リピートしたくなる映画だと伝わる']},
+ {t:'友だちを誘う',x:`今度の週末、映画『ワンダンス』行かない？\n吃音のある大学生が、ダンスとその仲間達に出会って殻を破っていく話で、ダンスシーンが本当にすごかった。\n上映が減ってきてるから、観られるうちに一緒に行きたい。`,
+  tips:['LINEやDM用の文です','ファンではない友だちほど、誘う価値があります','劇場と時間をこちらで決めて誘うと、返事がもらいやすい'],dm:true},
+ {t:'拍手OK回希望',x:`（劇場名）の #ワンダンス （○時）の回は（ほぼ満席／満席）でした。\nバトルの場面、拍手したくて手がうずうずした。拍手OK回があったら絶対行きます。\n#映画ワンダンス #ワンダンス広めよう #ワンダンス応援上映希望`,
+  tips:['劇場名、時刻、席の埋まり方は、自分で確かめたことだけ書く','座席表の画像を使うときは、購入番号や名前が写っていないか確かめる','劇場アカウントへのメンションはしない']},
+ {t:'フォーム送った',x:`（劇場名）へ、拍手・声出しOK回の希望をフォームで送りました。\n1回だけの試し開催でも、満席にできる気がしています。\n#映画ワンダンス #ワンダンス広めよう #ワンダンス応援上映希望`,
+  tips:['送った数が見えると、どこに観たい人がいるかが伝わります','「開催決定」に見える書き方はしない']},
+ {t:'初めての人へ',x:`マンガ原作でアイドルが主演、と聞いて迷っている人にこそ観てほしい。\nごまかしなしのダンスバトルは、劇場で拍手しながら観たくなる熱量でした。\n#映画ワンダンス感想 #ワンダンス`,
+  tips:['出演者を知らない人に向けた投稿です','ほかの作品やファンと比べて下げる言い方はしない']}
+];
+const tabs=document.getElementById('tabs'),txt=document.getElementById('txt'),post=document.getElementById('post'),cnt=document.getElementById('cnt'),tips=document.getElementById('tips'),tlabel=document.getElementById('tlabel');
+tabs.innerHTML=tp.map((t,i)=>`<button type="button" role="tab" id="tab${i}" aria-selected="${i===0}" data-i="${i}">${t.t}</button>`).join('');
+function wlen(s){let n=0;for(const c of s){n+=/[\u0000-ჿ -‍‐-‟′-‷]/.test(c)?1:2}return n}
+function upd(){const s=txt.value;const w=wlen(s);cnt.textContent=`X の文字数めやす ${w}/280`;cnt.style.color=w>280?'var(--hot)':'';post.href='https://x.com/intent/tweet?text='+encodeURIComponent(s)}
+let cur=0;
+function show(i){cur=i;tabs.querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',String(+b.dataset.i===i)));txt.value=tp[i].x;post.hidden=!!tp[i].dm;['rvfm','rvec','rvnote'].forEach(id=>document.getElementById(id).hidden=!!tp[i].dm);tlabel.textContent=tp[i].dm?'LINE・DM用の文サンプル':'投稿文サンプル';tips.innerHTML='<h3>書くときのコツ</h3><ul>'+tp[i].tips.map(t=>`<li>${t}</li>`).join('')+'</ul>';upd()}
+tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(+b.dataset.i)});
+txt.addEventListener('input',upd);
+show(0);
+const toast=document.getElementById('toast');let tt;
+function say(m){toast.textContent=m;toast.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>toast.classList.remove('on'),1800)}
+function cp(el){const v=el.value;const fb=()=>{el.focus();el.select();try{document.execCommand('copy');say('コピーしました')}catch(e){say('選択したので、そのままコピーしてください')}};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(v).then(()=>say('コピーしました'),fb)}else fb()}
+document.getElementById('copy').addEventListener('click',()=>cp(txt));
+document.getElementById('gcopy').addEventListener('click',()=>cp(document.getElementById('gtxt')));
+document.getElementById('fcopy').addEventListener('click',()=>cp(document.getElementById('ftxt')));
+
+/* calendar */
+const cal=[
+ ['12/15（火）','立川シネマシティでトーク','草場監督と脚本家が登壇','gold'],
+ ['12/16（水）','アップリンク吉祥寺でQ&A','草場監督が登壇。この回を満席に','gold'],
+ ['12/17（木）','新宿ピカデリーの最終日（見込み）','朝の回を最後まで埋める','hot'],
+ ['12月中','満席の記録とフォーム','満席の回を記録して、通う劇場へ拍手OK回の希望を送る','gold'],
+ ['12月下旬〜1月','冬休み','友だちやダンス仲間を誘いやすい時期',''],
+ ['年明け','新年も観られるように','年明け最初の週末に、まだ観ていない人を誘う。入場者特典などの節目に合わせてもう一度投稿','gold'],
+ ['1月〜3月','次の劇場へのリレー','都内の独立系や二番館で観られる場所を増やす声を届ける',''],
+ ['2〜3月','映画賞の季節','日本アカデミー賞の前後に、改めて作品を知ってもらう',''],
+ ['3/19〜28','舞台「ワンダンス on STAGE」東京公演','原作の話題が戻る時期。映画もあわせて','gold'],
+ ['4/16〜18','舞台 大阪公演','関西のファンにも映画を案内する','gold'],
+ ['4月','新入生の季節','ダンスサークルの新歓で「この映画を観て」を広げる',''],
+ ['6月','D.LEAGUEの決勝のころ','復活上映や拍手OK回を、最後にもう一度お願いする（日程は要確認）','gold'],
+ ['その先も','なるべく長く','1週でも長く、どこかのスクリーンで観られるように','hot']
+];
+document.getElementById('calx').innerHTML=cal.map(([d,b,s,c])=>`<div class="ev ${c}"><div class="d">${d}</div><div class="dot"></div><div><b>${b}</b><span>${s}</span></div></div>`).join('');
+}
+</script>
+<script>
+(()=>{
+const box=document.getElementById('ctx');if(!box)return;
+const SRC=['theaters.md'];
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const dec=s=>s.replace(/&#39;/g,"'").replace(/&amp;/g,'&');
+const RE=/(https?:\/\/[A-Za-z0-9\-._~:\/?#\[\]@!$&'*+,;=%]+)|([A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,})/g;
+const PH='0\\d{1,4}-\\d{1,4}-\\d{3,4}';
+const nophone=s=>s.replace(new RegExp('(電話|TEL)\\s*'+PH+'(?=\\s*(へ|まで))','g'),'電話').replace(new RegExp('(電話|TEL|ハローダイヤル)?\\s*[:：]?\\s*[（(]?'+PH+'[）)]?','g'),'').replace(/。\s*。/g,'。').replace(/、\s*。/g,'。').replace(/^[。、\s]+|[、\s]+$/g,'');
+function cell(t,kind){
+ t=dec(t||'').trim();
+ if(!t||t==='未確認')return '<span class="un">未確認</span>';
+ let out='',last=0,m;RE.lastIndex=0;
+ while((m=RE.exec(t))){
+  out+=esc(t.slice(last,m.index));
+  if(m[1]){const u=m[1];const xm=u.match(/^https?:\/\/(?:x|twitter)\.com\/([A-Za-z0-9_]+)/);
+   out+=xm?`<a href="${esc(u)}" target="_blank" rel="noopener">@${esc(xm[1])}</a>`:`<a href="${esc(u)}" target="_blank" rel="noopener">${kind==='c'?'問い合わせページ':'リンク'}</a>`;}
+  else out+=`<a href="mailto:${esc(m[2])}">${esc(m[2])}</a>`;
+  last=RE.lastIndex;
+ }
+ out+=esc(t.slice(last));
+ return out.replace(/（チェーン共通）/g,'<small class="cc">チェーン共通</small>').replace(/／/g,'<br>').replace(/\s\/\s/g,'<br>');
+}
+function parse(md){
+ const lines=md.split('\n');let i=lines.findIndex(l=>l.startsWith('## 第2部'));
+ const rows=[];let reg='',pref='';
+ for(i++;i<lines.length;i++){const l=lines[i];
+  if(/^## /.test(l))break;
+  if(/^### /.test(l)){reg=l.slice(4).split('（')[0].trim();continue}
+  if(/^#### /.test(l)){pref=l.slice(5).split('（')[0].trim();continue}
+  if(!l.startsWith('| ')||l.startsWith('| 劇場名'))continue;
+  const c=l.replace(/^\|/,'').replace(/\|\s*$/,'').split('|').map(s=>s.trim());
+  if(c.length<6)continue;
+  rows.push({reg,pref,n:dec(c[0]),on:c[1]==='上映中',k:c[2],x:c[3],q:c[4],b:nophone(dec(c[5]))});
+ }
+ const d=md.match(/確認日:\s*([0-9-]+)/);
+ return {rows,date:d?d[1]:''};
+}
+function table(rs,showPref){
+ return `<table><thead><tr><th>劇場</th><th>送り先</th><th>Xアカウント</th><th>備考</th></tr></thead><tbody>${rs.map(r=>`<tr><th scope="row">${esc(r.n)}<small>${showPref?esc(r.pref)+'・':''}${r.k==='独立系'?'独立系':esc(r.k)}</small></th><td data-l="送り先">${cell(r.q,'c')}</td><td data-l="X">${cell(r.x,'x')}</td><td data-l="備考">${r.b?cell(r.b,'b'):''}</td></tr>`).join('')}</tbody></table>`;
+}
+function render({rows,date}){
+ const regs=[...new Set(rows.map(r=>r.reg))];
+ const on=rows.filter(r=>r.on),off=rows.filter(r=>!r.on);
+ let h=`<p class="note">全国${rows.length}館（上映中${on.length}館・まだ上映していない${off.length}館）。${date?date+'時点、':''}ジョルダンの上映館一覧などをもとに確認したリストです。上映は毎週変わるので、送る前に劇場のサイトで確かめてください。チェーンの劇場は共通の窓口から送り、本文に劇場名を書きます。</p>`;
+ h+=`<h3 style="margin-top:20px">上映中の劇場（${on.length}館）</h3>`;
+ h+=regs.map(g=>{const rs=on.filter(r=>r.reg===g);return rs.length?`<details class="ct"><summary>${esc(g)}<span>${rs.length}館</span></summary>${table(rs,true)}</details>`:''}).join('');
+ h+=`<h3 style="margin-top:24px">まだ上映していない劇場（${off.length}館）</h3><p class="note">「ここでも上映してほしい」という声を届ける先です。拍手OK回より前に、まず上映そのものをお願いする内容で送ります。</p>`;
+ h+=`<div class="ctf"><label>地方<select id="ctReg">${regs.filter(g=>off.some(r=>r.reg===g)).map(g=>`<option>${esc(g)}</option>`).join('')}</select></label><label>都道府県<select id="ctPref"></select></label></div><div class="ct" id="ctOff"></div>`;
+ box.innerHTML=h;
+ const sr=document.getElementById('ctReg'),sp=document.getElementById('ctPref'),out=document.getElementById('ctOff');
+ const fillP=()=>{const ps=[...new Set(off.filter(r=>r.reg===sr.value).map(r=>r.pref))];sp.innerHTML='<option value="">すべて</option>'+ps.map(p=>`<option>${esc(p)}</option>`).join('')};
+ const show=()=>{const rs=off.filter(r=>r.reg===sr.value&&(!sp.value||r.pref===sp.value));out.innerHTML=`<p class="cnt" style="padding:10px 14px;margin:0">${rs.length}館</p>`+table(rs,true)};
+ sr.addEventListener('change',()=>{fillP();show()});sp.addEventListener('change',show);
+ const kanto=[...sr.options].findIndex(o=>o.value==='関東');if(kanto>=0)sr.selectedIndex=kanto;
+ fillP();show();
+}
+(async()=>{for(const u of SRC){try{const r=await fetch(u,{cache:'no-store'});if(!r.ok)continue;const t=await r.text();const d=parse(t);if(d.rows.length){render(d);return}}catch(e){}}
+ box.innerHTML='<p class="note">劇場リストを読み込めませんでした。ページを開き直してみてください。</p>'})();
+})();
+</script>
+</body>
+</html>
