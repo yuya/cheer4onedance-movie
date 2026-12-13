@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=LINE+Seed+JP:wght@400;700;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;
+:root{color-scheme:light dark;--mk:light-dark(#F2B600,#FCF150);
 /* 公式サイト由来の色（配色の構造だけを参照） */
 --primary:#4785EF;
 --accent:#FCF150;
@@ -113,7 +113,7 @@ nav.scroll a{flex:none;text-decoration:none;font-weight:700;font-size:14px;paddi
 .bar .t{position:absolute;right:10px;top:50%;transform:translateY(-50%);font-weight:900;color:var(--ink);white-space:nowrap}
 .case p{margin:.4em 0 0;font-size:15px}
 .take{margin-top:20px;background:var(--night);border:1.5px solid var(--blue);color:#fff;border-radius:18px;padding:20px 22px;font-size:17px}
-.take b{color:#fff;text-decoration:underline;text-decoration-color:var(--sun2);text-decoration-thickness:3px;text-underline-offset:4px}
+.take b{color:#fff;text-decoration:underline;text-decoration-color:#FCF150;text-decoration-thickness:4px;text-underline-offset:5px;text-decoration-skip-ink:none}
 
 /* checklist */
 .lv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
@@ -206,7 +206,7 @@ footer .dis{margin:.3em 0 1em;padding-left:1.2em}footer .dis li{margin:.35em 0}
 .pb{display:block;height:.55em}
 .hero{position:relative}
 .hero .htag{display:none}@media(min-width:821px){.hero .in>div:not(.stage)>.tag{display:none}.hero>.in:first-child>div:not(.stage){grid-column:1;grid-row:1}.hero .htag{display:block;grid-column:2;grid-row:1;align-self:start;justify-self:end;margin-top:.3em}.hero .stage{grid-column:2;grid-row:1;align-self:center}.hero h1{margin-top:0}}
-mark{color:inherit;background:linear-gradient(transparent 60%,light-dark(#FCF150,#6B5F00) 60%);padding:0 .05em}
+mark{color:inherit;background:none;font-weight:700;text-decoration:underline;text-decoration-color:var(--mk);text-decoration-thickness:4px;text-underline-offset:5px;text-decoration-skip-ink:none}
 @media(max-width:700px){.ct td[data-l="X"]::before{content:"Xアカウント"}}
 .btn.f{background:var(--card);color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
 .btn.f img{width:18px;height:18px;margin-right:.45em;border-radius:3px}
@@ -288,6 +288,8 @@ footer li{font-size:14px;margin:.2em 0}
 #ctx .ct td[data-l="X"]{white-space:normal;word-break:break-all}
 }
 ul.bl{margin:.4em 0 .9em;padding-left:1.2em}ul.bl li{margin:.25em 0}ul.lead.bl{max-width:46em}
+.pri .lks{display:flex;flex-wrap:wrap;gap:2px 14px;margin-top:4px;font-size:14px}.pri .lks a{color:var(--primary-strong);font-weight:700;text-underline-offset:3px}
+.night mark{--mk:#FCF150}
 </style>
 </head>
 <body>
@@ -353,7 +355,7 @@ ul.bl{margin:.4em 0 .9em;padding-left:1.2em}ul.bl li{margin:.25em 0}ul.lead.bl{m
 </header>
 
 <nav class="scroll" aria-label="ページ内リンク">
- <a href="#now"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg>いまの状況</a><a href="#why"><svg class="ic" aria-hidden="true"><use href="#i-trend"/></svg>なぜ効くか</a><a href="#reach"><svg class="ic" aria-hidden="true"><use href="#i-send"/></svg>届け方</a><a href="#todo"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>やることリスト</a><a href="#relay"><svg class="ic" aria-hidden="true"><use href="#i-seat"/></svg>満席リレー</a><a href="#request"><svg class="ic" aria-hidden="true"><use href="#i-msg"/></svg>拍手OK回</a><a href="#contact"><svg class="ic" aria-hidden="true"><use href="#i-send"/></svg>送り先</a><a href="#posts"><svg class="ic" aria-hidden="true"><use href="#i-pencil"/></svg>投稿テンプレ</a><a href="#group"><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg>仲間と観る</a><a href="#cal"><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg>カレンダー</a><a href="#manner"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg>マナー</a>
+ <a href="#now"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg>いまの状況</a><a href="#why"><svg class="ic" aria-hidden="true"><use href="#i-trend"/></svg>過去の事例</a><a href="#reach"><svg class="ic" aria-hidden="true"><use href="#i-send"/></svg>届け方</a><a href="#todo"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>やることリスト</a><a href="#relay"><svg class="ic" aria-hidden="true"><use href="#i-seat"/></svg>満席リレー</a><a href="#request"><svg class="ic" aria-hidden="true"><use href="#i-msg"/></svg>拍手OK回</a><a href="#contact"><svg class="ic" aria-hidden="true"><use href="#i-send"/></svg>送り先</a><a href="#posts"><svg class="ic" aria-hidden="true"><use href="#i-pencil"/></svg>投稿テンプレ</a><a href="#group"><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg>仲間と観る</a><a href="#cal"><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg>カレンダー</a><a href="#manner"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg>マナー</a>
 </nav>
 
 <section class="band" id="now">
@@ -481,11 +483,11 @@ ul.bl{margin:.4em 0 .9em;padding-left:1.2em}ul.bl li{margin:.25em 0}ul.lead.bl{m
   </ul>
   <h3 style="margin-top:20px">相談先の優先順位</h3>
   <ol class="pri">
-   <li><b>アップリンク吉祥寺</b>：12/12の通常回が劇場の公式発表で満席、12/16のティーチイン回も実質満席。ミニシアターでイベント編成の実績があり、監督の登壇とも相性がよい。最優先の候補です</li>
-   <li><b>TOHOシネマズ梅田</b>：12/12 18:45の回が完売・満員で、証拠がいちばん厚い劇場です。ただしチェーンの本部が判断することが多く、この劇場のフォームだけでは決まらないかもしれません</li>
-   <li><b>TOHOシネマズ渋谷</b>：12/12 16:45の回が完売。都心で観たい人が集まっている場所として考えます</li>
-   <li><b>立川シネマシティ</b>：12/15に監督と脚本家のトーク回。満席の証拠は未確認ですが、イベント上映に積極的な劇場なので、拍手OK回の相談先に向いています</li>
-   <li><b>ローソン・ユナイテッドシネマ STYLE-S みなとみらい</b>：12/12の公開御礼イベントの会場で、通常回も比較的健闘しています。シネコンでの試し開催の候補です</li>
+   <li><b>アップリンク吉祥寺</b>：12/12の通常回が劇場の公式発表で満席、12/16のティーチイン回も実質満席。ミニシアターでイベント編成の実績があり、監督の登壇とも相性がよい。最優先の候補です<span class="lks"><span><a href="https://joji.uplink.co.jp/" target="_blank" rel="noopener">公式サイト</a></span><span>問い合わせ <a href="mailto:joji@uplink.co.jp">joji@uplink.co.jp</a></span><span><a href="https://x.com/uplink_joji" target="_blank" rel="noopener">@uplink_joji</a></span></span></li>
+   <li><b>TOHOシネマズ梅田</b>：12/12 18:45の回が完売・満員で、証拠がいちばん厚い劇場です。ただしチェーンの本部が判断することが多く、この劇場のフォームだけでは決まらないかもしれません<span class="lks"><span><a href="https://www.tohotheater.jp/net/schedule/037/TNPI2000J01.do" target="_blank" rel="noopener">公式サイト</a></span><span><a href="https://help.tohotheater.jp/helpdesk?category_id=2&amp;site_domain=default" target="_blank" rel="noopener">問い合わせフォーム</a><small class="cc">（チェーン共通）</small></span><span><a href="https://x.com/tohocinemas_m" target="_blank" rel="noopener">@tohocinemas_m</a><small class="cc">（チェーン共通）</small></span></span></li>
+   <li><b>TOHOシネマズ渋谷</b>：12/12 16:45の回が完売。都心で観たい人が集まっている場所として考えます<span class="lks"><span><a href="https://www.tohotheater.jp/net/schedule/043/TNPI2000J01.do" target="_blank" rel="noopener">公式サイト</a></span><span><a href="https://help.tohotheater.jp/helpdesk?category_id=2&amp;site_domain=default" target="_blank" rel="noopener">問い合わせフォーム</a><small class="cc">（チェーン共通）</small></span><span><a href="https://x.com/tohocinemas_m" target="_blank" rel="noopener">@tohocinemas_m</a><small class="cc">（チェーン共通）</small></span></span></li>
+   <li><b>立川シネマシティ</b>：12/15に監督と脚本家のトーク回。満席の証拠は未確認ですが、イベント上映に積極的な劇場なので、拍手OK回の相談先に向いています<span class="lks"><span><a href="https://cinemacity.co.jp/" target="_blank" rel="noopener">公式サイト</a></span><span><a href="https://cinemacity.co.jp/bmenu/contact.html" target="_blank" rel="noopener">問い合わせフォーム</a></span><span><a href="https://x.com/cinemacity_jp" target="_blank" rel="noopener">@cinemacity_jp</a></span></span></li>
+   <li><b>ローソン・ユナイテッドシネマ STYLE-S みなとみらい</b>：12/12の公開御礼イベントの会場で、通常回も比較的健闘しています。シネコンでの試し開催の候補です<span class="lks"><span><a href="https://www.unitedcinemas.jp/minatomirai/" target="_blank" rel="noopener">公式サイト</a></span><span><a href="https://www.unitedcinemas.jp/minatomirai/inquiry2.php" target="_blank" rel="noopener">問い合わせフォーム</a></span><span><a href="https://x.com/UNITED_CINEMAS" target="_blank" rel="noopener">@UNITED_CINEMAS</a><small class="cc">（チェーン共通）</small></span></span></li>
   </ol>
   <div class="paper" style="margin-top:20px">
    <div>
