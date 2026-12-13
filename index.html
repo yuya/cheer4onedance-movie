@@ -400,7 +400,7 @@ footer li{font-size:14px;margin:.2em 0}
 
 <section class="band cases" id="relay">
  <div class="in">
-  <h2 data-en="RELAY">満席リレー：この劇場のこの回を埋める</h2>
+  <h2 data-en="提案｜RELAY">満席リレー：この劇場のこの回を埋める</h2>
   <p class="lead">劇場を1つ、回を1つ決めて、みんなでそこに集まります。空席の多い回をたくさん作るより、満席の回を1つ作るほうが、劇場には強く伝わります。</p>
   <div class="th" id="th"></div>
   <p class="note" style="margin-top:14px">上映時間は毎週変わります。行く前に必ず劇場のサイトで確かめてください。上の情報は2026年12月12〜13日に確認したものです。</p>
@@ -409,7 +409,7 @@ footer li{font-size:14px;margin:.2em 0}
 
 <section class="band" id="request">
  <div class="in">
-  <h2 data-en="REQUEST">拍手・声出しOK回を、劇場にお願いする</h2>
+  <h2 data-en="提案｜REQUEST">拍手・声出しOK回を、劇場にお願いする</h2>
   <p class="lead">応援上映の実現を目指すなら、いちばん届くのは各劇場と配給のお問い合わせフォームです。Xは「行きたい人がこれだけいる」を見せるために使い、劇場アカウントへのメンションは控えめにします。</p>
   <div class="req">
    <div>
@@ -486,7 +486,7 @@ footer li{font-size:14px;margin:.2em 0}
 
 <section class="band" id="contact">
  <div class="in">
-  <h2 data-en="CONTACT">じゃあ、要望を送ろう</h2>
+  <h2 data-en="提案｜CONTACT">じゃあ、要望を送ろう</h2>
   <p class="lead">実際に通う劇場を1つ選んで、自分の言葉で1回だけ送ります。本命はフォームやメール。Xは「行きたい人がいる」を見せたり、劇場の情報を確かめたりするために使います。</p>
   <div id="ctx"><p class="note">劇場リストを読み込んでいます…</p></div>
   <div hidden>
@@ -612,7 +612,7 @@ footer li{font-size:14px;margin:.2em 0}
 
 <section class="band mn" id="manner">
  <div class="in">
-  <h2 data-en="MANNERS">守りたいこと</h2>
+  <h2 data-en="MANNERS">気持ちよく応援するために</h2>
   <div class="two">
    <section class="ok"><h3>🙆‍♀️ やりたいこと</h3><ul>
     <li>自分で観た感想を、自分の言葉で書く</li>
@@ -808,18 +808,19 @@ function render({rows,date}){
  const regs=[...new Set(rows.map(r=>r.reg))];
  const on=rows.filter(r=>r.on),off=rows.filter(r=>!r.on);
  let h=`<p class="note">全国${rows.length}館（上映中${on.length}館・まだ上映していない${off.length}館）。${date?date+'時点、':''}ジョルダンの上映館一覧などをもとに確認したリストです。上映は毎週変わるので、送る前に劇場のサイトで確かめてください。チェーンの劇場は共通の窓口から送り、本文に劇場名を書きます。</p>`;
- h+=`<h3 style="margin-top:20px">上映中の劇場（${on.length}館）</h3>`;
- h+=regs.map(g=>{const rs=on.filter(r=>r.reg===g);return rs.length?`<details class="ct"><summary>${esc(g)}<span>${rs.length}館</span></summary>${table(rs,true)}</details>`:''}).join('');
- h+=`<h3 style="margin-top:24px">まだ上映していない劇場（${off.length}館）</h3><p class="note">「ここでも上映してほしい」という声を届ける先です。拍手OK回より前に、まず上映そのものをお願いする内容で送ります。</p>`;
- h+=`<div class="ctf"><label>地方<select id="ctReg">${regs.filter(g=>off.some(r=>r.reg===g)).map(g=>`<option>${esc(g)}</option>`).join('')}</select></label><label>都道府県<select id="ctPref"></select></label></div><div class="ct" id="ctOff"></div>`;
+ const bar=(id,list)=>`<div class="ctf"><label>地方<select id="${id}R">${regs.filter(g=>list.some(r=>r.reg===g)).map(g=>`<option>${esc(g)}</option>`).join('')}</select></label><label>都道府県<select id="${id}P"></select></label></div><div class="ct" id="${id}"></div>`;
+ h+=`<h3 style="margin-top:20px">上映中の劇場（${on.length}館）</h3>`+bar('ctOn',on);
+ h+=`<h3 style="margin-top:24px">まだ上映していない劇場（${off.length}館）</h3><p class="note">「ここでも上映してほしい」という声を届ける先です。拍手OK回より前に、まず上映そのものをお願いする内容で送ります。</p>`+bar('ctOff',off);
  box.innerHTML=h;
- const sr=document.getElementById('ctReg'),sp=document.getElementById('ctPref'),out=document.getElementById('ctOff');
- const fillP=()=>{const ps=[...new Set(off.filter(r=>r.reg===sr.value).map(r=>r.pref))];sp.innerHTML='<option value="">すべて</option>'+ps.map(p=>`<option>${esc(p)}</option>`).join('')};
- const show=()=>{const rs=off.filter(r=>r.reg===sr.value&&(!sp.value||r.pref===sp.value));out.innerHTML=`<p class="cnt" style="padding:10px 14px;margin:0">${rs.length}館</p>`+table(rs,true)};
- sr.addEventListener('change',()=>{fillP();show()});sp.addEventListener('change',show);
- const kanto=[...sr.options].findIndex(o=>o.value==='関東');if(kanto>=0)sr.selectedIndex=kanto;
- fillP();show();
+ const wire=(id,list)=>{const sr=document.getElementById(id+'R'),sp=document.getElementById(id+'P'),out=document.getElementById(id);
+  const fillP=()=>{const ps=[...new Set(list.filter(r=>r.reg===sr.value).map(r=>r.pref))];sp.innerHTML='<option value="">すべて</option>'+ps.map(p=>`<option>${esc(p)}</option>`).join('')};
+  const show=()=>{const rs=list.filter(r=>r.reg===sr.value&&(!sp.value||r.pref===sp.value));out.innerHTML=`<p class="cnt" style="padding:10px 14px;margin:0">${rs.length}館</p>`+table(rs,true)};
+  sr.addEventListener('change',()=>{fillP();show()});sp.addEventListener('change',show);
+  const kanto=[...sr.options].findIndex(o=>o.value==='関東');if(kanto>=0)sr.selectedIndex=kanto;
+  fillP();show()};
+ wire('ctOn',on);wire('ctOff',off);
 }
+
 (async()=>{try{const r=await fetch('theaters.json',{cache:'no-store'});const j=await r.json();const st={};
  try{const s=await fetch('status.json',{cache:'no-store'});if(s.ok){const o=(await s.json()).showing||{};for(const k in o)st[k]=o[k]?'上映中':'非上映'}}catch(e){}
  const J=a=>(a||[]).join('／');
