@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-13",
+ "checked": "2026-12-14",
  "source": "https://movie.jorudan.co.jp/film/103111/schedule/",
  "about": "劇場名（theaters.json の name）ごとに、上映中なら true、上映していなければ false。",
  "showing": {

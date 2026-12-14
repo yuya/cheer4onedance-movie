@@ -50,7 +50,7 @@
 html{scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
 a{color:inherit}
-h1,h2,h3{font-family:"Dela Gothic One","Noto Sans JP",sans-serif;font-weight:400;line-height:1.15;margin:0}
+h1,h2,h3{font-family:"LINE Seed JP",sans-serif;font-weight:800;line-height:1.15;margin:0}
 h2{font-size:clamp(28px,4.4vw,44px);margin-bottom:.4em}
 h3{font-size:20px}
 p{margin:.4em 0 .9em}
@@ -75,7 +75,7 @@ small,.note{font-size:13px;color:var(--sub)}
 .btn:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
 .stage{position:relative;background:var(--plum);border-radius:20px;padding:clamp(10px,2vw,18px)}
 .stage svg{display:block;width:100%;height:auto}
-.hero p.slogan{display:inline-block;font-family:"Dela Gothic One","Noto Sans JP",sans-serif;font-weight:400;font-size:clamp(18px,2.4vw,26px);color:var(--hero-ink);background:none;border-left:6px solid var(--primary);border-radius:0;padding:2px 0 2px 14px;margin:.1em 0 .7em;line-height:1.35}
+.hero p.slogan{display:inline-block;font-family:"LINE Seed JP",sans-serif;font-weight:800;font-size:clamp(18px,2.4vw,26px);color:var(--hero-ink);background:none;border-left:6px solid var(--primary);border-radius:0;padding:2px 0 2px 14px;margin:.1em 0 .7em;line-height:1.35}
 .aud{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:8px}
 .aud section{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:16px 18px}
 .aud h3{font-size:18px;margin-bottom:6px}
@@ -89,10 +89,10 @@ small,.note{font-size:13px;color:var(--sub)}
 @media(max-width:980px){.aud{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.aud,.vs{grid-template-columns:minmax(0,1fr)}}
 .meter{display:flex;align-items:center;gap:12px;margin-top:10px;color:#d3ddf5;font-weight:700}
-.meter b{font-family:"Dela Gothic One",sans-serif;font-weight:400;font-size:30px;color:var(--sun2)}
+.meter b{font-family:"LINE Seed JP",sans-serif;font-weight:800;font-size:30px;color:var(--sun2)}
 .facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:clamp(24px,4vw,44px);border-top:1.5px solid rgba(27,42,107,.18)}
 .facts div{padding:16px 14px 4px 0}
-.facts b{display:block;font-family:"Dela Gothic One",sans-serif;font-weight:400;font-size:clamp(24px,3.2vw,36px);color:var(--logo-blue);line-height:1.1}
+.facts b{display:block;font-family:"LINE Seed JP",sans-serif;font-weight:800;font-size:clamp(24px,3.2vw,36px);color:var(--logo-blue);line-height:1.1}
 .facts span{font-size:14px;color:var(--hero-sub);font-weight:500}
 
 nav.scroll{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:6px;padding:8px max(5vw,16px);overflow-x:auto;white-space:nowrap}
@@ -106,7 +106,7 @@ nav.scroll a{flex:none;text-decoration:none;font-weight:700;font-size:14px;paddi
 .alert p{color:#fff;margin:0}
 .rule{display:grid;gap:10px;margin-top:16px}
 .rule div{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:start;background:var(--blue2);border-radius:14px;padding:14px 16px}
-.rule i{font-style:normal;font-family:"Dela Gothic One",sans-serif;background:var(--deep);color:#fff;width:34px;height:34px;border-radius:50%;display:grid;place-items:center}
+.rule i{font-style:normal;font-family:"LINE Seed JP",sans-serif;background:var(--deep);color:#fff;width:34px;height:34px;border-radius:50%;display:grid;place-items:center}
 .rule strong{display:block}
 
 /* cases */
@@ -167,7 +167,7 @@ nav.scroll a{flex:none;text-decoration:none;font-weight:700;font-size:14px;paddi
 /* calendar */
 .cal{display:grid;gap:0;position:relative}
 .ev{display:grid;grid-template-columns:7.5em 22px minmax(0,1fr);gap:12px;align-items:start;padding:10px 0}
-.ev .d{font-family:"Dela Gothic One",sans-serif;font-size:17px;text-align:right;line-height:1.3}
+.ev .d{font-family:"LINE Seed JP",sans-serif;font-size:17px;text-align:right;line-height:1.3}
 .ev .dot{width:22px;height:22px;border-radius:50%;background:var(--blue);margin-top:2px;position:relative}
 .ev .dot::after{content:"";position:absolute;left:10px;top:22px;width:2px;height:48px;background:var(--line)}
 .ev:last-child .dot::after{display:none}
@@ -179,7 +179,7 @@ nav.scroll a{flex:none;text-decoration:none;font-weight:700;font-size:14px;paddi
 .group{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px)}
 .steps{counter-reset:s;list-style:none;padding:0;margin:0}
 .steps li{counter-increment:s;display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}
-.steps li::before{content:counter(s,upper-alpha);font-family:"Dela Gothic One",sans-serif;width:36px;height:36px;border-radius:12px;background:var(--pbg);color:var(--pfg);display:grid;place-items:center}
+.steps li::before{content:counter(s,upper-alpha);font-family:"LINE Seed JP",sans-serif;width:36px;height:36px;border-radius:12px;background:var(--pbg);color:var(--pfg);display:grid;place-items:center}
 
 /* manners */
 .mn{background:var(--blue2)}
@@ -445,7 +445,7 @@ h2 .no{font-size:.62em;vertical-align:.18em}
 （○月○日○時）の回で『ワンダンス』を観ました。今回で（○）回目で、また観に行くつもりです。
 
 もし可能でしたら、通常の上映とは別に、座ったまま・撮影なしで、ダンスの場面で拍手や短い歓声を出せる回を、1回だけ試していただけないでしょうか。
-（週末の夕方／平日の夜）だと、（友人やダンス仲間○人）と一緒に伺えます。
+（週末の夕方／平日の夜）なら、一緒に行きたい仲間もいます。
 
 開催が難しい場合でも、上映の継続や再上映を考える際の参考にしていただけたらうれしいです。
 お返事はお気づかいなく。ご検討いただけたら幸いです。</textarea>
@@ -457,7 +457,7 @@ h2 .no{font-size:.62em;vertical-align:.18em}
      <li>自分が実際に通う劇場へ、1人1回だけ</li>
      <li>この下書きをそのまま大勢で送らない。必ず自分の言葉に直す</li>
      <li>事実と違うことを書かない</li>
-     <li>配給のハピネットファントム・スタジオの一般向け窓口は、まだ確認できていません。報道関係者向けの連絡先には送らない</li>
+     <li>配給のハピネットファントム・スタジオの一般向け窓口は、まだ確認できていません</li>
     </ul>
    </div>
   </div>
@@ -467,7 +467,7 @@ h2 .no{font-size:.62em;vertical-align:.18em}
 <footer class="band">
  <div class="in">
   <p><b>このサイトについて</b></p>
-  <ul class="dis"><li>映画『ワンダンス』のファン（<a href="https://twitter.com/yuya" target="_blank" rel="noopener">@yuya</a>）が作った非公式の応援ガイドです。</li><li>配給会社・製作委員会・劇場とは関係ありません。</li><li>情報は2026年12月13日時点で確認したもので、上映時間や劇場は変わります。</li><li>最新の情報は公式サイトと各劇場のサイトで確認してください。</li></ul>
+  <ul class="dis"><li>映画『ワンダンス』のファン（<a href="https://twitter.com/yuya" target="_blank" rel="noopener">@yuya</a>）が作った非公式の応援ガイドです。</li><li>配給会社・製作委員会・劇場とは関係ありません。</li><li>情報は2026年12月14日時点で確認したもので、上映時間や劇場は変わります。</li><li>最新の情報は公式サイトと各劇場のサイトで確認してください。</li></ul>
   <p><b>免責事項</b></p>
   <ul class="dis">
    <li>このページは、いちファンが個人で作ったものです。配給会社・製作委員会・出演者・劇場とは関係がないので、このページについて公式や劇場に問い合わせることはお控えください。</li>
