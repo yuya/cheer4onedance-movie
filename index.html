@@ -739,7 +739,7 @@ tabs.innerHTML=tp.map((t,i)=>`<button type="button" role="tab" id="tab${i}" aria
 function wlen(s){let n=0;for(const c of s){n+=/[\u0000-ჿ -‍‐-‟′-‷]/.test(c)?1:2}return n}
 function upd(){const s=txt.value;const w=wlen(s);cnt.textContent=`X の文字数めやす ${w}/280`;cnt.style.color=w>280?'var(--hot)':'';post.href='https://x.com/intent/tweet?text='+encodeURIComponent(s)}
 let cur=0;
-function show(i){cur=i;tabs.querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',String(+b.dataset.i===i)));txt.value=tp[i].x;post.hidden=!!tp[i].dm;cnt.hidden=!!tp[i].dm;['rvfm','rvec','rvnote'].forEach(id=>document.getElementById(id).hidden=!!tp[i].dm);tlabel.textContent=tp[i].dm?'LINE・DM用の文サンプル':'投稿文サンプル';tips.innerHTML='<h3>書くときのコツ</h3><ul>'+tp[i].tips.concat(['「原作を読んでいなくても」「ダンスをやったことがなくても」「出演者を知らなくても楽しめた」など、観る前のハードルを下げる一言があると、より多くの人に届きやすいです。']).map(t=>`<li>${t}</li>`).join('')+'</ul>';upd()}
+function show(i){cur=i;tabs.querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',String(+b.dataset.i===i)));txt.value=tp[i].x;post.hidden=!!tp[i].dm;cnt.hidden=!!tp[i].dm;['rvfm','rvec','rvnote'].forEach(id=>document.getElementById(id).hidden=!!tp[i].dm);tlabel.textContent=tp[i].dm?'LINE・DM用の文サンプル':'投稿文サンプル';tips.innerHTML='<h3>書くときのコツ</h3><ul>'+tp[i].tips.concat(['「原作を読んでいなくても」「ダンスをやったことがなくても」「出演者を知らなくても楽しめた」「恋愛映画が苦手な人でも大丈夫」など、観る前のハードルを下げる一言があると、より多くの人に届きやすいです。']).map(t=>`<li>${t}</li>`).join('')+'</ul>';upd()}
 tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(+b.dataset.i)});
 txt.addEventListener('input',upd);
 show(0);
