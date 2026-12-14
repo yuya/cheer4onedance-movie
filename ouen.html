@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=LINE+Seed+JP:wght@400;700;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--mk:light-dark(#F2B600,#FCF150);
+:root{color-scheme:light;/* ダークモードは停止中。戻すときは "light dark" に */--mk:light-dark(#F2B600,#FCF150);
 /* 公式サイト由来の色（配色の構造だけを参照） */
 --primary:#4785EF;
 --accent:#FCF150;
@@ -45,7 +45,7 @@
 --pbg:var(--deep);--pfg:#fff;
 /* ヒーロー専用。ライト・ダーク共通の固定配色 */
 --hero-ink:#1B2A6B;--hero-sub:#3A466E}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
