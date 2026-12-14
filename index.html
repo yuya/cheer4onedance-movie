@@ -736,7 +736,7 @@ let cur=0;
 function show(i){cur=i;tabs.querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',String(+b.dataset.i===i)));txt.value=tp[i].x;post.hidden=!!tp[i].dm;cnt.hidden=!!tp[i].dm;['rvfm','rvec','rvnote'].forEach(id=>document.getElementById(id).hidden=!!tp[i].dm);tlabel.textContent=tp[i].dm?'LINE・DM用の文サンプル':'投稿文サンプル';tips.innerHTML='<h3>書くときのコツ</h3><ul>'+tp[i].tips.concat(['「原作を読んでいなくても」「ダンスをやったことがなくても」「出演者を知らなくても楽しめた」「恋愛映画が苦手な人でも大丈夫」など、観る前のハードルを下げる一言があると、より多くの人に届きやすいです。']).map(t=>`<li>${t}</li>`).join('')+'</ul>';upd()}
 tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(+b.dataset.i)});
 txt.addEventListener('input',upd);
-show(0);
+{const bi=tp.findIndex(t=>t.q),pre=bi>=0&&Date.now()<=new Date('2026-12-16T23:59:59+09:00');show(pre?bi:0);if(pre){const t=document.getElementById('tab'+bi);tabs.scrollLeft=t.offsetLeft-tabs.offsetLeft}}
 {const b=document.getElementById('best2026'),bi=tp.findIndex(t=>t.q);if(bestEnd)b.remove();else{new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){o.disconnect();const sc=document.createElement('script');sc.src='https://platform.twitter.com/widgets.js';sc.async=true;document.body.appendChild(sc)}},{rootMargin:'600px'}).observe(b);document.getElementById('bestgo').onclick=()=>{show(bi);document.getElementById('tab'+bi).scrollIntoView({behavior:'smooth',block:'center'})}}}
 const toast=document.getElementById('toast');let tt;
 function say(m){toast.textContent=m;toast.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>toast.classList.remove('on'),1800)}
