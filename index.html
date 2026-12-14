@@ -89,7 +89,9 @@ small,.note{font-size:13px;color:var(--sub)}
 .meter{display:flex;align-items:center;gap:12px;margin-top:10px;color:#d3ddf5;font-weight:700}
 .meter b{font-family:"Dela Gothic One",sans-serif;font-weight:400;font-size:30px;color:var(--sun2)}
 .facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:clamp(24px,4vw,44px);border-top:1.5px solid rgba(27,42,107,.18)}
-.facts div{padding:16px 14px 4px 0}
+.facts div{padding:16px 8px 4px;text-align:center}
+.facts small{display:block;margin-top:4px;font-size:12px;color:var(--hero-sub);opacity:.8}
+.nb{display:inline-block}
 .facts b{display:block;font-family:"Dela Gothic One",sans-serif;font-weight:400;font-size:clamp(24px,3.2vw,36px);color:var(--logo-blue);line-height:1.1}
 .facts span{font-size:14px;color:var(--hero-sub);font-weight:500}
 
@@ -202,9 +204,8 @@ h1,h2,h3,.meter b,.facts b,.ev .d,.rule i,.steps li::before,.hero p.slogan{font-
 /* 線アイコン（ページ内に埋め込み、外部読み込みなし） */
 .ic{width:1.1em;height:1.1em;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.18em;margin-right:.35em}
 /* ヒーローの数字は3列（.hero .in の2列指定より優先） */
-.hero .facts{grid-template-columns:repeat(3,minmax(0,1fr))}
+.hero .in.facts{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start}
 .facts a{color:inherit;text-underline-offset:3px}
-@media(max-width:520px){.hero .facts{grid-template-columns:minmax(0,1fr)}}
 [hidden]{display:none !important}
 nav.scroll a.on{background:var(--primary);color:#fff}nav.scroll a.on .ic{color:#fff}
 .ctw{position:relative}.ctw .ct{max-height:560px;overflow:auto;-webkit-overflow-scrolling:touch}.ctw.open .ct{max-height:none;overflow:visible}.ctw .more{margin:10px 0 0}
@@ -260,8 +261,10 @@ footer li{font-size:14px;margin:.2em 0}
  .case{grid-template-columns:minmax(0,1fr);gap:8px}
 }
 @media(max-width:520px){
- .facts{grid-template-columns:minmax(0,1fr)}
- .facts div{padding:12px 0 0}
+ .facts div{padding:12px 2px 0}
+ .facts b{font-size:22px}
+ .facts span{font-size:12px;line-height:1.5;display:block}
+ .facts small{font-size:10.5px}
  .ev{grid-template-columns:5.6em 22px minmax(0,1fr)}
 }
 
@@ -437,9 +440,9 @@ h2 .no{font-size:.62em;vertical-align:.18em}
   </div>
  </div>
  <div class="in facts">
-  <div><b>4.5点</b><span><a href="https://eiga.com/movie/106383/" target="_blank" rel="noopener">映画.com</a>のユーザー評価<br>（274件、12/12時点）</span></div>
-  <div><b>★4.1</b><span><a href="https://filmarks.com/movies/129377" target="_blank" rel="noopener">Filmarks</a>の平均スコア<br>（1,384件のレビュー、12/13時点）</span></div>
-  <div><b>2位</b><span><a href="https://filmarks.com/movies/129377" target="_blank" rel="noopener">Filmarks</a> 初日満足度ランキング<br>（<a href="https://happinet-phantom.com/wandance/" target="_blank" rel="noopener">公式サイト</a>より）</span></div>
+  <div><b>4.5点</b><span><a href="https://eiga.com/movie/106383/" target="_blank" rel="noopener">映画.com</a><br>ユーザー評価</span><small>274件<br>12/12時点</small></div>
+  <div><b>★4.1</b><span><a href="https://filmarks.com/movies/129377" target="_blank" rel="noopener">Filmarks</a><br>平均スコア</span><small>1,384件<br>12/13時点</small></div>
+  <div><b>2位</b><span><a href="https://filmarks.com/movies/129377" target="_blank" rel="noopener">Filmarks</a><br>初日満足度</span><small><a href="https://happinet-phantom.com/wandance/" target="_blank" rel="noopener">公式サイト</a>より</small></div>
   
  </div>
 </header>
@@ -508,7 +511,7 @@ h2 .no{font-size:.62em;vertical-align:.18em}
    </ol>
   </div>
   <div>
-   <h3 style="margin-bottom:8px">友だち・仲間に<wbr>送る文<wbr>（グループLINE・DM用）</h3>
+   <h3 style="margin-bottom:8px">友だち・仲間に<wbr>送る文<wbr><span class="nb">（グループLINE・DM用）</span></h3>
    <textarea id="gtxt" aria-label="友だち・仲間に送る文" style="width:100%;min-height:260px;border:1.5px solid var(--line);border-radius:14px;padding:14px;font:15px/1.75 'Noto Sans JP',sans-serif;background:var(--card);color:var(--ink)">みんなおつかれ！
 今やってる映画『ワンダンス』、一緒に観に行かない？
 
@@ -525,10 +528,10 @@ h2 .no{font-size:.62em;vertical-align:.18em}
 <section class="band more" id="ex3">
  <div class="in">
   <h2 data-en="EXAMPLE 3"><i class="no">3</i>映画館にも<wbr>声を<wbr>届けてみる</h2>
-  <ul class="bl lead"><li>劇場にいちばん伝わるのは、実際に観に来る人の数と、フォームやメールで届く一人ひとりの声だと思います。</li><li>Xは「観たい人がこれだけいる」を見せるために使い、劇場アカウントへのメンションは控えめにします。</li></ul>
+  <ul class="bl lead"><li>劇場にいちばん伝わるのは、実際に観に来る人の数と、フォームやメールで届く一人ひとりの声だと思います。</li><li>Xでは自分のアカウントで感想や「観たい」を発信します。劇場アカウントへのメンションは、問い合わせ先が電話番号しかない劇場に1回だけにします。</li></ul>
   <ol class="steps ex-steps">
    <li><div><b>観に行くなら、同じ回に集まる</b><br>観に行く人が同じ回にそろうと、劇場に「この回は人が来る」と伝わります。<a href="#relay">候補の劇場と回</a></div></li>
-   <li><div><b>通っている劇場に、自分の言葉で1回だけ届ける</b><br>本命はフォームやメール。電話は劇場の負担になるので使いません。問い合わせ先が電話番号だけの劇場は、Xで届けましょう。<a href="#contact">全国の送り先リスト</a></div></li>
+   <li><div><b>通っている劇場に、自分の言葉で1回だけ届ける</b><br>本命はフォームやメール。電話は劇場の負担になるので使いません。問い合わせ先が電話番号だけの劇場には、Xで1回だけ届けましょう。<a href="#contact">全国の送り先リスト</a></div></li>
    <li><div><b>拍手・声出しOK回を、まず1回だけお願いしてみる</b><br>応援上映を目指すなら、中身を具体的に、小さく試す形で。<a href="/ouen">お願いの仕方と下書き（別ページ）</a></div></li>
   </ol>
  </div>
@@ -540,7 +543,7 @@ h2 .no{font-size:.62em;vertical-align:.18em}
   <ul class="bl note" style="margin-top:14px"><li>上映時間は毎週変わります。</li><li>行く前に必ず劇場のサイトで確かめてください。</li><li>上の情報は2026年12月12〜13日に確認したものです。</li></ul>
  </div>
 </section></details>
-<details class="mo" id="d-contact"><summary><span class="in">劇場に<wbr>要望を送る<wbr>（全国の送り先リスト）</span></summary><section class="band" id="contact">
+<details class="mo" id="d-contact"><summary><span class="in">劇場に<wbr>要望を送る<wbr><span class="nb">（全国の送り先リスト）</span></span></summary><section class="band" id="contact">
  <div class="in">
   <h2 data-en="CONTACT">要望の送り先</h2>
   <ul class="bl lead"><li>実際に通う劇場を1つ選んで、自分の言葉で1回だけ送ります。本命はフォームやメール。</li><li>Xは「行きたい人がいる」を見せたり、劇場の情報を確かめたりするために使います。</li></ul>
@@ -554,7 +557,7 @@ h2 .no{font-size:.62em;vertical-align:.18em}
     <li>チェーンの公式Xアカウント：109シネマズ <a href="https://x.com/109CINEMAS_O" target="_blank" rel="noopener">@109CINEMAS_O</a>、イオンシネマ <a href="https://x.com/AEON_CINEMA" target="_blank" rel="noopener">@AEON_CINEMA</a>、ヒューマックスシネマ <a href="https://x.com/HUMAX_CINEMA" target="_blank" rel="noopener">@HUMAX_CINEMA</a></li>
    </ul>
   </div>
-  <ul class="bl note"><li>2026年12月13日に確認した情報です。窓口は変わることがあるので、送る前に劇場のサイトで確かめてください。</li><li>電話での要望は劇場の負担になるので、フォームやメールを使います。</li><li>問い合わせページに電話番号しかない劇場は、電話ではなくXで声を届けましょう（例：グランドシネマサンシャイン 池袋）。</li></ul>
+  <ul class="bl note"><li>2026年12月13日に確認した情報です。窓口は変わることがあるので、送る前に劇場のサイトで確かめてください。</li><li>電話での要望は劇場の負担になるので、フォームやメールを使います。</li><li>問い合わせページに電話番号しかない劇場は、電話ではなくXで1回だけ声を届けましょう（例：グランドシネマサンシャイン 池袋）。</li></ul>
  </div>
 </section></details>
 </section>
@@ -599,7 +602,7 @@ h2 .no{font-size:.62em;vertical-align:.18em}
   <p style="margin-top:28px"><a class="btn y" href="https://x.com/intent/post?text=%E3%81%9A%E3%81%A3%E3%81%A8%E3%80%81%E3%82%82%E3%81%A3%E3%81%A8%E3%80%81%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%81%A7%E3%83%AF%E3%83%B3%E3%83%80%E3%83%B3%E3%82%B9%E3%82%92%E3%80%82%E3%83%95%E3%82%A1%E3%83%B3%E3%81%8C%E4%BD%9C%E3%81%A3%E3%81%9F%E9%9D%9E%E5%85%AC%E5%BC%8F%E3%81%AE%E5%BF%9C%E6%8F%B4%E3%82%AC%E3%82%A4%E3%83%89&amp;url=https%3A%2F%2Fcheer4onedance-movie.yuya.im%2F&amp;hashtags=%E3%83%AF%E3%83%B3%E3%83%80%E3%83%B3%E3%82%B9%E5%BA%83%E3%82%81%E3%82%88%E3%81%86" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>このページをXでシェア</a></p>
  </div>
 </section>
-<details class="mo" id="d-reason"><summary><span class="in">なぜ、<wbr>この3つなのか<wbr>（理由と背景）</span></summary><section class="band" id="why" style="background:var(--blue2)">
+<details class="mo" id="d-reason"><summary><span class="in">なぜ、<wbr>この3つなのか<wbr><span class="nb">（理由と背景）</span></span></summary><section class="band" id="why" style="background:var(--blue2)">
  <div class="in">
   <h2 data-en="REASON">なぜ、<wbr>この3つなのか</h2>
   <div class="rule">
@@ -659,7 +662,7 @@ h2 .no{font-size:.62em;vertical-align:.18em}
    <li>上映の延長や応援上映を開くかどうかは、劇場と配給が決めることです。このページの提案どおりになることを約束するものではありません。</li>
    <li>このページを参考にした行動は、ご自身の判断と責任でお願いします。劇場のスタッフ、ほかのお客さん、出演者の方の迷惑になることはしないでください。</li>
    <li>このページの利用によって起きたトラブルや損害について、作成者は責任を負えません。</li>
-   <li>作品名・画像・文章などの権利は、それぞれの権利者にあります。内容の誤りや、権利者の方からの修正・削除のご依頼は <a href="https://twitter.com/yuya" target="_blank" rel="noopener">@yuya</a> までご連絡ください。確認して対応します。</li>
+   <li>作品名やあらすじ、引用した言葉などの権利は、それぞれの権利者にあります。内容の誤りや、権利者の方からの修正・削除のご依頼は <a href="https://twitter.com/yuya" target="_blank" rel="noopener">@yuya</a> までご連絡ください。確認して対応します。</li>
   </ul>
   <p><b>出典</b></p>
   <ul>
