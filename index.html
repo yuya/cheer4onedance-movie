@@ -70,6 +70,7 @@ small,.note{font-size:13px;color:var(--sub)}
 .hero p{color:var(--hero-sub);font-size:17px;font-weight:500}
 .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
 @media(max-width:520px){.hero .cta{flex-wrap:nowrap;gap:8px}.hero .cta .btn{flex:1 1 0;padding:10px 8px;font-size:15px;white-space:nowrap}}
+.best{margin:0 0 18px;padding:14px 16px;border-radius:14px;background:var(--blue2);border:2px solid var(--blue)}.best b{display:inline-block;padding:2px 10px;border-radius:99px;background:var(--hot);color:#fff;font-size:13px}.best p{margin:8px 0 10px}.best small{display:block;margin-top:8px;opacity:.75}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 18px;border-radius:12px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font:inherit;font-weight:700}
 .btn.y{background:var(--accent);color:#222}
 .hero .btn.y{background:#1A66E8;color:#fff}
@@ -486,6 +487,7 @@ ul.bl.note{color:color-mix(in srgb,var(--sub) 72%,transparent)}
   <h2 data-en="ACTION 1"><i class="no">1</i>レビューサイトにも<wbr>感想を書く</h2>
   <ul class="bl lead"><li><a href="https://filmarks.com/movies/129377" target="_blank" rel="noopener">Filmarks</a>や<a href="https://eiga.com/movie/106383/" target="_blank" rel="noopener">映画.com</a>などのレビューは、「次に何の映画を観よう」と探している人たちが見る場所です。</li><li>Xに書いたのと同じ感想でいいので、レビューサイトにも書いてみるのはどうでしょうか？点数と一言だけでも、ふだんは届かない人に届く可能性が増えると考えています。</li><li>推しの話に、好きな場面を一言足すだけでも、出演者を知らない人の入口になります。</li></ul>
   <p class="lead">以下はサンプル文です。（　）の中を自分の言葉に変えるだけでも使えますし、自由に書き換えても大丈夫です。Xの投稿に使ってみてください。<mark>レビューサイトには、サンプル文をそのまま貼らずに自分なりの言葉に置き換えてください（全く同じ文章が並ぶと、組織票のように見えてしまいます）</mark>。</p>
+  <div class="best" id="best2026"><b>期間限定</b><p><a href="https://x.com/filmarks/status/2132445632497602829" target="_blank" rel="noopener">Filmarksの公式X</a>が「<a href="https://x.com/hashtag/%E4%BB%8A%E5%B9%B4%E3%81%AE%E3%83%99%E3%82%B9%E3%83%88%E6%98%A0%E7%94%BB2026" target="_blank" rel="noopener">#今年のベスト映画2026</a>」を募集中です（Filmarks Awards 2026 優秀賞は12/16発表）。今年の1本が『ワンダンス』だった人は、引用リポストで参加してみませんか？</p><button type="button" class="btn y" id="bestgo">サンプル文を開く</button><small>本当に今年いちばんだと思った人だけで大丈夫です。</small></div>
   <div class="tabs" role="tablist" id="tabs"></div>
   <div class="paper">
    <div>
@@ -722,17 +724,20 @@ const tp=[
   tips:['ジャンルや技の名前を入れると、ダンサーに届きやすい','「劇場で観てほしい」は、決めつけず自分の感想として書く']},
  {t:'2回目',x:`#ワンダンス 2回目。\n1回目は話を追うのに夢中で、2回目はやっとダンスを見られました。（2回目で気づいたことを一言）\n#映画ワンダンス感想`,
   tips:['何回目かを書くと、リピートしたくなる映画だと伝わる']},
-
+ {t:'今年のベスト',q:'https://x.com/filmarks/status/2132445632497602829',x:`今年のNo.1は、映画 #ワンダンス\n（今年いちばんだった理由を一言、結末には触れずに）\n#今年のベスト映画2026`,
+  tips:['「投稿する」を押すと、Filmarksのポストを引用した形で投稿画面が開きます','「みんなで1位に」のような票集めの呼びかけはせず、自分の1本として書く','ほかの作品と比べて下げる言い方はしない']},
 ];
+const bestEnd=Date.now()>new Date('2026-12-31T23:59:59+09:00');if(bestEnd)tp.splice(tp.findIndex(t=>t.q),1);
 const tabs=document.getElementById('tabs'),txt=document.getElementById('txt'),post=document.getElementById('post'),cnt=document.getElementById('cnt'),tips=document.getElementById('tips'),tlabel=document.getElementById('tlabel');
 tabs.innerHTML=tp.map((t,i)=>`<button type="button" role="tab" id="tab${i}" aria-selected="${i===0}" data-i="${i}">${t.t}</button>`).join('');
 function wlen(s){let n=0;for(const c of s){n+=/[\u0000-ჿ -‍‐-‟′-‷]/.test(c)?1:2}return n}
-function upd(){const s=txt.value;const w=wlen(s);cnt.textContent=`X の文字数めやす ${w}/280`;cnt.style.color=w>280?'var(--hot)':'';post.href='https://x.com/intent/tweet?text='+encodeURIComponent(s)}
+function upd(){const s=txt.value;const w=wlen(s);cnt.textContent=`X の文字数めやす ${w}/280`;cnt.style.color=w>280?'var(--hot)':'';post.href='https://x.com/intent/tweet?text='+encodeURIComponent(s)+(tp[cur]&&tp[cur].q?'&url='+encodeURIComponent(tp[cur].q):'')}
 let cur=0;
 function show(i){cur=i;tabs.querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',String(+b.dataset.i===i)));txt.value=tp[i].x;post.hidden=!!tp[i].dm;cnt.hidden=!!tp[i].dm;['rvfm','rvec','rvnote'].forEach(id=>document.getElementById(id).hidden=!!tp[i].dm);tlabel.textContent=tp[i].dm?'LINE・DM用の文サンプル':'投稿文サンプル';tips.innerHTML='<h3>書くときのコツ</h3><ul>'+tp[i].tips.concat(['「原作を読んでいなくても」「ダンスをやったことがなくても」「出演者を知らなくても楽しめた」「恋愛映画が苦手な人でも大丈夫」など、観る前のハードルを下げる一言があると、より多くの人に届きやすいです。']).map(t=>`<li>${t}</li>`).join('')+'</ul>';upd()}
 tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(+b.dataset.i)});
 txt.addEventListener('input',upd);
 show(0);
+{const b=document.getElementById('best2026'),bi=tp.findIndex(t=>t.q);if(bestEnd)b.remove();else document.getElementById('bestgo').onclick=()=>{show(bi);document.getElementById('tab'+bi).scrollIntoView({behavior:'smooth',block:'center'})}}
 const toast=document.getElementById('toast');let tt;
 function say(m){toast.textContent=m;toast.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>toast.classList.remove('on'),1800)}
 function cp(el){const v=el.value;const fb=()=>{el.focus();el.select();try{document.execCommand('copy');say('コピーしました')}catch(e){say('選択したので、そのままコピーしてください')}};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(v).then(()=>say('コピーしました'),fb)}else fb()}
