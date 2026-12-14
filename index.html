@@ -685,7 +685,7 @@ const todo=[
   ['r2','映画.comかFilmarksにもレビューを書く','自分の言葉で、点数は正直に。一言だけでも、探している人の背中を押します。作品ページは<a href="https://eiga.com/movie/106383/" target="_blank" rel="noopener">映画.com</a>と<a href="https://filmarks.com/movies/129377" target="_blank" rel="noopener">Filmarks</a>から'],
   ['r3','初めて観た人の感想を広げる','初めて観た人の感想を見つけたらリポスト。初めての人の声が、その次の初めての人に届くかもしれません']]},
  {n:2,h:'友だちや仲間を<wbr>誘う',w:'身の回りの人には、あなたの声がいちばん届く',items:[
-  ['w3','まだ観ていない友だちを1人誘う','映画好きでも、ダンス好きでも、それ以外の友だちでも。「一緒に行こう」は投稿より強い誘いです'],
+  ['w3','まだ観ていない友だちや家族を1人誘う','区分はGで、子どもから大人まで一緒に観られる作品です。映画好きでも、ダンス好きでも、それ以外の人でも。「一緒に行こう」は投稿より強い誘いです'],
   ['g1','部活・サークル・レッスンの仲間を誘う','グループLINEで使える文は「<a href="#ex2">② 誘って観に行く</a>」にあります'],
   ['w2','観た仲間を誘って、2回目を観に行く','1回目とは違うところに目が行きます。観たあとに話すのも楽しいです']]},
  {n:3,h:'映画館に<wbr>声を届ける',w:'上映を続けるかを決めるのは劇場。来る人の数と声が判断材料に',items:[
@@ -739,7 +739,7 @@ tabs.innerHTML=tp.map((t,i)=>`<button type="button" role="tab" id="tab${i}" aria
 function wlen(s){let n=0;for(const c of s){n+=/[\u0000-ჿ -‍‐-‟′-‷]/.test(c)?1:2}return n}
 function upd(){const s=txt.value;const w=wlen(s);cnt.textContent=`X の文字数めやす ${w}/280`;cnt.style.color=w>280?'var(--hot)':'';post.href='https://x.com/intent/tweet?text='+encodeURIComponent(s)}
 let cur=0;
-function show(i){cur=i;tabs.querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',String(+b.dataset.i===i)));txt.value=tp[i].x;post.hidden=!!tp[i].dm;cnt.hidden=!!tp[i].dm;['rvfm','rvec','rvnote'].forEach(id=>document.getElementById(id).hidden=!!tp[i].dm);tlabel.textContent=tp[i].dm?'LINE・DM用の文サンプル':'投稿文サンプル';tips.innerHTML='<h3>書くときのコツ</h3><ul>'+tp[i].tips.map(t=>`<li>${t}</li>`).join('')+'</ul>';upd()}
+function show(i){cur=i;tabs.querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',String(+b.dataset.i===i)));txt.value=tp[i].x;post.hidden=!!tp[i].dm;cnt.hidden=!!tp[i].dm;['rvfm','rvec','rvnote'].forEach(id=>document.getElementById(id).hidden=!!tp[i].dm);tlabel.textContent=tp[i].dm?'LINE・DM用の文サンプル':'投稿文サンプル';tips.innerHTML='<h3>書くときのコツ</h3><ul>'+tp[i].tips.concat(['「原作を読んでいなくても」「ダンスをやったことがなくても」「出演者を知らなくても楽しめた」など、観る前のハードルを下げる一言があると、より多くの人に届きやすいです。']).map(t=>`<li>${t}</li>`).join('')+'</ul>';upd()}
 tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(+b.dataset.i)});
 txt.addEventListener('input',upd);
 show(0);
