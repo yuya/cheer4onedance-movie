@@ -305,6 +305,7 @@ footer li{font-size:14px;margin:.2em 0}
 ul.bl{margin:.4em 0 .9em;padding-left:1.2em}ul.bl li{margin:.25em 0}ul.lead.bl{max-width:none}
 .pri .lks{display:flex;flex-wrap:wrap;gap:2px 14px;margin-top:4px;font-size:14px}.pri .lks a{color:var(--primary-strong);font-weight:700;text-underline-offset:3px}
 .night mark{--mk:#FCF150}
+details.offd{margin-top:24px;border:1px solid var(--line);border-radius:12px;padding:0 14px}details.offd>summary{cursor:pointer;padding:14px 0;font-weight:700}details.offd[open]{padding-bottom:14px}
 details.mo{border-top:1px solid var(--line)}details.mo:last-child{border-bottom:1px solid var(--line)}
 details.mo>summary{cursor:pointer;list-style:none;padding:16px 0;font-weight:700;font-size:17px}
 details.mo>summary::-webkit-details-marker{display:none}
@@ -794,7 +795,7 @@ function render({rows,date}){
  let h=`<ul class="bl note"><li>全国${rows.length}館（上映中${on.length}館・まだ上映していない${off.length}館）。${date?date+'時点、':''}ジョルダンの上映館一覧などをもとに確認したリストです。</li><li>上映は毎週変わるので、送る前に劇場のサイトで確かめてください。</li><li>チェーンの劇場は共通の窓口から送り、本文に劇場名を書きます。</li></ul>`;
  const bar=(id,list)=>`<div class="ctf"><label>地方<select id="${id}R">${regs.filter(g=>list.some(r=>r.reg===g)).map(g=>`<option>${esc(g)}</option>`).join('')}</select></label><label>都道府県<select id="${id}P"></select></label></div><div class="ctw" id="${id}W"><div class="ct" id="${id}"></div><button class="btn k more" type="button" id="${id}M">リストを全部ひらく</button></div>`;
  h+=`<h3 style="margin-top:20px">上映中の劇場（${on.length}館）</h3>`+bar('ctOn',on);
- h+=`<h3 style="margin-top:24px">まだ上映して<wbr>いない劇場（${off.length}館）</h3><ul class="bl note"><li>近くに通える劇場がある人だけ、1人1回、自分の言葉で「ここでも観たい」と届けてください。</li><li>上映を決めるのは劇場と配給です。返事や結果を求めないようにしましょう。</li></ul>`+bar('ctOff',off);
+ h+=`<details class="offd"><summary>近くで上映が終わった・上映がない人へ：まだ上映していない劇場（${off.length}館）</summary><ul class="bl note"><li>近くで観られなくなった人が、通える劇場に1回だけ、自分の言葉で「ここでも観たい」と届けるための参考リストです。</li><li>一度にたくさんの劇場へ送るのはやめましょう。</li><li>上映を決めるのは劇場と配給です。返事や結果を求めないようにしましょう。</li></ul>`+bar('ctOff',off)+`</details>`;
  box.innerHTML=h;
  const wire=(id,list)=>{const sr=document.getElementById(id+'R'),sp=document.getElementById(id+'P'),out=document.getElementById(id);
   const fillP=()=>{const ps=[...new Set(list.filter(r=>r.reg===sr.value).map(r=>r.pref))];sp.innerHTML='<option value="">すべて</option>'+ps.map(p=>`<option>${esc(p)}</option>`).join('')};
