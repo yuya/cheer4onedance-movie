@@ -168,6 +168,7 @@ nav.scroll a{flex:none;text-decoration:none;font-weight:700;font-size:14px;paddi
 .btn.b{background:var(--deep);color:#fff}
 .btn.k{background:var(--ink);color:var(--bg)}
 .cnt{font-size:13px;color:var(--sub)}
+.yk{display:inline-block;margin-left:6px;padding:1px 6px;border-radius:4px;font-size:11px;font-weight:700;line-height:1.5;background:#FFF1C9;color:#7A5200;vertical-align:1px;white-space:nowrap}
 .tips h3{font-size:18px;margin-bottom:6px}
 .tips ul{margin:0;padding-left:1.2em}
 .tips li{margin:.3em 0}
@@ -792,15 +793,19 @@ function parse(md){
  return {rows,date:d?d[1]:''};
 }
 function table(rs,showPref){
- return `<table><thead><tr><th>劇場</th><th>送り先</th><th>Xアカウント</th><th>備考</th></tr></thead><tbody>${rs.map(r=>`<tr><th scope="row">${r.u?`<a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.n)}</a>`:esc(r.n)}<small>${esc(r.pref)}</small></th><td data-l="送り先">${cell(r.q,'c')}</td><td data-l="X">${cell(r.x,'x')}</td><td data-l="備考">${r.b?cell(r.b,'b'):''}</td></tr>`).join('')}</tbody></table>`;
+ return `<table><thead><tr><th>劇場</th><th>送り先</th><th>Xアカウント</th><th>備考</th></tr></thead><tbody>${rs.map(r=>`<tr><th scope="row">${r.u?`<a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.n)}</a>`:esc(r.n)}${r.v===null?'<span class="yk">要確認</span>':''}<small>${esc(r.pref)}</small></th><td data-l="送り先">${cell(r.q,'c')}</td><td data-l="X">${cell(r.x,'x')}</td><td data-l="備考">${r.b?cell(r.b,'b'):''}</td></tr>`).join('')}</tbody></table>`;
 }
-function render({rows,date}){
+function md(s){const d=new Date(s+'T00:00:00');return `${d.getMonth()+1}/${d.getDate()}（${'日月火水木金土'[d.getDay()]}）`}
+function render({rows,per}){
  const regs=[...new Set(rows.map(r=>r.reg))];
- const on=rows.filter(r=>r.on),off=rows.filter(r=>!r.on);
- let h=`<ul class="bl note"><li>全国${rows.length}館（上映中${on.length}館・まだ上映していない${off.length}館）。${date?date+'時点、':''}ジョルダンの上映館一覧などをもとに確認したリストです。</li><li>上映は毎週変わるので、送る前に劇場のサイトで確かめてください。</li><li>チェーンの劇場は共通の窓口から送り、本文に劇場名を書きます。</li></ul>`;
+ const on=rows.filter(r=>r.v!==false),off=rows.filter(r=>r.v===false);
+ const nT=on.filter(r=>r.v===true).length,nN=on.length-nT;
+ const cnt=[nT?`上映中${nT}館`:'',nN?`要確認${nN}館`:''].filter(Boolean).join('・'),cnt2=[nT||!nN?`${nT}館`:'',nN?`要確認${nN}館`:''].filter(Boolean).join('・');
+ const ck=per&&per.checked?`${per.checked.replace(/^\d+-0?(\d+)-0?(\d+)$/,'$1/$2')}確認`:'';
+ let h=`<ul class="bl note">`+(per?(per.stale?`<li><b>上映状況の確認日: ${ck.replace('確認','')}（最新週の情報は準備中です）</b>。下のリストは前の週のものなので、上映中だった劇場はすべて「要確認」にしています。</li>`:`<li>${md(per.from)}〜${md(per.to)}の上映状況です（${ck}）。MOVIE WALKER、劇場・チェーンの公式サイト、ジョルダンの上映館一覧などをもとに確認しています。</li>`):'')+`<li>全国${rows.length}館（${cnt}・上映していない${off.length}館）。</li>`+(nN?`<li>「要確認」は、この週の上映がまだ確認できていない劇場です。上映が続いていることも多いので、劇場のサイトで確かめてください。</li>`:'')+`<li>上映は毎週変わるので、送る前に劇場のサイトで確かめてください。</li><li>チェーンの劇場は共通の窓口から送り、本文に劇場名を書きます。</li></ul>`;
  const bar=(id,list)=>`<div class="ctf"><label>地方<select id="${id}R">${regs.filter(g=>list.some(r=>r.reg===g)).map(g=>`<option>${esc(g)}</option>`).join('')}</select></label><label>都道府県<select id="${id}P"></select></label></div><div class="ctw" id="${id}W"><div class="ct" id="${id}"></div><button class="btn k more" type="button" id="${id}M">リストを全部ひらく</button></div>`;
- h+=`<h3 style="margin-top:20px">上映中の劇場（${on.length}館）</h3>`+bar('ctOn',on);
- h+=`<details class="offd"><summary>近くで上映が終わった・上映がない人へ：まだ上映していない劇場（${off.length}館）</summary><ul class="bl note"><li>近くで観られなくなった人が、通える劇場に1回だけ、自分の言葉で「ここでも観たい」と届けるための参考リストです。</li><li>一度にたくさんの劇場へ送るのはやめましょう。</li><li>上映を決めるのは劇場と配給です。返事や結果を求めないようにしましょう。</li></ul>`+bar('ctOff',off)+`</details>`;
+ h+=`<h3 style="margin-top:20px">上映中の劇場<span class="nb">（${cnt2}）</span></h3>`+bar('ctOn',on);
+ h+=`<details class="offd"><summary>近くで上映が終わった・上映がない人へ：上映していない劇場（${off.length}館）</summary><ul class="bl note"><li>近くで観られなくなった人が、通える劇場に1回だけ、自分の言葉で「ここでも観たい」と届けるための参考リストです。</li><li>一度にたくさんの劇場へ送るのはやめましょう。</li><li>上映を決めるのは劇場と配給です。返事や結果を求めないようにしましょう。</li></ul>`+bar('ctOff',off)+`</details>`;
  box.innerHTML=h;
  const wire=(id,list)=>{const sr=document.getElementById(id+'R'),sp=document.getElementById(id+'P'),out=document.getElementById(id);
   const fillP=()=>{const ps=[...new Set(list.filter(r=>r.reg===sr.value).map(r=>r.pref))];sp.innerHTML='<option value="">すべて</option>'+ps.map(p=>`<option>${esc(p)}</option>`).join('')};
@@ -812,13 +817,21 @@ function render({rows,date}){
  wire('ctOn',on);wire('ctOff',off);
 }
 
-(async()=>{try{const r=await fetch('theaters.json',{cache:'no-store'});const j=await r.json();const st={};
- try{const s=await fetch('status.json',{cache:'no-store'});if(s.ok){const o=(await s.json()).showing||{};for(const k in o)st[k]=o[k]?'上映中':'非上映'}}catch(e){}
+// status.json：今日を含む上映週（金〜木）を選ぶ。最後の週より後なら、最後の週を全館「要確認」として使う
+function pickPeriod(o){const ps=(o.periods||[]).slice().sort((a,b)=>a.from<b.from?-1:1);if(!ps.length)return null;
+ const d=new Date(),p2=n=>String(n).padStart(2,'0'),today=`${d.getFullYear()}-${p2(d.getMonth()+1)}-${p2(d.getDate())}`;
+ let p=ps.find(x=>x.from<=today&&today<=x.to),stale=false;
+ if(!p){if(today>ps[ps.length-1].to){p=ps[ps.length-1];stale=true}else p=ps[0]}
+ const scr={};for(const k in p.screening)scr[k]=stale&&p.screening[k]!==false?null:p.screening[k];
+ return {from:p.from,to:p.to,checked:o.checked||'',stale,screening:scr}}
+(async()=>{try{const r=await fetch('theaters.json',{cache:'no-store'});const j=await r.json();
+ let per=null;try{const s=await fetch('status.json',{cache:'no-store'});if(s.ok)per=pickPeriod(await s.json())}catch(e){}
+ const sc=per?per.screening:{};
  const J=a=>(a||[]).join('／');
  const rows=j.theaters.map(t=>{const ch=(t.chain&&j.chains[t.chain])||{};const cx=(ch.x||[]).map(u=>u+'（チェーン共通）'),cq=t.contact.length?[]:(ch.contact||[]).map(u=>u+'（チェーン共通）');
   if(!t.contact.length&&!cq.length&&ch.note){const n=ch.note.find(s=>s.startsWith('問い合わせ: ')&&!s.startsWith('問い合わせ: 未確認'));if(n)cq.push(n.slice(7)+'（チェーン共通）')}
-  return {reg:t.region,pref:t.prefecture,n:t.name,u:/^https?:\/\//.test(t.site||'')?t.site:'',on:st[t.name]==='上映中',k:t.chain||'独立系',x:J([...t.x,...cx]),q:J([...t.contact,...cq]),b:t.note||''}});
- if(rows.length){render({rows,date:j.checked||''});return}}catch(e){}
+  return {reg:t.region,pref:t.prefecture,n:t.name,u:/^https?:\/\//.test(t.site||'')?t.site:'',v:t.name in sc?sc[t.name]:null,k:t.chain||'独立系',x:J([...t.x,...cx]),q:J([...t.contact,...cq]),b:t.note||''}});
+ if(rows.length){render({rows,per});return}}catch(e){}
  box.innerHTML='<p class="note">劇場リストを読み込めませんでした。ページを開き直してみてください。</p>'})();
 })();
 </script>
