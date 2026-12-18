@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-17",
+  "checked": "2026-12-19",
   "note": "periodsは映画の上映週（金曜〜木曜）ごとの上映状況。screeningのキーはtheaters.jsonのnameと一致。true=上映中、false=上映していない（終了明示を含む）、null=未確認（終了と断定しない）。LPは今日の日付を含む期間を選んで表示する。",
   "periods": [
     {
@@ -469,6 +469,7 @@
         "山口情報芸術センター": false,
         "MOVIX周南": false,
         "萩ツインシネマ": false,
+        "シネマ・ヌーヴェル": false,
         "イオンシネマ徳島": true,
         "シネマサンシャイン北島": true,
         "ufotable CINEMA": false,
@@ -1023,6 +1024,7 @@
         "山口情報芸術センター": false,
         "MOVIX周南": false,
         "萩ツインシネマ": false,
+        "シネマ・ヌーヴェル": true,
         "イオンシネマ徳島": false,
         "シネマサンシャイン北島": false,
         "ufotable CINEMA": false,
