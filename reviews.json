@@ -1,0 +1,34 @@
+{
+  "checked": "2026-12-25",
+  "note": "映画『ワンダンス』のレビューサイト数値。checked時点で各サイトに表示されていた値。レビュー本文・画像は含まない。",
+  "sources": {
+    "eiga_com": {
+      "distribution": {
+        "1.0": 0,
+        "2.0": 1,
+        "3.0": 4,
+        "4.0": 23,
+        "5.0": 72
+      },
+      "name": "映画.com",
+      "reviews": 315,
+      "score": 4.5,
+      "score_max": 5.0,
+      "url": "https://eiga.com/movie/106383/review/"
+    },
+    "filmarks": {
+      "clips": 2573,
+      "distribution": {
+        "1.0-2.0": 1,
+        "2.1-3.0": 6,
+        "3.1-4.0": 50,
+        "4.1-5.0": 43
+      },
+      "name": "Filmarks",
+      "reviews": 1633,
+      "score": 4.0,
+      "score_max": 5.0,
+      "url": "https://filmarks.com/movies/129377"
+    }
+  }
+}

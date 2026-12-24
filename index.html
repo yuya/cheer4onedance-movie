@@ -458,8 +458,8 @@ ul.bl.note{color:color-mix(in srgb,var(--sub) 72%,transparent)}
   </div>
  </div>
  <div class="in facts">
-  <div><b>4.5点</b><span><a href="https://eiga.com/movie/106383/" target="_blank" rel="noopener">映画.com</a><br>ユーザー評価</span><small>281件･12/14時点</small></div>
-  <div><b>★4.1</b><span><a href="https://filmarks.com/movies/129377" target="_blank" rel="noopener">Filmarks</a><br>平均スコア</span><small>1417件･12/14時点</small></div>
+  <div data-rv="eiga_com"><b>4.5点</b><span><a href="https://eiga.com/movie/106383/" target="_blank" rel="noopener">映画.com</a><br>ユーザー評価</span><small>315件･12/25時点</small></div>
+  <div data-rv="filmarks"><b>★4.0</b><span><a href="https://filmarks.com/movies/129377" target="_blank" rel="noopener">Filmarks</a><br>平均スコア</span><small>1633件･12/25時点</small></div>
   <div><b>2位</b><span><a href="https://filmarks.com/movies/129377" target="_blank" rel="noopener">Filmarks</a><br>初日満足度</span><small><a href="https://happinet-phantom.com/wandance/" target="_blank" rel="noopener">公式サイト</a>より</small></div>
   
  </div>
@@ -936,6 +936,13 @@ const run=()=>{const w=document.createTreeWalker(document.body,NodeFilter.SHOW_T
 const ns=[];while(w.nextNode())ns.push(w.currentNode);
 ns.forEach(n=>{const t=n.nodeValue;RE.lastIndex=0;if(!RE.test(t))return;const f=document.createDocumentFragment();let i=0;t.replace(RE,(m,o)=>{f.append(t.slice(i,o));const c=document.createElement('code');c.className='ht';c.textContent=m;f.append(c);i=o+m.length;return m});f.append(t.slice(i));n.replaceWith(f)})};
 document.readyState==='complete'?setTimeout(run,300):addEventListener('load',()=>setTimeout(run,300))})();
+</script>
+<script>
+// reviews.json：ページ上部のスコア・件数・確認日。読めないときはHTMLに書いてある数値のまま
+fetch('reviews.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(o=>{const m=o&&/^\d+-0?(\d+)-0?(\d+)$/.exec(o.checked);if(!m)return;
+ for(const [k,f] of [['eiga_com',v=>v+'点'],['filmarks',v=>'★'+v]]){const v=o.sources&&o.sources[k],e=document.querySelector(`[data-rv="${k}"]`);
+  if(!v||!e||!Number.isFinite(v.score)||!Number.isFinite(v.reviews))continue;
+  e.querySelector('b').textContent=f(v.score.toFixed(1));e.querySelector('small').textContent=`${v.reviews}件･${m[1]}/${m[2]}時点`}}).catch(()=>{});
 </script>
 </body>
 </html>
