@@ -368,7 +368,9 @@ details.mo>section{padding-top:24px;padding-bottom:40px}
 body>details.mo>summary{padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
 body>details.mo>section{padding-left:max(5vw,16px)!important;padding-right:max(5vw,16px)!important}
 nav.scroll .sx>a:first-child{margin-left:auto}nav.scroll .sx>a:last-child{margin-right:auto}
-#ctx .ctw.open .ct{max-height:none;overflow:visible}
+#ctx .ctw.open .ct,#ctx .ctw.short .ct{max-height:none;overflow:visible}
+/* 8館以下、または1画面におさまるリストは、そのまま全部見せる（ボタンなし） */
+#ctx .ctw.short .more{display:none}.ctw.short .ct.vf{-webkit-mask-image:none;mask-image:none}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 code.ht{margin:0 .2em;vertical-align:baseline;white-space:nowrap}
 .night code.ht{color:#9CC0FF;background:rgba(156,192,255,.1);border-color:rgba(156,192,255,.35)}
@@ -805,20 +807,23 @@ function render({rows,per}){
  const nT=on.filter(r=>r.v===true).length,nN=on.length-nT;
  const cnt=[nT?`上映中${nT}館`:'',nN?`要確認${nN}館`:''].filter(Boolean).join('・'),cnt2=[nT||!nN?`${nT}館`:'',nN?`要確認${nN}館`:''].filter(Boolean).join('・');
  const ck=per&&per.checked?`${per.checked.replace(/^\d+-0?(\d+)-0?(\d+)$/,'$1/$2')}確認`:'';
- let h=`<ul class="bl note">`+(per?(per.stale?`<li><b>上映状況の確認日: ${ck.replace('確認','')}（最新週の情報は準備中です）</b>。下のリストは前の週のものなので、上映中だった劇場はすべて「要確認」にしています。</li>`:`<li>${md(per.from)}〜${md(per.to)}の上映状況です（${ck}）。MOVIE WALKER、劇場・チェーンの公式サイト、ジョルダンの上映館一覧などをもとに確認しています。</li>`):'')+`<li>全国${rows.length}館（${cnt}${soon.length?`・これから上映${soon.length}館`:''}・上映が終わった${was.length}館・これまで上映がなかった${nev.length}館）。</li>`+(nN?`<li>「要確認」は、この週の上映がまだ確認できていない劇場です。上映が続いていることも多いので、劇場のサイトで確かめてください。</li>`:'')+`<li>上映は毎週変わるので、送る前に劇場のサイトで確かめてください。</li><li>チェーンの劇場は共通の窓口から送り、本文に劇場名を書きます。</li></ul>`;
+ let h=`<ul class="bl note">`+(per?(per.stale?`<li><b>上映状況の確認日: ${ck.replace('確認','')}（最新週の情報は準備中です）</b>。下のリストは前の週のものなので、上映中だった劇場はすべて「要確認」にしています。</li>`:`<li>${md(per.from)}〜${md(per.to)}の上映状況です（${ck}）。MOVIE WALKER、劇場・チェーンの公式サイト、ジョルダンの上映館一覧などをもとに確認しています。</li>`):'')+`<li>全国${rows.length}館（${cnt}${soon.length?`・これから上映${soon.length}館`:''}・これまで上映がなかった${nev.length}館・上映が終わった${was.length}館）。</li>`+(nN?`<li>「要確認」は、この週の上映がまだ確認できていない劇場です。上映が続いていることも多いので、劇場のサイトで確かめてください。</li>`:'')+`<li>上映は毎週変わるので、送る前に劇場のサイトで確かめてください。</li><li>チェーンの劇場は共通の窓口から送り、本文に劇場名を書きます。</li></ul>`;
  const bar=(id,list)=>`<div class="ctf"><label>地方<select id="${id}R">${regs.filter(g=>list.some(r=>r.reg===g)).map(g=>`<option>${esc(g)}</option>`).join('')}</select></label><label>都道府県<select id="${id}P"></select></label></div><div class="ctw" id="${id}W"><div class="ct" id="${id}"></div><button class="btn k more" type="button" id="${id}M">リストを全部ひらく</button></div>`;
  h+=`<h3 style="margin-top:20px">上映中の劇場<span class="nb">（${cnt2}）</span></h3>`+bar('ctOn',on);
  if(soon.length)h+=`<h3 style="margin-top:28px">これから上映する劇場<span class="nb">（${soon.length}館）</span></h3><ul class="bl">${soon.map(r=>`<li><b>${md(r.soon)}から</b>　${r.u?`<a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.n)}</a>`:esc(r.n)}（${esc(r.pref)}）</li>`).join('')}</ul>`;
- if(was.length)h+=`<h3 style="margin-top:28px">上映が終わった劇場<span class="nb">（${was.length}館）</span></h3><ul class="bl note"><li>一度『ワンダンス』を上映した劇場です。通っている劇場があれば、「もう一度ここで観たい」と自分の言葉で1回だけ届けてみてください。</li><li>一度にたくさんの劇場へ送るのはやめましょう。</li><li>上映を決めるのは劇場と配給です。返事や結果を求めないようにしましょう。</li></ul>`+bar('ctWas',was);
- if(nev.length)h+=`<details class="offd"><summary>これまで上映がなかった劇場<span class="nb">（${nev.length}館）</span></summary><ul class="bl note"><li>公開日（11/27）からの上映館の一覧などに、『ワンダンス』の上映が見当たらなかった劇場です。</li><li>近くに上映した劇場がない人が、通える劇場に1回だけ「ここでも観たい」と届けるための参考リストです。</li></ul>`+bar('ctNev',nev)+`</details>`;
+ if(nev.length)h+=`<h3 style="margin-top:28px">これまで上映がなかった劇場<span class="nb">（${nev.length}館）</span></h3><ul class="bl note"><li>公開日（11/27）からの上映館の一覧などに、『ワンダンス』の上映が見当たらなかった劇場です。</li><li>通える劇場があれば、「ここでも観たい」と自分の言葉で1回だけ届けてみてください。</li><li>一度にたくさんの劇場へ送るのはやめましょう。</li><li>上映を決めるのは劇場と配給です。返事や結果を求めないようにしましょう。</li></ul>`+bar('ctNev',nev);
+ if(was.length)h+=`<details class="offd"><summary>上映が終わった劇場<span class="nb">（${was.length}館）</span></summary><ul class="bl note"><li>一度『ワンダンス』を上映した劇場です。通っている劇場があれば、「もう一度ここで観たい」と自分の言葉で1回だけ届けてみてください。</li></ul>`+bar('ctWas',was)+`</details>`;
  box.innerHTML=h;
- const wire=(id,list)=>{const sr=document.getElementById(id+'R'),sp=document.getElementById(id+'P'),out=document.getElementById(id);
+ const wire=(id,list)=>{const sr=document.getElementById(id+'R'),sp=document.getElementById(id+'P'),out=document.getElementById(id),w=document.getElementById(id+'W');let iw=innerWidth,n=0;
   const fillP=()=>{const ps=[...new Set(list.filter(r=>r.reg===sr.value).map(r=>r.pref))];sp.innerHTML='<option value="">すべて</option>'+ps.map(p=>`<option>${esc(p)}</option>`).join('')};
-  const show=()=>{const rs=list.filter(r=>r.reg===sr.value&&(!sp.value||r.pref===sp.value));out.innerHTML=`<p class="cnt" style="padding:10px 14px;margin:0">${rs.length}館</p>`+table(rs,true)};
+  const show=()=>{const rs=list.filter(r=>r.reg===sr.value&&(!sp.value||r.pref===sp.value));out.innerHTML=`<p class="cnt" style="padding:10px 14px;margin:0">${rs.length}館</p>`+table(rs,true);n=rs.length;fit()};
+  const fit=()=>{const f=out.scrollHeight;if(f)w.classList.toggle('short',n<=8||f<=Math.max(480,innerHeight*.9))};
   sr.addEventListener('change',()=>{fillP();show()});sp.addEventListener('change',show);
   const kanto=[...sr.options].findIndex(o=>o.value==='関東');if(kanto>=0)sr.selectedIndex=kanto;
   fillP();const tk=[...sp.options].findIndex(o=>o.value==='東京都');if(tk>=0)sp.selectedIndex=tk;show();
-  const w=document.getElementById(id+'W'),mb=document.getElementById(id+'M');mb.addEventListener('click',()=>{const o=w.classList.toggle('open');mb.textContent=o?'もとに戻す':'リストを全部ひらく';if(!o)w.scrollIntoView({block:'start'})})};
+  // 閉じている間は高さを測れないので、開いたとき・幅が変わったとき・フォントが入ったときに測り直す（スマホのバーの出入りでは動かさない）
+  document.addEventListener('toggle',fit,true);addEventListener('resize',()=>{if(innerWidth!==iw){iw=innerWidth;fit()}});document.fonts&&document.fonts.ready.then(fit);
+  const mb=document.getElementById(id+'M');mb.addEventListener('click',()=>{const o=w.classList.toggle('open');mb.textContent=o?'もとに戻す':'リストを全部ひらく';if(!o)w.scrollIntoView({block:'start'})})};
  wire('ctOn',on);if(was.length)wire('ctWas',was);if(nev.length)wire('ctNev',nev);
 }
 
