@@ -3,7 +3,8 @@
   "note": "periodsは映画の上映週（金曜〜木曜）ごとの上映状況。screeningのキーはtheaters.jsonのnameと一致。true=上映中、false=上映していない（終了明示を含む）、null=未確認（終了と断定しない）。LPは今日の日付を含む期間を選んで表示する。",
   "past": [
     "ソラリス",
-    "TOHOシネマズ錦糸町（オリナス）"
+    "TOHOシネマズ錦糸町（オリナス）",
+    "サザンプレックス"
   ],
   "upcoming": {
     "一関シネプラザ": "2027-01-01",
@@ -562,7 +563,7 @@
         "ミハマ7プレックス": false,
         "シアタードーナツ・オキナワ": false,
         "よしもと南の島パニパニシネマ": false,
-        "CINEMA RYCOM": false
+        "CINEMA RYCOM": true
       }
     },
     {

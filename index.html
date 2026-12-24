@@ -641,7 +641,7 @@ ul.bl.note{color:color-mix(in srgb,var(--sub) 72%,transparent)}
  <div class="in status">
   <div>
    <h2 data-en="NOW">上映が<wbr>長く続くために</h2>
-   <ul class="bl lead"><li>11月27日の公開から、レビューの点数はずっと高いままです。</li><li>上映をいつまで続けるかは、劇場と配給が、観に来る人の様子を見ながら決めていくものだと思います。</li></ul>
+   <ul class="bl lead"><li>公開から約<span data-rs="months">1</span>か月たっても、Filmarksは<span data-rs="filmarks">★4.0</span>、映画.comは<span data-rs="eiga_com">4.5点</span>です（<span data-rs="date">12月25日</span>時点）。</li><li>上映をいつまで続けるかは、劇場と配給が、観に来る人の様子を見ながら決めていくものだと思います。</li></ul>
   </div>
   <div>
    <h3>「続けよう」と<wbr>思ってもらえそうなこと<wbr><span class="nb">（私の考えです）</span></h3>
@@ -938,11 +938,13 @@ ns.forEach(n=>{const t=n.nodeValue;RE.lastIndex=0;if(!RE.test(t))return;const f=
 document.readyState==='complete'?setTimeout(run,300):addEventListener('load',()=>setTimeout(run,300))})();
 </script>
 <script>
-// reviews.json：ページ上部のスコア・件数・確認日。読めないときはHTMLに書いてある数値のまま
+// reviews.json：ページ上部のスコア・件数・確認日と、「上映が長く続くために」の点数の文。読めないときはHTMLに書いてある数値のまま
 fetch('reviews.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(o=>{const m=o&&/^\d+-0?(\d+)-0?(\d+)$/.exec(o.checked);if(!m)return;
+ const rs=(k,t)=>document.querySelectorAll(`[data-rs="${k}"]`).forEach(e=>e.textContent=t),got={};
  for(const [k,f] of [['eiga_com',v=>v+'点'],['filmarks',v=>'★'+v]]){const v=o.sources&&o.sources[k],e=document.querySelector(`[data-rv="${k}"]`);
   if(!v||!e||!Number.isFinite(v.score)||!Number.isFinite(v.reviews))continue;
-  e.querySelector('b').textContent=f(v.score.toFixed(1));e.querySelector('small').textContent=`${v.reviews}件･${m[1]}/${m[2]}時点`}}).catch(()=>{});
+  const t=f(v.score.toFixed(1));e.querySelector('b').textContent=got[k]=t;e.querySelector('small').textContent=`${v.reviews}件･${m[1]}/${m[2]}時点`}
+ const mo=Math.max(1,Math.floor(((Date.parse(o.checked)-Date.parse('2026-11-27'))/864e5+7)/30));if(got.eiga_com&&got.filmarks&&mo>0){for(const k in got)rs(k,got[k]);rs('months',mo);rs('date',`${m[1]}月${m[2]}日`)}}).catch(()=>{});
 </script>
 </body>
 </html>
