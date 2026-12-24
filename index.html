@@ -801,13 +801,14 @@ function reqTop(rows,per){const n=rows.filter(r=>r.v===true).length,u=rows.filte
  document.getElementById('reqD').textContent=`${md(per.from)}〜${md(per.to)}の上映館です${u?`（ほかに要確認${u}館）`:''}。`}
 function render({rows,per}){
  const regs=[...new Set(rows.map(r=>r.reg))];
- const on=rows.filter(r=>r.v!==false),off=rows.filter(r=>r.v===false),was=off.filter(r=>r.was),nev=off.filter(r=>!r.was);
+ const on=rows.filter(r=>r.v!==false),soon=rows.filter(r=>r.v===false&&r.soon).sort((a,b)=>a.soon<b.soon?-1:1),off=rows.filter(r=>r.v===false&&!r.soon),was=off.filter(r=>r.was),nev=off.filter(r=>!r.was);
  const nT=on.filter(r=>r.v===true).length,nN=on.length-nT;
  const cnt=[nT?`上映中${nT}館`:'',nN?`要確認${nN}館`:''].filter(Boolean).join('・'),cnt2=[nT||!nN?`${nT}館`:'',nN?`要確認${nN}館`:''].filter(Boolean).join('・');
  const ck=per&&per.checked?`${per.checked.replace(/^\d+-0?(\d+)-0?(\d+)$/,'$1/$2')}確認`:'';
- let h=`<ul class="bl note">`+(per?(per.stale?`<li><b>上映状況の確認日: ${ck.replace('確認','')}（最新週の情報は準備中です）</b>。下のリストは前の週のものなので、上映中だった劇場はすべて「要確認」にしています。</li>`:`<li>${md(per.from)}〜${md(per.to)}の上映状況です（${ck}）。MOVIE WALKER、劇場・チェーンの公式サイト、ジョルダンの上映館一覧などをもとに確認しています。</li>`):'')+`<li>全国${rows.length}館（${cnt}・上映が終わった${was.length}館・上映の記録を確認できていない${nev.length}館）。</li>`+(nN?`<li>「要確認」は、この週の上映がまだ確認できていない劇場です。上映が続いていることも多いので、劇場のサイトで確かめてください。</li>`:'')+`<li>上映は毎週変わるので、送る前に劇場のサイトで確かめてください。</li><li>チェーンの劇場は共通の窓口から送り、本文に劇場名を書きます。</li></ul>`;
+ let h=`<ul class="bl note">`+(per?(per.stale?`<li><b>上映状況の確認日: ${ck.replace('確認','')}（最新週の情報は準備中です）</b>。下のリストは前の週のものなので、上映中だった劇場はすべて「要確認」にしています。</li>`:`<li>${md(per.from)}〜${md(per.to)}の上映状況です（${ck}）。MOVIE WALKER、劇場・チェーンの公式サイト、ジョルダンの上映館一覧などをもとに確認しています。</li>`):'')+`<li>全国${rows.length}館（${cnt}${soon.length?`・これから上映${soon.length}館`:''}・上映が終わった${was.length}館・上映の記録を確認できていない${nev.length}館）。</li>`+(nN?`<li>「要確認」は、この週の上映がまだ確認できていない劇場です。上映が続いていることも多いので、劇場のサイトで確かめてください。</li>`:'')+`<li>上映は毎週変わるので、送る前に劇場のサイトで確かめてください。</li><li>チェーンの劇場は共通の窓口から送り、本文に劇場名を書きます。</li></ul>`;
  const bar=(id,list)=>`<div class="ctf"><label>地方<select id="${id}R">${regs.filter(g=>list.some(r=>r.reg===g)).map(g=>`<option>${esc(g)}</option>`).join('')}</select></label><label>都道府県<select id="${id}P"></select></label></div><div class="ctw" id="${id}W"><div class="ct" id="${id}"></div><button class="btn k more" type="button" id="${id}M">リストを全部ひらく</button></div>`;
  h+=`<h3 style="margin-top:20px">上映中の劇場<span class="nb">（${cnt2}）</span></h3>`+bar('ctOn',on);
+ if(soon.length)h+=`<h3 style="margin-top:28px">これから上映する劇場<span class="nb">（${soon.length}館）</span></h3><ul class="bl">${soon.map(r=>`<li><b>${md(r.soon)}から</b>　${r.u?`<a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.n)}</a>`:esc(r.n)}（${esc(r.pref)}）</li>`).join('')}</ul>`;
  if(was.length)h+=`<h3 style="margin-top:28px">上映が終わった劇場<span class="nb">（${was.length}館）</span></h3><ul class="bl note"><li>一度『ワンダンス』を上映した劇場です。通っている劇場があれば、「もう一度ここで観たい」と自分の言葉で1回だけ届けてみてください。</li><li>一度にたくさんの劇場へ送るのはやめましょう。</li><li>上映を決めるのは劇場と配給です。返事や結果を求めないようにしましょう。</li></ul>`+bar('ctWas',was);
  if(nev.length)h+=`<details class="offd"><summary>上映の記録を確認できていない劇場<span class="nb">（${nev.length}館）</span></summary><ul class="bl note"><li>これまでに『ワンダンス』を上映した記録を確認できていない劇場です。公開直後に上映していた劇場が混ざっていることがあります。</li><li>近くに上映した劇場がない人が、通える劇場に1回だけ「ここでも観たい」と届けるための参考リストです。</li></ul>`+bar('ctNev',nev)+`</details>`;
  box.innerHTML=h;
@@ -829,14 +830,16 @@ function pickPeriod(o){const ps=(o.periods||[]).slice().sort((a,b)=>a.from<b.fro
  const scr={};for(const k in p.screening)scr[k]=stale&&p.screening[k]!==false?null:p.screening[k];
  // 今日までの週で一度でも上映中だった劇場。past には periods より前に終わった劇場名を入れる
  const was=new Set(o.past||[]);ps.filter(x=>x.from<=today).forEach(x=>{for(const k in x.screening)if(x.screening[k]===true)was.add(k)});
- return {from:p.from,to:p.to,checked:o.checked||'',stale,screening:scr,was}}
+ // これから上映する劇場。上映開始日を過ぎても、その日を含む週のデータがまだなければ「要確認」にする
+ const soon=o.upcoming||{};for(const k in soon)if(soon[k]<=today&&soon[k]>p.to&&scr[k]===false)scr[k]=null;
+ return {from:p.from,to:p.to,checked:o.checked||'',stale,screening:scr,was,soon,today}}
 (async()=>{try{const r=await fetch('theaters.json',{cache:'no-store'});const j=await r.json();
  let per=null;try{const s=await fetch('status.json',{cache:'no-store'});if(s.ok)per=pickPeriod(await s.json())}catch(e){}
  const sc=per?per.screening:{};
  const J=a=>(a||[]).join('／');
  const rows=j.theaters.map(t=>{const ch=(t.chain&&j.chains[t.chain])||{};const cx=(ch.x||[]).map(u=>u+'（チェーン共通）'),cq=t.contact.length?[]:(ch.contact||[]).map(u=>u+'（チェーン共通）');
   if(!t.contact.length&&!cq.length&&ch.note){const n=ch.note.find(s=>s.startsWith('問い合わせ: ')&&!s.startsWith('問い合わせ: 未確認'));if(n)cq.push(n.slice(7)+'（チェーン共通）')}
-  return {reg:t.region,pref:t.prefecture,n:t.name,u:/^https?:\/\//.test(t.site||'')?t.site:'',v:t.name in sc?sc[t.name]:null,was:!!per&&per.was.has(t.name),k:t.chain||'独立系',x:J([...t.x,...cx]),q:J([...t.contact,...cq]),b:t.note||''}});
+  return {reg:t.region,pref:t.prefecture,n:t.name,u:/^https?:\/\//.test(t.site||'')?t.site:'',v:t.name in sc?sc[t.name]:null,was:!!per&&per.was.has(t.name),soon:per&&per.soon[t.name]>per.today?per.soon[t.name]:'',k:t.chain||'独立系',x:J([...t.x,...cx]),q:J([...t.contact,...cq]),b:t.note||''}});
  if(rows.length){reqTop(rows,per);render({rows,per});return}}catch(e){}
  box.innerHTML='<p class="note">劇場リストを読み込めませんでした。ページを開き直してみてください。</p>'})();
 })();
