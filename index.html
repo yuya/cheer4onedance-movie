@@ -64,6 +64,7 @@ p{margin:.4em 0 .9em}
 small,.note{font-size:13px;color:var(--sub)}
 
 /* hero */
+.askbox{margin:18px 0 0;padding:16px;border-radius:16px;background:#fff;box-shadow:inset 0 0 0 2px var(--primary);color:var(--hero-ink)}.hero .askbox p{margin:0}.askbox .n{font-weight:800;font-size:19px;line-height:1.4}.askbox .n b{font-size:34px;color:#D81B72;margin:0 .08em}.hero .askbox .d{margin:6px 0 14px;font-size:14px;line-height:1.7;color:var(--hero-sub)}.askbox .btn{display:flex;background:#1A66E8;color:#fff}.hero .askbox .s{margin-top:10px;font-size:12px;color:var(--hero-sub)}
 .sched{display:flex;align-items:center;gap:10px;margin:14px 0 0;padding:10px 14px;border-radius:12px;background:#fff;box-shadow:inset 0 0 0 1.5px var(--line);color:var(--hero-ink);text-decoration:none;font-size:14px;line-height:1.4;max-width:460px}.sched img{flex:none;width:20px;height:20px;border-radius:4px}.sched span{flex:1}.sched small{display:block;color:var(--hero-sub);font-size:12px}.sched b{font-weight:800}.sched i{font-style:normal;font-weight:800;color:var(--primary)}
 
 .hero{background:linear-gradient(160deg,#F7FDFF 0%,#DDF4FF 55%,#E7E9FF 100%);color:var(--hero-ink);border-bottom:1px solid #C9D9F2;padding-top:clamp(20px,3vw,36px)}
@@ -426,9 +427,10 @@ ul.bl.note{color:color-mix(in srgb,var(--sub) 72%,transparent)}
    <span class="tag">いちファンが作った非公式ガイド</span>
    <h1>ずっと、もっと、<br>大スクリーンで<br>映画<em>ワンダンス</em>を。</h1>
    <p class="slogan">この熱量を、もっと遠くまで。</p>
-   <p>はじめに、<a href="https://happinet-phantom.com/wandance/" target="_blank" rel="noopener">映画『ワンダンス』</a>は、大大大大大傑作だと思っています。実際観た人たちの評価も高く、ファンの熱量も高いです。<span class="pb"></span>ただ、各映画館での上映回数は少しずつ減ってきています。<span class="pb"></span>皆でずっと、もっと、大スクリーンで映画『ワンダンス』を楽しめるよう、どうしても応援したくて、このページを作りました。</p>
+   <p>はじめに、<a href="https://happinet-phantom.com/wandance/" target="_blank" rel="noopener">映画『ワンダンス』</a>は、大大大大大傑作だと思っています。実際観た人たちの評価も高く、ファンの熱量も高いです。<span class="pb"></span>ただ、上映している映画館は、残りわずかになりました。<span class="pb"></span>皆でずっと、もっと、大スクリーンで映画『ワンダンス』を楽しめるよう、どうしても応援したくて、このページを作りました。</p>
+   <div class="askbox"><p class="n" id="reqN">上映館は、残りわずかです</p><p class="d"><span id="reqD"></span>近くの劇場で「もう一度観たい」人は、その声を劇場に届けてみませんか？</p><a class="btn" href="#contact">近くの劇場にリクエストする</a><p class="s">通っている劇場に、1人1回、自分の言葉で。</p></div>
    <div class="cta">
-    <a class="btn y" href="#plan">3つの提案を見る</a>
+    <a class="btn w" href="#plan">3つの提案を見る</a>
     <a class="btn w" href="https://x.com/intent/post?text=%E3%81%9A%E3%81%A3%E3%81%A8%E3%80%81%E3%82%82%E3%81%A3%E3%81%A8%E3%80%81%E5%A4%A7%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%81%A7%E6%98%A0%E7%94%BB%E3%83%AF%E3%83%B3%E3%83%80%E3%83%B3%E3%82%B9%E3%82%92%E3%80%82%E3%83%95%E3%82%A1%E3%83%B3%E3%81%8C%E4%BD%9C%E3%81%A3%E3%81%9F%E9%9D%9E%E5%85%AC%E5%BC%8F%E3%81%AE%E5%BF%9C%E6%8F%B4%E3%82%AC%E3%82%A4%E3%83%89&amp;url=https%3A%2F%2Fcheer4onedance-movie.yuya.im%2F&amp;hashtags=%E3%83%AF%E3%83%B3%E3%83%80%E3%83%B3%E3%82%B9" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>このページをシェア</a>
    </div>
 <a class="sched" href="https://press.moviewalker.jp/mv93600/schedule/" target="_blank" rel="noopener"><img src="/icons/moviewalker.png" alt=""><span><b>現在の上映スケジュール</b><small>参考：MOVIE WALKER PRESS（劇場と時間を確認できます）</small></span><i aria-hidden="true">→</i></a>
@@ -793,6 +795,10 @@ function table(rs,showPref){
  return `<table><thead><tr><th>劇場</th><th>送り先</th><th>Xアカウント</th><th>備考</th></tr></thead><tbody>${rs.map(r=>`<tr><th scope="row">${r.u?`<a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.n)}</a>`:esc(r.n)}${r.v===null?'<span class="yk">要確認</span>':''}<small>${esc(r.pref)}</small></th><td data-l="送り先">${cell(r.q,'c')}</td><td data-l="X">${cell(r.x,'x')}</td><td data-l="備考">${r.b?cell(r.b,'b'):''}</td></tr>`).join('')}</tbody></table>`;
 }
 function md(s){const d=new Date(s+'T00:00:00');return `${d.getMonth()+1}/${d.getDate()}（${'日月火水木金土'[d.getDay()]}）`}
+// ページ上部の「今週の上映は、全国で○館」。今週のデータがないときは、館数を出さず元の文のままにする
+function reqTop(rows,per){const n=rows.filter(r=>r.v===true).length,u=rows.filter(r=>r.v===null).length;if(!per||per.stale||!n)return;
+ document.getElementById('reqN').innerHTML=`今週の上映は、全国で<b>${n}</b>館`;
+ document.getElementById('reqD').textContent=`${md(per.from)}〜${md(per.to)}の上映館です${u?`（ほかに要確認${u}館）`:''}。`}
 function render({rows,per}){
  const regs=[...new Set(rows.map(r=>r.reg))];
  const on=rows.filter(r=>r.v!==false),off=rows.filter(r=>r.v===false),was=off.filter(r=>r.was),nev=off.filter(r=>!r.was);
@@ -831,7 +837,7 @@ function pickPeriod(o){const ps=(o.periods||[]).slice().sort((a,b)=>a.from<b.fro
  const rows=j.theaters.map(t=>{const ch=(t.chain&&j.chains[t.chain])||{};const cx=(ch.x||[]).map(u=>u+'（チェーン共通）'),cq=t.contact.length?[]:(ch.contact||[]).map(u=>u+'（チェーン共通）');
   if(!t.contact.length&&!cq.length&&ch.note){const n=ch.note.find(s=>s.startsWith('問い合わせ: ')&&!s.startsWith('問い合わせ: 未確認'));if(n)cq.push(n.slice(7)+'（チェーン共通）')}
   return {reg:t.region,pref:t.prefecture,n:t.name,u:/^https?:\/\//.test(t.site||'')?t.site:'',v:t.name in sc?sc[t.name]:null,was:!!per&&per.was.has(t.name),k:t.chain||'独立系',x:J([...t.x,...cx]),q:J([...t.contact,...cq]),b:t.note||''}});
- if(rows.length){render({rows,per});return}}catch(e){}
+ if(rows.length){reqTop(rows,per);render({rows,per});return}}catch(e){}
  box.innerHTML='<p class="note">劇場リストを読み込めませんでした。ページを開き直してみてください。</p>'})();
 })();
 </script>
