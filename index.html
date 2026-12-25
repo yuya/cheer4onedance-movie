@@ -67,7 +67,8 @@ small,.note{font-size:13px;color:var(--sub)}
 .ltr{margin:28px 0}.ltr>h3{margin-bottom:.3em}.ltr>.bl{margin:.4em 0}
 .lt{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:14px 0;max-width:560px}.lt button{min-height:44px;padding:6px 4px;border:1.5px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);font:inherit;font-size:clamp(12.5px,3.6vw,15px);font-weight:700;cursor:pointer}.lt button[aria-pressed=true]{background:var(--primary);border-color:var(--primary);color:#fff}
 .lf{display:flex;flex-direction:column;gap:12px}.lf label{display:block;font-size:14px;font-weight:700}.lf input,.paper .lf textarea{display:block;width:100%;min-height:0;margin-top:4px;padding:10px 12px;border:1.5px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);font:inherit;font-size:16px;font-weight:400;line-height:1.5}.lf ::placeholder{color:#8A93AD}
-.lf .ng{border-color:#D81B72;box-shadow:0 0 0 3px rgba(216,27,114,.15)}.ltr .paper{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}#ltxt{min-height:240px;background:#fff;overflow:hidden;resize:none}.ltr>.paper+.bl{margin-top:14px}.btn.lk{background:none;box-shadow:inset 0 0 0 1.5px var(--line);color:var(--ink)}
+.lf .ng{border-color:#D32030!important;box-shadow:0 0 0 3px rgba(211,32,48,.18)}
+.lf .rq,.lf .op{display:inline-block;margin-left:7px;padding:1px 7px;border-radius:4px;font-size:11px;font-weight:700;line-height:1.6;vertical-align:1px}.lf .rq{background:#D32030;color:#fff}.lf .op{background:#fff;box-shadow:inset 0 0 0 1px #9AA5C0;color:#56607A}#contact .lf small{display:inline;margin:0 0 0 7px;font-size:12px;font-weight:400}.ltr .paper{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}#ltxt{min-height:240px;background:#fff;overflow:hidden;resize:none}.ltr>.paper+.bl{margin-top:14px}.btn.lk{background:none;box-shadow:inset 0 0 0 1.5px var(--line);color:var(--ink)}
 @media(max-width:820px){.ltr .paper{grid-template-columns:minmax(0,1fr)}}
 /* hero */
 /* 全国の劇場リスト。スマホはカードのすぐ下、PCは上段の下に横幅いっぱいで置く */
@@ -452,10 +453,10 @@ ul.bl.note{color:color-mix(in srgb,var(--sub) 72%,transparent)}
    <div class="lt" role="group" aria-label="お願いの内容" id="ltabs"></div>
    <div class="paper">
     <div class="lf">
-     <label>劇場名<input id="lT" type="text" autocomplete="off" placeholder="例：○○シネマ"></label>
-     <label>お名前（メールで送る場合）<input id="lM" type="text" autocomplete="name" placeholder="例：山田（名字だけでもOK）"></label>
-     <label><span id="lFl"></span><textarea id="lF" rows="2"></textarea></label>
-     <label>いつ、だれと行けそうか（なくてもOK）<input id="lW" type="text" autocomplete="off" placeholder="例：平日の夜なら、友だちと2人で行けます"></label>
+     <label>劇場名<b class="rq">必須</b><input id="lT" type="text" aria-required="true" autocomplete="off" placeholder="例：○○シネマ"></label>
+     <label>お名前<b class="op">任意</b><small>メールで送るときは入れましょう</small><input id="lM" type="text" autocomplete="name" placeholder="例：山田（名字だけでもOK）"></label>
+     <label><span id="lFl"></span><b class="rq">必須</b><textarea id="lF" rows="2" aria-required="true"></textarea></label>
+     <label>いつ、だれと行けそうか<b class="op">任意</b><input id="lW" type="text" autocomplete="off" placeholder="例：週末なら友だちと行けます"></label>
     </div>
     <div>
      <label for="ltxt" class="note">できあがった文（書き直せます）</label>
