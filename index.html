@@ -885,14 +885,16 @@ function render({rows,per}){
  box.innerHTML=h;
  const wire=(id,list)=>{const sr=document.getElementById(id+'R'),sp=document.getElementById(id+'P'),out=document.getElementById(id),w=document.getElementById(id+'W');let iw=innerWidth,n=0;
   const fillP=()=>{const ps=[...new Set(list.filter(r=>r.reg===sr.value).map(r=>r.pref))];sp.innerHTML='<option value="">すべて</option>'+ps.map(p=>`<option>${esc(p)}</option>`).join('')};
-  const show=()=>{const rs=list.filter(r=>r.reg===sr.value&&(!sp.value||r.pref===sp.value));out.innerHTML=`<p class="cnt" style="padding:10px 14px;margin:0">${rs.length}館</p>`+table(rs,true);n=rs.length;fit()};
+  // 切り替えたら、リストの中のスクロールも先頭に戻す（枠の出し方が変わると前の位置が復活するブラウザがあるので、変える前と後の両方で）
+  const top=()=>{out.scrollTop=out.scrollLeft=0};
+  const show=()=>{const rs=list.filter(r=>r.reg===sr.value&&(!sp.value||r.pref===sp.value));out.innerHTML=`<p class="cnt" style="padding:10px 14px;margin:0">${rs.length}館</p>`+table(rs,true);n=rs.length;top();fit();top()};
   const fit=()=>{const f=out.scrollHeight;if(f)w.classList.toggle('short',n<=8||f<=Math.max(480,innerHeight*.9))};
   sr.addEventListener('change',()=>{fillP();show()});sp.addEventListener('change',show);
   const kanto=[...sr.options].findIndex(o=>o.value==='関東');if(kanto>=0)sr.selectedIndex=kanto;
   fillP();const tk=[...sp.options].findIndex(o=>o.value==='東京都');if(tk>=0)sp.selectedIndex=tk;show();
   // 閉じている間は高さを測れないので、開いたとき・幅が変わったとき・フォントが入ったときに測り直す（スマホのバーの出入りでは動かさない）
   document.addEventListener('toggle',fit,true);addEventListener('resize',()=>{if(innerWidth!==iw){iw=innerWidth;fit()}});document.fonts&&document.fonts.ready.then(fit);
-  const mb=document.getElementById(id+'M');mb.addEventListener('click',()=>{const o=w.classList.toggle('open');mb.textContent=o?'もとに戻す':'リストを全部ひらく';if(!o)w.scrollIntoView({block:'start'})})};
+  const mb=document.getElementById(id+'M');mb.addEventListener('click',()=>{const o=w.classList.toggle('open');mb.textContent=o?'もとに戻す':'リストを全部ひらく';if(!o){top();w.scrollIntoView({block:'start'})}})};
  wire('ctOn',on);if(was.length)wire('ctWas',was);if(nev.length)wire('ctNev',nev);
 }
 
