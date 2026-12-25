@@ -63,6 +63,12 @@ p{margin:.4em 0 .9em}
 .lead{font-size:clamp(16px,1.8vw,19px);color:var(--sub);max-width:none}
 small,.note{font-size:13px;color:var(--sub)}
 
+/* 劇場に送る文のサンプル */
+.ltr{margin:28px 0}.ltr>h3{margin-bottom:.3em}.ltr>.bl{margin:.4em 0}
+.lt{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:14px 0;max-width:560px}.lt button{min-height:44px;padding:6px 4px;border:1.5px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);font:inherit;font-size:clamp(12.5px,3.6vw,15px);font-weight:700;cursor:pointer}.lt button[aria-pressed=true]{background:var(--primary);border-color:var(--primary);color:#fff}
+.lf{display:flex;flex-direction:column;gap:12px}.lf label{display:block;font-size:14px;font-weight:700}.lf input,.paper .lf textarea{display:block;width:100%;min-height:0;margin-top:4px;padding:10px 12px;border:1.5px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);font:inherit;font-size:16px;font-weight:400;line-height:1.5}.lf ::placeholder{color:#8A93AD}
+.lf .ng{border-color:#D81B72;box-shadow:0 0 0 3px rgba(216,27,114,.15)}.ltr .paper{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}#ltxt{min-height:240px;background:#fff;overflow:hidden;resize:none}.ltr>.paper+.bl{margin-top:14px}.btn.lk{background:none;box-shadow:inset 0 0 0 1.5px var(--line);color:var(--ink)}
+@media(max-width:820px){.ltr .paper{grid-template-columns:minmax(0,1fr)}}
 /* hero */
 /* 全国の劇場リスト。スマホはカードのすぐ下、PCは上段の下に横幅いっぱいで置く */
 .hero #contact{color:var(--ink);margin-top:8px}.hero #contact p{font-size:13px;font-weight:400;color:var(--sub)}
@@ -438,8 +444,26 @@ ul.bl.note{color:color-mix(in srgb,var(--sub) 72%,transparent)}
   </div>
   <section id="contact">
   <h2 data-en="CONTACT">要望の送り先</h2>
-  <ul class="bl lead"><li>実際に通う劇場を1つ選んで、自分の言葉で1回だけ送ります。本命はフォームやメール。</li><li>Xは「行きたい人がいる」を見せたり、劇場の情報を確かめたりするために使います。</li></ul>
+  <ul class="bl lead"><li>実際に通う劇場を1つ選んで、自分の言葉で1回だけ送ります。本命はフォームやメール。文章に迷ったら、<a href="#letter">送る文のサンプル</a>をどうぞ。</li><li>Xは「行きたい人がいる」を見せたり、劇場の情報を確かめたりするために使います。</li></ul>
   <div id="ctx"><p class="note">劇場リストを読み込んでいます…</p></div>
+  <div class="ltr" id="letter">
+   <h3>送る文の<wbr>サンプル</h3>
+   <ul class="bl note"><li>劇場名と「ひとこと」を入れると、あなたの言葉が入った文になります。文の組み立ては、開くたびに変わります。</li><li>同じ文がいくつも届くと、組織票のように見えて逆効果です。ひとことは、必ず自分の言葉で書いてください。</li></ul>
+   <div class="lt" role="group" aria-label="お願いの内容" id="ltabs"></div>
+   <div class="paper">
+    <div class="lf">
+     <label>劇場名<input id="lT" type="text" autocomplete="off" placeholder="例：○○シネマ"></label>
+     <label><span id="lFl"></span><textarea id="lF" rows="2"></textarea></label>
+     <label>いつ、だれと行けそうか（なくてもOK）<input id="lW" type="text" autocomplete="off" placeholder="例：平日の夜なら、友だちと2人で行けます"></label>
+    </div>
+    <div>
+     <label for="ltxt" class="note">できあがった文（書き直せます）</label>
+     <textarea id="ltxt"></textarea>
+     <div class="row"><button class="btn b" id="lcopy" type="button"><svg class="ic" aria-hidden="true"><use href="#i-copy"/></svg>コピー</button><button class="btn lk" id="lnext" type="button">別の組み立てにする</button></div>
+    </div>
+   </div>
+   <ul class="bl note"><li>送るのは、通っている劇場に1人1回だけ。送る前に、事実と違うところがないか読み直してください。</li><li>入力した内容は、どこにも送信されません。</li></ul>
+  </div>
   <div class="ct-more">
    <h3>配給・チェーンの<wbr>窓口</h3>
    <ul>
@@ -574,7 +598,7 @@ ul.bl.note{color:color-mix(in srgb,var(--sub) 72%,transparent)}
   <ol class="steps ex-steps">
    <li><div><b>観に行くなら、同じ回に集まる</b><br>観に行く人が同じ回にそろうと、劇場に「この回は人が来る」と伝わります。</div></li>
    <li><div><b>パンフレットやグッズは、劇場で買う</b><br>劇場の売り上げになり、上映を続ける理由のひとつになります。</div></li>
-   <li><div><b>通っている劇場に、自分の言葉で1回だけ届ける</b><br>本命はフォームやメール。電話は劇場の負担になるので使いません。問い合わせ先が電話番号だけの劇場には、Xで1回だけ届けましょう。<a href="#contact">全国の送り先リスト</a></div></li>
+   <li><div><b>通っている劇場に、自分の言葉で1回だけ届ける</b><br>本命はフォームやメール。電話は劇場の負担になるので使いません。問い合わせ先が電話番号だけの劇場には、Xで1回だけ届けましょう。<a href="#contact">全国の送り先リスト</a>と<a href="#letter">送る文のサンプル</a>があります。</div></li>
   </ol>
   <p class="lead" style="margin-top:16px;font-size:.92em">応援上映（拍手・声出しOK回）をお願いしたい人は、<a href="/ouen">お願いの仕方と下書き（別ページ）</a>をどうぞ。</p>
  </div>
@@ -754,6 +778,42 @@ function say(m){toast.textContent=m;toast.classList.add('on');clearTimeout(tt);t
 function cp(el){const v=el.value;const fb=()=>{el.focus();el.select();try{document.execCommand('copy');say('コピーしました')}catch(e){say('選択したので、そのままコピーしてください')}};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(v).then(()=>say('コピーしました'),fb)}else fb()}
 document.getElementById('copy').addEventListener('click',()=>cp(txt));
 document.getElementById('gcopy').addEventListener('click',()=>cp(document.getElementById('gtxt')));
+
+// 劇場に送る文のサンプル。t=劇場名 f=ひとこと w=行ける日（なければ空）。組み立ては開くたびにランダム、ひとことは本人の言葉（必須）
+const LT=[
+ {n:'もう一度観たい',l:'感想をひとこと',p:'例：ダンスバトルの場面で、息をするのを忘れました',s:[
+  (t,f,w)=>['件名：『ワンダンス』をもう一度観たいです','',`${t} ご担当者さま`,'','映画『ワンダンス』を観ました。',f,'もう一度スクリーンで観たくて、ご連絡しました。再上映の機会があれば、また観に行きたいです。',w,'','お返事はお気づかいなく。読んでいただき、ありがとうございます。'],
+  (t,f,w)=>['件名：映画『ワンダンス』再上映のお願い','',`${t} ご担当者さま`,'','お忙しいところ失礼します。映画『ワンダンス』を、もう一度上映していただけないでしょうか。','',f,w,'','一人の観客の声として、作品を選ぶときの参考にしていただけたらうれしいです。お返事は不要です。'],
+  (t,f,w)=>[`件名：${t}での『ワンダンス』の上映について`,'',`${t} ご担当者さま`,'',`${t}で、よく映画を観ています。`,'『ワンダンス』の上映が終わってしまい、さみしく思っています。',f,'','難しいとは思いますが、また上映していただけたら、とてもうれしいです。',w,'ご検討いただけたら幸いです。']]},
+ {n:'近くで観たい',l:'観たい理由をひとこと',p:'例：ダンスの場面を、大きなスクリーンで観たいです',s:[
+  (t,f,w)=>[`件名：『ワンダンス』を${t}で観たいです`,'',`${t} ご担当者さま`,'',`映画『ワンダンス』を、${t}で上映していただけないかと思い、ご連絡しました。`,f,w,'','上映作品を選ぶときの参考にしていただけたらうれしいです。お返事はお気づかいなく。'],
+  (t,f,w)=>['件名：上映作品のリクエスト（映画『ワンダンス』）','',`${t} ご担当者さま`,'','上映作品のリクエストをお送りします。','','作品：『ワンダンス』（2026年11月27日公開／配給：ハピネットファントム・スタジオ）',`理由：${f}`,w&&`行けそうな日：${w}`,'','一人の観客の希望です。ご検討いただけたら幸いです。'],
+  (t,f,w)=>[`件名：${t}で観たい映画があります`,'',`${t} ご担当者さま`,'',`${t}をよく利用している者です。観たい映画があり、ご連絡しました。『ワンダンス』という作品です。`,'',f,`上映している劇場が少なくなってきたので、${t}で観られたらとてもうれしいです。`,w,'','お忙しいところ恐れ入ります。どうぞよろしくお願いします。']]},
+ {n:'続けてほしい',l:'感想をひとこと',p:'例：ダンスの場面の迫力が、忘れられません',s:[
+  (t,f,w)=>['件名：『ワンダンス』の上映、ありがとうございます','',`${t} ご担当者さま`,'','『ワンダンス』を上映してくださって、ありがとうございます。',f,'','少しでも長く上映していただけたら、うれしいです。',w,'お返事はお気づかいなく。'],
+  (t,f,w)=>['件名：『ワンダンス』上映継続のお願い','',`${t} ご担当者さま`,'','上映中の『ワンダンス』を、来週以降も続けていただけないでしょうか。','',f,w,'','上映を決めるときの参考にしていただけたら幸いです。お返事は不要です。'],
+  (t,f,w)=>[`件名：${t}で『ワンダンス』を観ました`,'',`${t} ご担当者さま`,'',`${t}で『ワンダンス』を観ました。`,f,'',`まだ観ていない人にも、${t}のスクリーンで観てほしいと思っています。上映が続いたらうれしいです。`,w,'','すてきな時間をありがとうございました。']]}];
+{const $=id=>document.getElementById(id),lt=$('ltabs'),out=$('ltxt'),PT='（劇場名）',PF='（ひとこと）';
+ let k=0,v=0,dirty=false,old={};
+ const end=s=>{s=s.trim();return s&&!/[。．！？!?…♪」』）)]$/.test(s)?s+'。':s};
+ const val=()=>({t:$('lT').value.trim()||PT,f:end($('lF').value)||PF,w:end($('lW').value)});
+ // 文が欄の中で切れないように、高さを文に合わせる
+ const grow=()=>{out.style.height='auto';out.style.height=out.scrollHeight+4+'px'};addEventListener('resize',grow);document.fonts&&document.fonts.ready.then(grow);
+ // 行ける日が空なら、その行ごと出さない
+ const make=()=>{old=val();out.value=LT[k].s[v](old.t,old.f,old.w||null).filter(x=>x!==null).join('\n').replace(/\n{3,}/g,'\n\n').trim();dirty=false;grow()};
+ const tab=i=>{k=i;v=Math.floor(Math.random()*LT[i].s.length);lt.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-pressed',String(j===i)));$('lFl').textContent=LT[i].l;$('lF').placeholder=LT[i].p;make()};
+ const ok=()=>!dirty||confirm('書き直したところが消えます。変えてもいいですか？');
+ lt.innerHTML=LT.map(x=>`<button type="button">${x.n}</button>`).join('');
+ lt.addEventListener('click',e=>{const b=e.target.closest('button');if(b&&ok())tab([...lt.children].indexOf(b))});
+ $('lnext').addEventListener('click',()=>{if(!ok())return;v=(v+1)%LT[k].s.length;make()});
+ out.addEventListener('input',()=>{dirty=true;grow()});
+ // 上の欄を変えたとき：文を書き直していなければ作り直す。書き直していれば、入力が確定したときに、その言葉だけを入れ替える
+ const swap=()=>{const n=val();for(const q of ['t','f'])if(n[q]!==old[q])out.value=out.value.split(old[q]).join(n[q]);
+  if(n.w!==old.w){if(old.w&&out.value.includes(old.w))out.value=out.value.split(old.w).join(n.w);else if(n.w)out.value=out.value.includes(n.f)?out.value.replace(n.f,()=>n.f+'\n'+n.w):out.value+'\n'+n.w}old=n;grow()};
+ ['lT','lF','lW'].forEach(id=>{$(id).addEventListener('input',()=>{$(id).classList.remove('ng');if(!dirty)make()});$(id).addEventListener('change',()=>{if(dirty)swap()})});
+ $('lcopy').addEventListener('click',()=>{const m=[[PT,'lT'],[PF,'lF']].filter(([p])=>out.value.includes(p)).map(x=>x[1]);
+  if(m.length){m.forEach(id=>$(id).classList.add('ng'));say(m.length>1?'劇場名とひとことを入れてください':m[0]==='lT'?'劇場名を入れてください':'ひとことを、自分の言葉で入れてください');$(m[0]).focus();return}cp(out)});
+ tab(0)}
 
 }
 </script>
