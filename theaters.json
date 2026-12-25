@@ -37,7 +37,7 @@
       "contact": [
         "https://www.cinemasunshine.co.jp/pages/contact-list/"
       ],
-      "note": [
+      "_note": [
         "X: 未確認（単一のチェーン共通Xは確認できず。劇場別Xあり）"
       ]
     },
@@ -74,7 +74,7 @@
       "contact": [
         "https://www.forum-movie.net/contact/form"
       ],
-      "note": [
+      "_note": [
         "X: 未確認（チェーン共通Xは公式確認できず。劇場別Xあり）"
       ]
     },
@@ -105,7 +105,7 @@
     "テアトルシネマグループ": {
       "x": [],
       "contact": [],
-      "note": [
+      "_note": [
         "X: 未確認（単一のチェーン共通Xは確認できず。劇場別Xあり）",
         "問い合わせ: 未確認（共通フォームは確認できず。劇場別メールあり）"
       ]
@@ -129,7 +129,7 @@
         "https://x.com/uplink_jp"
       ],
       "contact": [],
-      "note": [
+      "_note": [
         "問い合わせ: 未確認（共通フォームは確認できず。劇場別窓口あり）"
       ]
     },
@@ -138,7 +138,7 @@
       "contact": [
         "kinocinema-master@kinocinema.jp"
       ],
-      "note": [
+      "_note": [
         "X: 未確認（単一のチェーン共通Xは確認できず。劇場別Xあり）"
       ]
     },
@@ -153,14 +153,14 @@
       "contact": [
         "info@j-max.jp"
       ],
-      "note": [
+      "_note": [
         "X: 未確認（チェーン共通Xは確認できず）"
       ]
     },
     "アレックスシネマ": {
       "x": [],
       "contact": [],
-      "note": [
+      "_note": [
         "X: 未確認（公式サイトに公式Xへのリンクあり。ハンドルは未特定）"
       ]
     },
@@ -169,14 +169,14 @@
         "https://x.com/moviestation758"
       ],
       "contact": [],
-      "note": [
+      "_note": [
         "問い合わせ: 未確認"
       ]
     },
     "近鉄系（近鉄興行）": {
       "x": [],
       "contact": [],
-      "note": [
+      "_note": [
         "問い合わせ: 未確認（共通窓口は確認できず。劇場別ページあり）"
       ]
     },
@@ -191,14 +191,14 @@
     "ジストシネマ": {
       "x": [],
       "contact": [],
-      "note": [
+      "_note": [
         "問い合わせ: 未確認"
       ]
     },
     "セントラルシネマ": {
       "x": [],
       "contact": [],
-      "note": [
+      "_note": [
         "問い合わせ: 未確認"
       ]
     }
@@ -290,7 +290,8 @@
         "https://x.com/theaterkino"
       ],
       "contact": [],
-      "note": "Xプロフィール「お問合せは電話にて」。公式サイト theaterkino.net にメール／フォーム確認できず"
+      "note": "Xでの問い合わせやリクエストは控えましょう",
+      "_note": "Xプロフィール「お問合せは電話にて」。公式サイト theaterkino.net にメール／フォーム確認できず"
     },
     {
       "name": "TOHOシネマズすすきの",
@@ -311,7 +312,7 @@
       "contact": [
         "https://cinema-taiyo.com/hakodate/otoiawase/"
       ],
-      "note": "劇場別お問い合わせページ"
+      "_note": "劇場別お問い合わせページ"
     },
     {
       "name": "シネマアイリス",
@@ -326,7 +327,8 @@
         "webmaster@cinemairis.com",
         "https://www.cinemairis.com/theater-guide"
       ],
-      "note": "公式サイト「メール、SNSの投稿やDM等はすぐにお返事できません。上映時間、上映リクエスト等のご用件は、お電話で」／Xプロフィール「お問い合わせやリクエストは電話へ」"
+      "note": "Xやメールでのリクエストは控えましょう",
+      "_note": "公式サイト「メール、SNSの投稿やDM等はすぐにお返事できません。上映時間、上映リクエスト等のご用件は、お電話で」／Xプロフィール「お問い合わせやリクエストは電話へ」"
     },
     {
       "name": "シネプレックス旭川",
@@ -367,7 +369,7 @@
         "https://x.com/daikokuza1918"
       ],
       "contact": [],
-      "note": "X「ちーたん@浦河大黒座」（過去投稿の引用で確認）。公式 daikokuza.com に連絡先メール確認できず"
+      "_note": "X「ちーたん@浦河大黒座」（過去投稿の引用で確認）。公式 daikokuza.com に連絡先メール確認できず"
     },
     {
       "name": "T・ジョイ稚内",
@@ -386,7 +388,7 @@
       "chain": null,
       "x": [],
       "contact": [],
-      "note": "公式アクセスページ https://cts-theater.hokkaido-airports.com/theaters/new-chitose-airport/access/ は のみ"
+      "_note": "公式アクセスページ https://cts-theater.hokkaido-airports.com/theaters/new-chitose-airport/access/ は のみ"
     },
     {
       "name": "イオンシネマ新青森",
@@ -418,7 +420,7 @@
       "contact": [
         "cinema-center@s-cinema.com"
       ],
-      "note": "公式サイト「メールでのお問い合わせはこちら」"
+      "_note": "公式サイト「メールでのお問い合わせはこちら」"
     },
     {
       "name": "シネマディクト",
@@ -428,7 +430,7 @@
       "chain": null,
       "x": [],
       "contact": [],
-      "note": "公式 cinemadict.com、 のみ確認"
+      "_note": "公式 cinemadict.com、 のみ確認"
     },
     {
       "name": "イオンシネマ弘前",
@@ -479,7 +481,8 @@
         "https://x.com/morioka_chugeki"
       ],
       "contact": [],
-      "note": "Xプロフィール「引用ポストやリプライへの返信、Xでの問い合わせには対応しておりません。お問い合わせは電話でお願いします」"
+      "note": "Xでの問い合わせやリクエストは控えましょう",
+      "_note": "Xプロフィール「引用ポストやリプライへの返信、Xでの問い合わせには対応しておりません。お問い合わせは電話でお願いします」"
     },
     {
       "name": "盛岡ルミエール",
@@ -489,7 +492,7 @@
       "chain": null,
       "x": [],
       "contact": [],
-      "note": "公式 nanbukogyo.jp/morioka/ は のみ"
+      "_note": "公式 nanbukogyo.jp/morioka/ は のみ"
     },
     {
       "name": "一関シネプラザ",
@@ -501,7 +504,7 @@
         "https://x.com/339kWJ7OsjUkGns"
       ],
       "contact": [],
-      "note": "X表示名「一関シネプラザ」"
+      "_note": "X表示名「一関シネプラザ」"
     },
     {
       "name": "イオンシネマ名取",
@@ -587,7 +590,8 @@
       "contact": [
         "https://rione-furukawa.com/mail/contact.html"
       ],
-      "note": "入居施設「リオーネ古川」のお問い合わせフォーム（劇場専用フォームは未確認）"
+      "note": "施設共通のお問い合わせフォームです",
+      "_note": "入居施設「リオーネ古川」のお問い合わせフォーム（劇場専用フォームは未確認）"
     },
     {
       "name": "TOHOシネマズ秋田",
@@ -638,7 +642,7 @@
         "http://onariza.oodate.or.jp/contact",
         "onariza.kirikaeyoshin@lime.plala.or.jp"
       ],
-      "note": "別にファンクラブ系 twitter.com/onariza_cfc の記載あり（公式Xとして採用しない）"
+      "_note": "別にファンクラブ系 twitter.com/onariza_cfc の記載あり（公式Xとして採用しない）"
     },
     {
       "name": "イオンシネマ天童",
@@ -668,7 +672,8 @@
         "https://x.com/yforumsolaris"
       ],
       "contact": [],
-      "note": "ソラリスと共通"
+      "note": "Xではなく、問い合わせページから送りましょう。劇場は「フォーラム山形 / ソラリス」を選びます",
+      "_note": "ソラリスと共通"
     },
     {
       "name": "MOVIE ON やまがた",
@@ -678,7 +683,7 @@
       "chain": null,
       "x": [],
       "contact": [],
-      "note": "公式サイト movieon.jp にXアカウント確認できず。 のみ確認"
+      "_note": "公式サイト movieon.jp にXアカウント確認できず。 のみ確認"
     },
     {
       "name": "イオンシネマ米沢",
@@ -710,7 +715,8 @@
       "contact": [
         "https://www.forum-movie.net/contact/form"
       ],
-      "note": "フォーラム山形との共通公式X／共通フォーム（フォームで劇場「フォーラム山形 / ソラリス」を選択）。Xプロフィール「お問合せは直接劇場までお願いします」"
+      "note": "Xではなく、問い合わせページから送りましょう。劇場は「フォーラム山形 / ソラリス」を選びます",
+      "_note": "フォーラム山形との共通公式X／共通フォーム（フォームで劇場「フォーラム山形 / ソラリス」を選択）。Xプロフィール「お問合せは直接劇場までお願いします」"
     },
     {
       "name": "鶴岡まちなかキネマ",
@@ -761,7 +767,7 @@
       "chain": "テアトルシネマグループ",
       "x": [],
       "contact": [],
-      "note": "個別X・メール未確認"
+      "_note": "個別X・メール未確認"
     },
     {
       "name": "まちポレいわき",
@@ -775,7 +781,8 @@
       "contact": [
         "https://machipole-iwaki.com/contact"
       ],
-      "note": "Xプロフィール「※お問い合わせは、まで！」"
+      "note": "Xではなく、問い合わせページから送りましょう",
+      "_note": "Xプロフィール「※お問い合わせは、まで！」"
     },
     {
       "name": "TOHOシネマズ水戸内原",
@@ -863,7 +870,7 @@
       "contact": [
         "https://pole2hall.jp/information/"
       ],
-      "note": "施設案内ページで電話案内のみ。フォーム・メールは未確認。現行公式サイト名はポレポレ笠間シネマズ"
+      "_note": "施設案内ページで電話案内のみ。フォーム・メールは未確認。現行公式サイト名はポレポレ笠間シネマズ"
     },
     {
       "name": "土浦セントラルシネマズ",
@@ -873,7 +880,7 @@
       "chain": null,
       "x": [],
       "contact": [],
-      "note": "公式サイト tsuchiura-central.com。電話中心"
+      "_note": "公式サイト tsuchiura-central.com。電話中心"
     },
     {
       "name": "イオンシネマ下妻",
@@ -896,7 +903,7 @@
       "contact": [
         "https://www.cinemasunrise.com/access"
       ],
-      "note": "アクセスページで電話案内のみ。フォーム・メールは未確認"
+      "_note": "アクセスページで電話案内のみ。フォーム・メールは未確認"
     },
     {
       "name": "TOHOシネマズ宇都宮",
@@ -935,7 +942,7 @@
       "contact": [
         "https://www.ginsee.jp/harvest/faq/"
       ],
-      "note": "公式サイトのお問い合わせフォーム"
+      "_note": "公式サイトのお問い合わせフォーム"
     },
     {
       "name": "フォーラム那須塩原",
@@ -947,7 +954,7 @@
         "https://x.com/nasuforum"
       ],
       "contact": [],
-      "note": "ミラーサイト等で確認。公式確認は弱い"
+      "_note": "ミラーサイト等で確認。公式確認は弱い"
     },
     {
       "name": "ユナイテッド・シネマ アシコタウンあしかが",
@@ -972,7 +979,8 @@
       "contact": [
         "https://www.ginsee.jp/hikariza/faq/"
       ],
-      "note": "Xはプロフィールに「会社公認・非公式アカウント」と記載。問い合わせは公式サイトのフォーム"
+      "note": "Xは非公式アカウントです。問い合わせページから送りましょう",
+      "_note": "Xはプロフィールに「会社公認・非公式アカウント」と記載。問い合わせは公式サイトのフォーム"
     },
     {
       "name": "小山シネマロブレ",
@@ -984,7 +992,8 @@
       "contact": [
         "https://www.ginsee.jp/roble/recruit/"
       ],
-      "note": "採用情報ページ内のフォームで「お問い合わせのみも可能です」と記載あり"
+      "note": "採用情報のページですが、問い合わせだけでも送れます",
+      "_note": "採用情報ページ内のフォームで「お問い合わせのみも可能です」と記載あり"
     },
     {
       "name": "イオンシネマ高崎",
@@ -1025,7 +1034,7 @@
       "contact": [
         "http://takasaki-denkikan.jp/contact.html"
       ],
-      "note": "問い合わせページは電話案内のみ。フォーム・メールは未確認"
+      "_note": "問い合わせページは電話案内のみ。フォーム・メールは未確認"
     },
     {
       "name": "シネマテークたかさき",
@@ -1039,7 +1048,8 @@
       "contact": [
         "ctq-takasaki@takasaki-cc.jp"
       ],
-      "note": "運営団体のサイトでは劇場への問い合わせは電話でと案内。メールは公式オンラインショップの公開メールアドレス"
+      "note": "メールはオンラインショップの窓口です。リクエストはXで1回だけ届けましょう",
+      "_note": "運営団体のサイトでは劇場への問い合わせは電話でと案内。メールは公式オンラインショップの公開メールアドレス"
     },
     {
       "name": "ローソン・ユナイテッドシネマ前橋",
@@ -1064,7 +1074,7 @@
       "contact": [
         "https://maecine.com/access"
       ],
-      "note": "アクセス・料金ページで電話案内のみ。フォーム・メールは未確認"
+      "_note": "アクセス・料金ページで電話案内のみ。フォーム・メールは未確認"
     },
     {
       "name": "イオンシネマ浦和美園",
@@ -1234,7 +1244,8 @@
       "contact": [
         "https://help.tjoy.jp/helpdesk?category_id=39&site_domain=default"
       ],
-      "note": "T・ジョイ共通の問い合わせ窓口"
+      "note": "T・ジョイ共通のお問い合わせページです",
+      "_note": "T・ジョイ共通の問い合わせ窓口"
     },
     {
       "name": "シネプレックス幸手",
@@ -1312,7 +1323,7 @@
       "contact": [
         "info@otto-extended.com"
       ],
-      "note": "公式サイト記載のメールアドレス"
+      "_note": "公式サイト記載のメールアドレス"
     },
     {
       "name": "深谷シネマ",
@@ -1326,7 +1337,7 @@
       "contact": [
         "fc@fukayacinema.jp"
       ],
-      "note": "公式サイトのお問い合わせページ http://fukayacinema.jp/?eid=5 にメールフォームもあり"
+      "_note": "公式サイトのお問い合わせページ http://fukayacinema.jp/?eid=5 にメールフォームもあり"
     },
     {
       "name": "シネティアラ21",
@@ -1340,7 +1351,7 @@
       "contact": [
         "http://www.ct-21.jp/access/"
       ],
-      "note": "アクセスページで電話案内のみ。フォーム・メールは未確認"
+      "_note": "アクセスページで電話案内のみ。フォーム・メールは未確認"
     },
     {
       "name": "川越スカラ座",
@@ -1354,7 +1365,8 @@
       "contact": [
         "https://k-scalaza.com/mailform/mailform.html"
       ],
-      "note": "フォームに「上映リクエストについては多数いただいているため個別のお返事は差し上げておりませんが、すべて目を通しております」と記載あり"
+      "note": "リクエストへの個別の返事はありませんが、すべて目を通しているそうです",
+      "_note": "フォームに「上映リクエストについては多数いただいているため個別のお返事は差し上げておりませんが、すべて目を通しております」と記載あり"
     },
     {
       "name": "109シネマズ菖蒲",
@@ -1386,7 +1398,7 @@
       "contact": [
         "http://www.rosa10.net/pc/mail/"
       ],
-      "note": "公式サイトのメールフォーム"
+      "_note": "公式サイトのメールフォーム"
     },
     {
       "name": "T・ジョイ蘇我",
@@ -1431,7 +1443,8 @@
       "contact": [
         "https://www.ikspiari.com/cinema/news/1339234_23843231.html"
       ],
-      "note": "Xはイクスピアリ施設公式（シネマ専用ではない）。問い合わせは電話案内ページで、フォーム・メールは未確認"
+      "note": "Xは商業施設「イクスピアリ」のアカウントです",
+      "_note": "Xはイクスピアリ施設公式（シネマ専用ではない）。問い合わせは電話案内ページで、フォーム・メールは未確認"
     },
     {
       "name": "TOHOシネマズ市川コルトンプラザ",
@@ -1566,7 +1579,8 @@
       "contact": [
         "https://www.sunmall.jp/contact/"
       ],
-      "note": "公式FAQに、リクエストはアンケート用紙・電話・メールで受け付ける旨の案内あり"
+      "note": "リクエストは、館内のアンケート用紙やメールで受け付けています",
+      "_note": "公式FAQに、リクエストはアンケート用紙・電話・メールで受け付ける旨の案内あり"
     },
     {
       "name": "USシネマ木更津",
@@ -1589,7 +1603,8 @@
       "contact": [
         "https://uscinemas.jp/contact/"
       ],
-      "note": "問い合わせフォームはUSシネマ共通"
+      "note": "USシネマ共通のお問い合わせフォームです",
+      "_note": "問い合わせフォームはUSシネマ共通"
     },
     {
       "name": "イオンスペースシネマ野田",
@@ -1612,7 +1627,7 @@
       "contact": [
         "https://www.kinejun-theater.com/address"
       ],
-      "note": "アクセスページ。メールアドレス欄は「--」で、電話案内のみ。フォーム・メールは未確認"
+      "_note": "アクセスページ。メールアドレス欄は「--」で、電話案内のみ。フォーム・メールは未確認"
     },
     {
       "name": "イオンシネマ津田沼South",
@@ -1721,7 +1736,7 @@
       "contact": [
         "https://cinemacity.co.jp/bmenu/contact.html"
       ],
-      "note": "Xは半公式アカウント"
+      "_note": "Xは半公式アカウント"
     },
     {
       "name": "MOVIX昭島",
@@ -1960,7 +1975,7 @@
       "contact": [
         "ht_yurakucyo@ttcg.jp"
       ],
-      "note": "メールアドレスの綴りは公式劇場一覧どおり"
+      "_note": "メールアドレスの綴りは公式劇場一覧どおり"
     },
     {
       "name": "東劇",
@@ -1974,7 +1989,8 @@
       "contact": [
         "https://inquiry.smt-cinema.com/form/smt03.html?cate_id=70"
       ],
-      "note": "X・フォームとも松竹マルチプレックスシアターズ共通窓口"
+      "note": "Xもフォームも、松竹マルチプレックスシアターズ共通です",
+      "_note": "X・フォームとも松竹マルチプレックスシアターズ共通窓口"
     },
     {
       "name": "国立映画アーカイブ（旧:東京国立近代美術館フィルムセンター）",
@@ -1986,7 +2002,7 @@
         "https://x.com/NFAJ_PR"
       ],
       "contact": [],
-      "note": "一般向け問い合わせフォーム未確認"
+      "_note": "一般向け問い合わせフォーム未確認"
     },
     {
       "name": "角川シネマ有楽町",
@@ -2000,7 +2016,7 @@
       "contact": [
         "https://www.kadokawa-cinema.jp/theaters/yurakucho/access/"
       ],
-      "note": "問い合わせフォーム未確認（アクセスページ）"
+      "_note": "問い合わせフォーム未確認（アクセスページ）"
     },
     {
       "name": "ユーロスペース",
@@ -2023,7 +2039,7 @@
       "chain": null,
       "x": [],
       "contact": [],
-      "note": "公式サイト http://www.imageforum.co.jp/theatre/theater/"
+      "_note": "公式サイト http://www.imageforum.co.jp/theatre/theater/"
     },
     {
       "name": "Bunkamuraル・シネマ 渋谷宮下",
@@ -2037,7 +2053,8 @@
       "contact": [
         "https://ssl.bunkamura.co.jp/forms/inquiry_cinema/"
       ],
-      "note": "Xプロフィールに「お問合せはお電話かHPのお問い合わせフォームから」の案内あり"
+      "note": "Xではなく、問い合わせページから送りましょう",
+      "_note": "Xプロフィールに「お問合せはお電話かHPのお問い合わせフォームから」の案内あり"
     },
     {
       "name": "WHITE CINE QUINTO",
@@ -2060,7 +2077,8 @@
         "https://x.com/cinemavera"
       ],
       "contact": [],
-      "note": "Xプロフィールに「お問い合わせは、直接お電話でお願いいたします」"
+      "note": "Xでの問い合わせやリクエストは控えましょう",
+      "_note": "Xプロフィールに「お問い合わせは、直接お電話でお願いいたします」"
     },
     {
       "name": "ヒューマントラストシネマ渋谷",
@@ -2085,7 +2103,8 @@
         "https://x.com/cinequinto"
       ],
       "contact": [],
-      "note": "2026年9月1日にSPACE PART 3 by PARCOへ改称・リニューアル"
+      "note": "2026年9月に「SPACE PART 3 by PARCO」へ改称しました",
+      "_note": "2026年9月1日にSPACE PART 3 by PARCOへ改称・リニューアル"
     },
     {
       "name": "渋谷HUMAXシネマ",
@@ -2121,7 +2140,7 @@
         "https://x.com/cinemart_Tokyo"
       ],
       "contact": [],
-      "note": "公式フォーム・メール未確認"
+      "_note": "公式フォーム・メール未確認"
     },
     {
       "name": "109シネマズプレミアム新宿",
@@ -2144,7 +2163,8 @@
       "contact": [
         "kinocinema-shinjuku@kinocinema.jp"
       ],
-      "note": "Xでは個別の問い合わせ対応不可の旨の案内あり"
+      "note": "Xではなく、メールで送りましょう",
+      "_note": "Xでは個別の問い合わせ対応不可の旨の案内あり"
     },
     {
       "name": "テアトル新宿",
@@ -2171,7 +2191,8 @@
       "contact": [
         "info9635@musashino-k.co.jp"
       ],
-      "note": "2026年9月の入居ビル火災の影響で臨時休館中（再開時期未定）"
+      "note": "臨時休館中です（再開時期は未定）。いまはリクエストを控えましょう",
+      "_note": "2026年9月の入居ビル火災の影響で臨時休館中（再開時期未定）"
     },
     {
       "name": "K's cinema",
@@ -2196,7 +2217,7 @@
       "contact": [
         "staff@shin-bungeiza.com"
       ],
-      "note": "メールは第三者サイト掲載（公式サイトで直接確認できず）"
+      "_note": "メールは第三者サイト掲載（公式サイトで直接確認できず）"
     },
     {
       "name": "TOHOシネマズ池袋",
@@ -2230,7 +2251,8 @@
       "contact": [
         "info@cinemarosa.net"
       ],
-      "note": "Xプロフィールに「お問い合わせは直接劇場までお願い致します」"
+      "note": "Xではなく、メールで送りましょう",
+      "_note": "Xプロフィールに「お問い合わせは直接劇場までお願い致します」"
     },
     {
       "name": "TOHOシネマズ錦糸町（オリナス）",
@@ -2266,7 +2288,7 @@
       "contact": [
         "https://cinemacity.co.jp/bmenu/contact.html"
       ],
-      "note": "Xは半公式アカウント"
+      "_note": "Xは半公式アカウント"
     },
     {
       "name": "TOHOシネマズ立川立飛",
@@ -2298,7 +2320,8 @@
       "contact": [
         "https://www.unitedcinemas.jp/ygc/inquiry2.php"
       ],
-      "note": "Xでの問い合わせ不可の案内あり"
+      "note": "Xではなく、問い合わせページから送りましょう",
+      "_note": "Xでの問い合わせ不可の案内あり"
     },
     {
       "name": "目黒シネマ",
@@ -2312,7 +2335,8 @@
       "contact": [
         "megurocinema@okurapictures.com"
       ],
-      "note": "Xプロフィールに「お問い合わせはお電話にて承ります」"
+      "note": "Xではなく、メールで送りましょう",
+      "_note": "Xプロフィールに「お問い合わせはお電話にて承ります」"
     },
     {
       "name": "下高井戸シネマ",
@@ -2357,7 +2381,8 @@
         "https://x.com/topmuseum"
       ],
       "contact": [],
-      "note": "Xは美術館公式アカウント。一般向けフォーム未確認"
+      "note": "Xは美術館全体のアカウントです",
+      "_note": "Xは美術館公式アカウント。一般向けフォーム未確認"
     },
     {
       "name": "神保町シアター",
@@ -2369,7 +2394,7 @@
         "https://x.com/jinbocho_movie"
       ],
       "contact": [],
-      "note": "劇場専用フォーム未確認"
+      "_note": "劇場専用フォーム未確認"
     },
     {
       "name": "CineMalice（シネマリス）",
@@ -2442,7 +2467,7 @@
       "contact": [
         "https://cinema1900.wixsite.com/home/contactus1900"
       ],
-      "note": "メール info@cinema1900.jp も公式サイト掲載。横浜から町田市鶴川へ移転し2026年10月31日オープン"
+      "_note": "メール info@cinema1900.jp も公式サイト掲載。横浜から町田市鶴川へ移転し2026年10月31日オープン"
     },
     {
       "name": "109シネマズ木場",
@@ -2478,7 +2503,8 @@
       "contact": [
         "info@k2-cinema.com"
       ],
-      "note": "Xプロフィールに「お問合せはメールにてお願い致します」"
+      "note": "Xではなく、メールで送りましょう",
+      "_note": "Xプロフィールに「お問合せはメールにてお願い致します」"
     },
     {
       "name": "シネマブルースタジオ",
@@ -2492,7 +2518,8 @@
       "contact": [
         "tokyo@art-center.jp"
       ],
-      "note": "メールは運営・東京芸術センターの問い合わせ先"
+      "note": "メールは、運営する東京芸術センターの窓口です",
+      "_note": "メールは運営・東京芸術センターの問い合わせ先"
     },
     {
       "name": "船堀シネパル",
@@ -2504,7 +2531,8 @@
       "contact": [
         "funa.staff2022@gmail.com"
       ],
-      "note": "公式サイトに「上映作品に関するご要望はお受けしておりません」の記載あり"
+      "note": "上映作品への要望は受け付けていません",
+      "_note": "公式サイトに「上映作品に関するご要望はお受けしておりません」の記載あり"
     },
     {
       "name": "早稲田松竹",
@@ -2516,7 +2544,8 @@
         "https://x.com/wasedashochiku"
       ],
       "contact": [],
-      "note": "公式サイトに「上映してほしい作品のリクエスト、その他ご意見・ご要望はアンケートページから」とあるがURL未特定"
+      "note": "リクエストは、公式サイトのアンケートページで受け付けています",
+      "_note": "公式サイトに「上映してほしい作品のリクエスト、その他ご意見・ご要望はアンケートページから」とあるがURL未特定"
     },
     {
       "name": "シネマネコ",
@@ -2565,7 +2594,8 @@
       "contact": [
         "https://ws.formzu.net/dist/S479332905/"
       ],
-      "note": "メール manager@cinecitta.co.jp も公式サイト掲載。Xプロフィールに「個別返信は原則行っておりませんのでお問合せはお電話・メールにて」"
+      "note": "Xではなく、問い合わせページから送りましょう",
+      "_note": "メール manager@cinecitta.co.jp も公式サイト掲載。Xプロフィールに「個別返信は原則行っておりませんのでお問合せはお電話・メールにて」"
     },
     {
       "name": "TOHOシネマズ川崎",
@@ -2615,7 +2645,7 @@
       "contact": [
         "https://help.tjoy.jp/helpdesk?category_id=36&site_domain=default"
       ],
-      "note": "個別Xハンドル未特定。劇場公式サイトの「劇場公式X」リンクから辿ること"
+      "_note": "個別Xハンドル未特定。劇場公式サイトの「劇場公式X」リンクから辿ること"
     },
     {
       "name": "ローソン・ユナイテッドシネマ STYLE-S みなとみらい",
@@ -2730,7 +2760,7 @@
       "contact": [
         "knd-cine@coral.ocn.ne.jp"
       ],
-      "note": "メールは第三者サイト掲載（公式サイトで直接確認できず）"
+      "_note": "メールは第三者サイト掲載（公式サイトで直接確認できず）"
     },
     {
       "name": "県民共済シネマホール",
@@ -2742,7 +2772,8 @@
         "https://x.com/_kenminkyosai"
       ],
       "contact": [],
-      "note": "Xはかながわ県民共済公式アカウント（シネマホール上映案内も投稿）。問い合わせフォーム未特定"
+      "note": "Xは、かながわ県民共済のアカウントです",
+      "_note": "Xはかながわ県民共済公式アカウント（シネマホール上映案内も投稿）。問い合わせフォーム未特定"
     },
     {
       "name": "T・ジョイ横浜",
@@ -2824,7 +2855,8 @@
         "https://x.com/CINEMAAMIGO"
       ],
       "contact": [],
-      "note": "DMはお返事できない旨の案内あり（X問い合わせ不可）"
+      "note": "Xでの問い合わせやリクエストは控えましょう",
+      "_note": "DMはお返事できない旨の案内あり（X問い合わせ不可）"
     },
     {
       "name": "シネコヤ",
@@ -2871,7 +2903,8 @@
       "contact": [
         "https://atsuginoeigakan-kiki.com/contact/"
       ],
-      "note": "Web・メールでの上映リクエストへの個別対応はできない旨の案内あり。館内に要望シートあり（来場時に記入）"
+      "note": "Webやメールでのリクエストには対応していません。館内の要望シートに書けます",
+      "_note": "Web・メールでの上映リクエストへの個別対応はできない旨の案内あり。館内に要望シートあり（来場時に記入）"
     },
     {
       "name": "川崎市アートセンター アルテリオ映像館",
@@ -2932,7 +2965,7 @@
       "chain": "JMAX THEATER",
       "x": [],
       "contact": [],
-      "note": "個別X未確認"
+      "_note": "個別X未確認"
     },
     {
       "name": "T・ジョイ長岡",
@@ -2969,7 +3002,7 @@
         "https://www.cinewind.com/contact/",
         "info@cinewind.com"
       ],
-      "note": "公式サイト内の1ページに info@cinwwind.com という表記揺れあり（正は info@cinewind.com）"
+      "_note": "公式サイト内の1ページに info@cinwwind.com という表記揺れあり（正は info@cinewind.com）"
     },
     {
       "name": "高田世界館",
@@ -2984,7 +3017,8 @@
         "https://takadasekaikan.com/info",
         "info@takadasekaikan.com"
       ],
-      "note": "Xプロフィール「お問合せは公式サイト(メール)よりお願いします」"
+      "note": "Xではなく、メールで送りましょう",
+      "_note": "Xプロフィール「お問合せは公式サイト(メール)よりお願いします」"
     },
     {
       "name": "TOHOシネマズ甲府",
@@ -3005,7 +3039,8 @@
         "https://x.com/kofu_centralBe"
       ],
       "contact": [],
-      "note": "2026-11-20より劇場スタッフ入院のため臨時休業中（公式サイト・Xで告知、再開未定）"
+      "note": "臨時休業中です（再開は未定）。いまはリクエストを控えましょう",
+      "_note": "2026-11-20より劇場スタッフ入院のため臨時休業中（公式サイト・Xで告知、再開未定）"
     },
     {
       "name": "塩山シネマ",
@@ -3015,7 +3050,8 @@
       "chain": null,
       "x": [],
       "contact": [],
-      "note": "公式サイトで「☆休館中☆ 出張上映移動中」と告知"
+      "note": "休館中です。いまはリクエストを控えましょう",
+      "_note": "公式サイトで「☆休館中☆ 出張上映移動中」と告知"
     },
     {
       "name": "長野グランドシネマズ",
@@ -3027,7 +3063,7 @@
         "https://x.com/n_grandcinemas"
       ],
       "contact": [],
-      "note": "検索で出たGoogleフォームは当館のものと確認できないため採用しない"
+      "_note": "検索で出たGoogleフォームは当館のものと確認できないため採用しない"
     },
     {
       "name": "イオンシネマ松本",
@@ -3046,7 +3082,7 @@
       "chain": null,
       "x": [],
       "contact": [],
-      "note": "Instagram @matsumotocinemalights の投稿で「公式X」への言及はあるがハンドル確認できず。 のみ"
+      "_note": "Instagram @matsumotocinemalights の投稿で「公式X」への言及はあるがハンドル確認できず。 のみ"
     },
     {
       "name": "イオンシネマ須坂",
@@ -3078,7 +3114,8 @@
       "contact": [
         "info@uedaeigeki.com"
       ],
-      "note": "Xプロフィール「お問合せは公式サイトからお願いいたします」。公式サイトに問い合わせフォームへの言及あるがURL未確認。旧アドレス uedaeigeki@gmail.com の記載も過去記事にあり"
+      "note": "Xではなく、メールで送りましょう",
+      "_note": "Xプロフィール「お問合せは公式サイトからお願いいたします」。公式サイトに問い合わせフォームへの言及あるがURL未確認。旧アドレス uedaeigeki@gmail.com の記載も過去記事にあり"
     },
     {
       "name": "長野千石劇場",
@@ -3092,7 +3129,8 @@
       "contact": [
         "sengokugekijyou1367@gmail.com"
       ],
-      "note": "公式サイト料金・設備ページにメール記載。Xプロフィール「※こちらのアカウントではお客様からのお問い合わせ等は受け付けておりません※」"
+      "note": "Xではなく、メールで送りましょう",
+      "_note": "公式サイト料金・設備ページにメール記載。Xプロフィール「※こちらのアカウントではお客様からのお問い合わせ等は受け付けておりません※」"
     },
     {
       "name": "長野相生座・ロキシー",
@@ -3107,7 +3145,8 @@
         "http://www.naganoaioiza.com/article/13257448.html",
         "aioiza@movie.ocn.ne.jp"
       ],
-      "note": "映画リクエスト専用フォームあり http://www.naganoaioiza.com/article/13257451.html"
+      "note": "映画のリクエスト専用フォームがあります（http://www.naganoaioiza.com/article/13257451.html）",
+      "_note": "映画リクエスト専用フォームあり http://www.naganoaioiza.com/article/13257451.html"
     },
     {
       "name": "センゲキシネマズ",
@@ -3119,7 +3158,7 @@
         "https://x.com/sengeki_owl"
       ],
       "contact": [],
-      "note": "飯田センゲキシネマズ"
+      "_note": "飯田センゲキシネマズ"
     },
     {
       "name": "伊那旭座",
@@ -3131,7 +3170,7 @@
       "contact": [
         "asahiza@ina.janis.or.jp"
       ],
-      "note": "公式サイト asahiza.jpn.org に記載"
+      "_note": "公式サイト asahiza.jpn.org に記載"
     },
     {
       "name": "岡谷スカラ座",
@@ -3145,7 +3184,7 @@
       "contact": [
         "scalaza@alles.or.jp"
       ],
-      "note": "メールは岡谷市施設ページ等で確認（公式サイト内での確認はできていない）"
+      "_note": "メールは岡谷市施設ページ等で確認（公式サイト内での確認はできていない）"
     },
     {
       "name": "新星劇場（茅野）",
@@ -3158,7 +3197,8 @@
         "https://www.shinsei-gekijou.com/contactus.html",
         "newstar@po3.lcv.ne.jp"
       ],
-      "note": "2013年10月に閉館し、現在は映画企画・貸しホール・移動映写が中心（公式サイト）"
+      "note": "映画館としての営業は終了しています",
+      "_note": "2013年10月に閉館し、現在は映画企画・貸しホール・移動映写が中心（公式サイト）"
     },
     {
       "name": "飯田トキワ劇場",
@@ -3170,7 +3210,7 @@
         "https://x.com/tokiwa_cinema2"
       ],
       "contact": [],
-      "note": "Xプロフィール「初代アカウントはログインできないため、新しくリニューアルしました」"
+      "_note": "Xプロフィール「初代アカウントはログインできないため、新しくリニューアルしました」"
     },
     {
       "name": "東座（塩尻）",
@@ -3182,7 +3222,7 @@
       "contact": [
         "azumaza@xqb.biglobe.ne.jp"
       ],
-      "note": "公式サイトでは azumaza★xqb.biglobe.ne.jp（★を＠に変更）。FROM EAST上映会の問い合わせ・リクエストは fromeast102@kmh.biglobe.ne.jp"
+      "_note": "公式サイトでは azumaza★xqb.biglobe.ne.jp（★を＠に変更）。FROM EAST上映会の問い合わせ・リクエストは fromeast102@kmh.biglobe.ne.jp"
     },
     {
       "name": "アイシティシネマ",
@@ -3192,7 +3232,7 @@
       "chain": null,
       "x": [],
       "contact": [],
-      "note": "公式 inouedp.co.jp/icitycinema/、 のみ"
+      "_note": "公式 inouedp.co.jp/icitycinema/、 のみ"
     },
     {
       "name": "JMAX THEATERとやま",
@@ -3204,7 +3244,7 @@
         "https://x.com/J_Maxtoyama"
       ],
       "contact": [],
-      "note": "公式サイトのキャンペーン告知で確認"
+      "_note": "公式サイトのキャンペーン告知で確認"
     },
     {
       "name": "TOHOシネマズファボーレ富山",
@@ -3237,7 +3277,8 @@
         "https://hotori.jp/contact",
         "info@hotori.jp"
       ],
-      "note": "公式FAQ「映画のリクエストをしたいのですが。→お問い合わせフォームより、お問い合わせの種類から『映画のリクエスト』を選択」"
+      "note": "フォームでは、お問い合わせの種類で「映画のリクエスト」を選びましょう",
+      "_note": "公式FAQ「映画のリクエストをしたいのですが。→お問い合わせフォームより、お問い合わせの種類から『映画のリクエスト』を選択」"
     },
     {
       "name": "イオンシネマとなみ",
@@ -3258,7 +3299,7 @@
         "https://x.com/otaya_za"
       ],
       "contact": [],
-      "note": "OTAYA TOMOS内、 のみ確認"
+      "_note": "OTAYA TOMOS内、 のみ確認"
     },
     {
       "name": "イオンシネマ金沢",
@@ -3339,7 +3380,7 @@
       "contact": [
         "mail@cine-monde.com"
       ],
-      "note": "公式劇場案内ページのE-mail欄はマスク表示だが、他掲載で同アドレス確認"
+      "_note": "公式劇場案内ページのE-mail欄はマスク表示だが、他掲載で同アドレス確認"
     },
     {
       "name": "福井コロナシネマワールド",
@@ -3362,7 +3403,7 @@
       "contact": [
         "fukui-metro@live.jp"
       ],
-      "note": "公式サイト fukuimetro.jp に記載"
+      "_note": "公式サイト fukuimetro.jp に記載"
     },
     {
       "name": "鯖江アレックスシネマ",
@@ -3383,7 +3424,7 @@
       "chain": null,
       "x": [],
       "contact": [],
-      "note": "電話中心。公式X・フォーム未確認"
+      "_note": "電話中心。公式X・フォーム未確認"
     },
     {
       "name": "敦賀アレックスシネマ",
@@ -3397,7 +3438,7 @@
       "contact": [
         "https://alex-cinemas.com/turuga/inquiry/"
       ],
-      "note": "食べログの公式アカウント欄で確認（公式サイトでの確認は弱い）"
+      "_note": "食べログの公式アカウント欄で確認（公式サイトでの確認は弱い）"
     },
     {
       "name": "TOHOシネマズ岐阜",
@@ -3447,7 +3488,7 @@
       "contact": [
         "https://www.tochiko.co.jp/royal.html"
       ],
-      "note": "公式サイトのみ。問い合わせはCINEXで受付（電話中心）、フォーム未確認"
+      "_note": "公式サイトのみ。問い合わせはCINEXで受付（電話中心）、フォーム未確認"
     },
     {
       "name": "CINEX",
@@ -3459,7 +3500,7 @@
       "contact": [
         "https://www.tochiko.co.jp/"
       ],
-      "note": "公式サイトのみ、フォーム未確認。同一運営のロイヤル劇場Xは @gifuroyal、Instagram @cinex_royal はCINEX＆ロイヤル劇場共通"
+      "_note": "公式サイトのみ、フォーム未確認。同一運営のロイヤル劇場Xは @gifuroyal、Instagram @cinex_royal はCINEX＆ロイヤル劇場共通"
     },
     {
       "name": "イオンシネマ土岐",
@@ -3480,7 +3521,8 @@
       "contact": [
         "https://www.ma-go.co.jp/contact/"
       ],
-      "note": "施設（マーゴ）のお問い合わせページ。電話での問い合わせを案内"
+      "note": "施設共通のお問い合わせページです",
+      "_note": "施設（マーゴ）のお問い合わせページ。電話での問い合わせを案内"
     },
     {
       "name": "静岡東宝会館",
@@ -3494,7 +3536,7 @@
       "contact": [
         "https://www.cine-7.com/stk_faq.html"
       ],
-      "note": "公式FAQ。フォーム／メール未確認、電話中心"
+      "_note": "公式FAQ。フォーム／メール未確認、電話中心"
     },
     {
       "name": "MOVIX清水",
@@ -3535,7 +3577,8 @@
       "contact": [
         "http://cineplaza.net/"
       ],
-      "note": "公式サイトのみ、フォーム未確認。Xプロフィールに「こちらでのご質問にはお応えできません。お手数ですが、メールまたはお電話にてお問合わせ下さい」と記載"
+      "note": "Xでの問い合わせやリクエストは控えましょう",
+      "_note": "公式サイトのみ、フォーム未確認。Xプロフィールに「こちらでのご質問にはお応えできません。お手数ですが、メールまたはお電話にてお問合わせ下さい」と記載"
     },
     {
       "name": "TOHOシネマズららぽーと磐田",
@@ -3558,7 +3601,7 @@
       "contact": [
         "http://www.cineprego.jp/"
       ],
-      "note": "公式サイトのみ。フォーム／メール未確認"
+      "_note": "公式サイトのみ。フォーム／メール未確認"
     },
     {
       "name": "シネシティ ザート",
@@ -3572,7 +3615,7 @@
       "contact": [
         "http://www.zart.jp/contact/"
       ],
-      "note": "公式お問合せフォーム"
+      "_note": "公式お問合せフォーム"
     },
     {
       "name": "静岡シネギャラリー",
@@ -3586,7 +3629,8 @@
       "contact": [
         "https://www.cine-gallery.jp/tyuui_1.html"
       ],
-      "note": "公式FAQ。FAQに「TwitterなどのSNSでリクエストを送ってくださっても結構です」と記載あり"
+      "note": "リクエストはSNSでも受け付けています",
+      "_note": "公式FAQ。FAQに「TwitterなどのSNSでリクエストを送ってくださっても結構です」と記載あり"
     },
     {
       "name": "シネマイーラ",
@@ -3600,7 +3644,7 @@
       "contact": [
         "cinemae_ra@ivy.ocn.ne.jp"
       ],
-      "note": "メールは公式サイト掲載。Xプロフィールに「個別での返信対応はしておりません」と記載"
+      "_note": "メールは公式サイト掲載。Xプロフィールに「個別での返信対応はしておりません」と記載"
     },
     {
       "name": "シネマサンシャインららぽーと沼津",
@@ -3634,7 +3678,7 @@
       "contact": [
         "https://www.joyland.jp/contents/cinema/qa.html"
       ],
-      "note": "公式よくある質問。電話案内中心"
+      "_note": "公式よくある質問。電話案内中心"
     },
     {
       "name": "109シネマズ名古屋",
@@ -3760,7 +3804,8 @@
       "contact": [
         "https://eiga.starcat.co.jp/eiga-contact/"
       ],
-      "note": "Xは伏見ミリオン座と共通アカウント。プロフィールに「返信は出来かねます」と記載"
+      "note": "Xは伏見ミリオン座と共通です",
+      "_note": "Xは伏見ミリオン座と共通アカウント。プロフィールに「返信は出来かねます」と記載"
     },
     {
       "name": "TOHOシネマズ木曽川",
@@ -3905,7 +3950,7 @@
         "eiga@cinemaskhole.co.jp",
         "eigacinemaskhole@gmail.com"
       ],
-      "note": "メールは公式サイト掲載（2件）"
+      "_note": "メールは公式サイト掲載（2件）"
     },
     {
       "name": "伏見ミリオン座",
@@ -3919,7 +3964,8 @@
       "contact": [
         "https://eiga.starcat.co.jp/eiga-contact/"
       ],
-      "note": "Xはセンチュリーシネマと共通アカウント。プロフィールに「返信は出来かねます」と記載"
+      "note": "Xはセンチュリーシネマと共通です",
+      "_note": "Xはセンチュリーシネマと共通アカウント。プロフィールに「返信は出来かねます」と記載"
     },
     {
       "name": "三越映画劇場",
@@ -3931,7 +3977,8 @@
       "contact": [
         "eiga@hoshigaoka.co.jp"
       ],
-      "note": "公式サイト掲載。ただし団体貸切の申込・問い合わせ用と明記"
+      "note": "メールは団体貸切の申し込み用です。リクエストには使わないようにしましょう",
+      "_note": "公式サイト掲載。ただし団体貸切の申込・問い合わせ用と明記"
     },
     {
       "name": "安城コロナシネマワールド",
@@ -3954,7 +4001,7 @@
       "contact": [
         "nagoyaKneu@gmail.com"
       ],
-      "note": "公式サイトに「お問い合わせ」として掲載"
+      "_note": "公式サイトに「お問い合わせ」として掲載"
     },
     {
       "name": "イオンシネマ津南",
@@ -4013,7 +4060,7 @@
       "contact": [
         "https://shintomiza.whitesnow.jp/"
       ],
-      "note": "公式サイトのみ。フォーム／メール未確認"
+      "_note": "公式サイトのみ。フォーム／メール未確認"
     },
     {
       "name": "109シネマズ明和",
@@ -4074,7 +4121,7 @@
       "contact": [
         "info@vivacitycinema.co.jp"
       ],
-      "note": "メールは第三者サイト掲載（公式サイトでは電話案内）。公式サイト https://www.vivacitycinema.co.jp/"
+      "_note": "メールは第三者サイト掲載（公式サイトでは電話案内）。公式サイト https://www.vivacitycinema.co.jp/"
     },
     {
       "name": "T・ジョイ京都",
@@ -4144,7 +4191,7 @@
       "contact": [
         "info@demachiza.com"
       ],
-      "note": "メールは公式サイト掲載"
+      "_note": "メールは公式サイト掲載"
     },
     {
       "name": "京都シネマ",
@@ -4158,7 +4205,7 @@
       "contact": [
         "https://www.kyotocinema.jp/menu/category/contact/"
       ],
-      "note": "公式お問い合わせフォーム"
+      "_note": "公式お問い合わせフォーム"
     },
     {
       "name": "京都文化博物館映像ホール",
@@ -4172,7 +4219,8 @@
       "contact": [
         "https://www.bunpaku.or.jp/contact/form/"
       ],
-      "note": "X・フォームとも京都文化博物館共通（映像ホール単独ではない）"
+      "note": "Xもフォームも、京都文化博物館全体の窓口です",
+      "_note": "X・フォームとも京都文化博物館共通（映像ホール単独ではない）"
     },
     {
       "name": "アップリンク京都",
@@ -4182,7 +4230,7 @@
       "chain": "アップリンク",
       "x": [],
       "contact": [],
-      "note": "個別X・メール未確認"
+      "_note": "個別X・メール未確認"
     },
     {
       "name": "福知山シネマ",
@@ -4196,7 +4244,7 @@
       "contact": [
         "cinemainfo@fukuchiyama-cinema.com"
       ],
-      "note": "メールは公式サイト掲載"
+      "_note": "メールは公式サイト掲載"
     },
     {
       "name": "舞鶴八千代館",
@@ -4210,7 +4258,7 @@
       "contact": [
         "http://maizuru-yachiyo.com/"
       ],
-      "note": "公式サイトのみ。フォーム／メール未確認"
+      "_note": "公式サイトのみ。フォーム／メール未確認"
     },
     {
       "name": "TOHOシネマズ梅田",
@@ -4396,7 +4444,7 @@
       "contact": [
         "kinema@omcube.jp"
       ],
-      "note": "Xは公式アカウントとしてプレスリリースに明記"
+      "_note": "Xは公式アカウントとしてプレスリリースに明記"
     },
     {
       "name": "T・ジョイ梅田",
@@ -4434,7 +4482,8 @@
       "contact": [
         "https://www.sci-museum.jp/faq"
       ],
-      "note": "Xは広報アカウント。公式FAQに「メールでのお問い合わせは受け付けておりません」と記載"
+      "note": "Xは科学館全体の広報アカウントです",
+      "_note": "Xは広報アカウント。公式FAQに「メールでのお問い合わせは受け付けておりません」と記載"
     },
     {
       "name": "TOHOシネマズなんば・別館",
@@ -4455,7 +4504,7 @@
       "contact": [
         "https://abenoapollocinema-apollocinema.spiral-site.com/"
       ],
-      "note": "FAQ https://apollocinema.kin-ei.co.jp/qa/"
+      "_note": "FAQ https://apollocinema.kin-ei.co.jp/qa/"
     },
     {
       "name": "新世界東映",
@@ -4467,7 +4516,8 @@
       "contact": [
         "https://shinsekai-toei.com/contact/"
       ],
-      "note": "公式お問い合わせページ（電話番号のみ記載）。2026-12-11付で映写機故障により上映中止のお知らせあり"
+      "note": "映写機の故障で上映を中止しています（12/11のお知らせ）。いまはリクエストを控えましょう",
+      "_note": "公式お問い合わせページ（電話番号のみ記載）。2026-12-11付で映写機故障により上映中止のお知らせあり"
     },
     {
       "name": "シネ・ヌーヴォ",
@@ -4494,7 +4544,8 @@
       "contact": [
         "https://contact.aeoncinema.com/contact/?JobID=pc.toiawase.agreement"
       ],
-      "note": "イオンシネマ共通フォーム"
+      "note": "イオンシネマ共通のお問い合わせフォームです",
+      "_note": "イオンシネマ共通フォーム"
     },
     {
       "name": "kino cinema心斎橋",
@@ -4519,7 +4570,7 @@
       "contact": [
         "nanagei@nanagei.com"
       ],
-      "note": "メールは公式チケットサイト掲載"
+      "_note": "メールは公式チケットサイト掲載"
     },
     {
       "name": "シアターセブン",
@@ -4533,7 +4584,7 @@
       "contact": [
         "info@theater-seven.com"
       ],
-      "note": "メールは公式サイト掲載"
+      "_note": "メールは公式サイト掲載"
     },
     {
       "name": "109シネマズHAT神戸",
@@ -4637,7 +4688,7 @@
       "contact": [
         "cl_koube@ttcg.jp"
       ],
-      "note": "メールは公式アクセスページ掲載"
+      "_note": "メールは公式アクセスページ掲載"
     },
     {
       "name": "パルシネマしんこうえん",
@@ -4651,7 +4702,7 @@
       "contact": [
         "https://www.palcinema.net/info"
       ],
-      "note": "公式お問い合わせページ"
+      "_note": "公式お問い合わせページ"
     },
     {
       "name": "新開地アートひろば",
@@ -4663,7 +4714,7 @@
       "contact": [
         "https://s-ah.jp/contact/"
       ],
-      "note": "公式問い合わせフォーム。Instagram @s_art_hiroba は確認"
+      "_note": "公式問い合わせフォーム。Instagram @s_art_hiroba は確認"
     },
     {
       "name": "神戸元町映画館",
@@ -4677,7 +4728,7 @@
       "contact": [
         "info@motoei.com"
       ],
-      "note": "公式お問い合わせページ https://www.motoei.com/contact/ もあり"
+      "_note": "公式お問い合わせページ https://www.motoei.com/contact/ もあり"
     },
     {
       "name": "Cinema KOBE",
@@ -4691,7 +4742,7 @@
       "contact": [
         "https://cinemakobe.jimdofree.com/"
       ],
-      "note": "公式サイトのみ。フォーム／メール未確認、電話中心"
+      "_note": "公式サイトのみ。フォーム／メール未確認、電話中心"
     },
     {
       "name": "アースシネマズ姫路",
@@ -4705,7 +4756,8 @@
       "contact": [
         "https://earthcinemas.co.jp/access/"
       ],
-      "note": "公式アクセスページ（電話案内）。Xプロフィールに「お問い合わせは直接劇場まで」と記載"
+      "note": "Xでの問い合わせやリクエストは控えましょう",
+      "_note": "公式アクセスページ（電話案内）。Xプロフィールに「お問い合わせは直接劇場まで」と記載"
     },
     {
       "name": "シネ・ピピア",
@@ -4719,7 +4771,7 @@
       "contact": [
         "office@cinepipia.com"
       ],
-      "note": "メールは劇場プレスリリース掲載"
+      "_note": "メールは劇場プレスリリース掲載"
     },
     {
       "name": "カナートホール",
@@ -4731,7 +4783,7 @@
       "contact": [
         "https://h2o-scdev.co.jp/SC/nishikobe/hall/index.html"
       ],
-      "note": "公式サイトのみ。フォーム／メール未確認、電話中心"
+      "_note": "公式サイトのみ。フォーム／メール未確認、電話中心"
     },
     {
       "name": "塚口サンサン劇場",
@@ -4745,7 +4797,8 @@
       "contact": [
         "https://www.crents-ve.co.jp/"
       ],
-      "note": "公式サイトのみ、フォーム未確認。公式ブログに「お問い合わせはお電話にてお願いいたします。DMには対応をしておりません」と記載"
+      "note": "Xでの問い合わせやリクエストは控えましょう",
+      "_note": "公式サイトのみ、フォーム未確認。公式ブログに「お問い合わせはお電話にてお願いいたします。DMには対応をしておりません」と記載"
     },
     {
       "name": "プラット赤穂シネマ",
@@ -4757,7 +4810,8 @@
       "contact": [
         "https://www.plat-ako.com/contact/"
       ],
-      "note": "施設共通フォーム。映画館の急ぎの件は直接電話するよう案内あり"
+      "note": "施設共通のお問い合わせフォームです",
+      "_note": "施設共通フォーム。映画館の急ぎの件は直接電話するよう案内あり"
     },
     {
       "name": "豊岡劇場",
@@ -4869,7 +4923,8 @@
       "contact": [
         "https://www.purpletown.com/cinemacontact"
       ],
-      "note": "Xプロフィールに「DM、メッセージでの返信はできかねますのでお電話にて」と記載"
+      "note": "Xではなく、問い合わせページから送りましょう",
+      "_note": "Xプロフィールに「DM、メッセージでの返信はできかねますのでお電話にて」と記載"
     },
     {
       "name": "鳥取シネマ",
@@ -4883,7 +4938,8 @@
       "contact": [
         "https://tottoricinema.com/mail/"
       ],
-      "note": "Xプロフィールに「お問い合わせはHPの『お問い合わせ/CONTACT』、またはお電話にて」と記載"
+      "note": "Xではなく、問い合わせページから送りましょう",
+      "_note": "Xプロフィールに「お問い合わせはHPの『お問い合わせ/CONTACT』、またはお電話にて」と記載"
     },
     {
       "name": "T・ジョイ出雲",
@@ -4913,7 +4969,7 @@
       "chain": null,
       "x": [],
       "contact": [],
-      "note": "公式サイト（onozawacinema.com）"
+      "_note": "公式サイト（onozawacinema.com）"
     },
     {
       "name": "イオンシネマ岡山",
@@ -4961,7 +5017,7 @@
       "chain": null,
       "x": [],
       "contact": [],
-      "note": "公式サイト（merpa.info）"
+      "_note": "公式サイト（merpa.info）"
     },
     {
       "name": "イオンシネマ広島",
@@ -4998,7 +5054,7 @@
       "chain": null,
       "x": [],
       "contact": [],
-      "note": "公式サイト（furec.jp）"
+      "_note": "公式サイト（furec.jp）"
     },
     {
       "name": "福山コロナシネマワールド",
@@ -5061,7 +5117,8 @@
       "contact": [
         "https://johakyu.co.jp/contact/"
       ],
-      "note": "公開予定の個別問い合わせには返信できかねる旨の記載あり"
+      "note": "公開予定についての問い合わせには、返事ができないそうです",
+      "_note": "公開予定の個別問い合わせには返信できかねる旨の記載あり"
     },
     {
       "name": "夢売劇場 サロンシネマ1・2",
@@ -5075,7 +5132,8 @@
       "contact": [
         "https://johakyu.co.jp/contact/"
       ],
-      "note": "八丁座と共通窓口。公開予定の個別問い合わせには返信できかねる旨の記載あり"
+      "note": "問い合わせページは八丁座と共通です。公開予定についての問い合わせには、返事ができないそうです",
+      "_note": "八丁座と共通窓口。公開予定の個別問い合わせには返信できかねる旨の記載あり"
     },
     {
       "name": "横川シネマ",
@@ -5087,7 +5145,8 @@
       "contact": [
         "cinema-st@mx41.tiki.ne.jp"
       ],
-      "note": "公式サイトに「ご意見・ご感想、劇場へのリクエスト」宛として明記。Xは公式サイトに案内あるがハンドル未確認"
+      "note": "リクエストはメールで受け付けています",
+      "_note": "公式サイトに「ご意見・ご感想、劇場へのリクエスト」宛として明記。Xは公式サイトに案内あるがハンドル未確認"
     },
     {
       "name": "呉ポポロ",
@@ -5110,7 +5169,8 @@
       "contact": [
         "cinema-onomichi@water.ocn.ne.jp"
       ],
-      "note": "メールは公式サイトではグッズ注文用として掲載"
+      "note": "メールはグッズの注文用です。リクエストはXで1回だけ届けましょう",
+      "_note": "メールは公式サイトではグッズ注文用として掲載"
     },
     {
       "name": "イオンシネマ防府",
@@ -5140,7 +5200,7 @@
       "chain": null,
       "x": [],
       "contact": [],
-      "note": "公式サイト（cinesqu.com）は電話のみ確認"
+      "_note": "公式サイト（cinesqu.com）は電話のみ確認"
     },
     {
       "name": "山口情報芸術センター",
@@ -5152,7 +5212,7 @@
       "contact": [
         "information@ycam.jp"
       ],
-      "note": "一般問い合わせ用メール"
+      "_note": "一般問い合わせ用メール"
     },
     {
       "name": "MOVIX周南",
@@ -5171,17 +5231,18 @@
       "chain": null,
       "x": [],
       "contact": [],
-      "note": "公式サイト（hagi-twincinema.org）。Facebookのみ確認"
+      "_note": "公式サイト（hagi-twincinema.org）。Facebookのみ確認"
     },
     {
       "name": "シネマ・ヌーヴェル",
       "region": "中国",
       "prefecture": "山口県",
-      "site": "https://www.cinemanouvelle.com/",
+      "site": "https://cinema-nouvelle.com/",
       "chain": null,
       "x": [],
       "contact": [],
-      "note": "12/19公開（遅れ公開）。548館マスター未収録だったため追加。問い合わせは電話のみ確認"
+      "note": "12/19公開（遅れ公開）",
+      "_note": "548館マスター未収録だったため追加。問い合わせは電話のみ確認"
     },
     {
       "name": "イオンシネマ徳島",
@@ -5213,7 +5274,7 @@
         "https://x.com/ufotablecinema"
       ],
       "contact": [],
-      "note": "Xは公式サイト記載"
+      "_note": "Xは公式サイト記載"
     },
     {
       "name": "イオンシネマ綾川",
@@ -5254,7 +5315,8 @@
       "contact": [
         "https://kagawa-soleil.co.jp/contact"
       ],
-      "note": "Xプロフィールに「こちらでのお問い合わせには返信できかねます…お問い合わせはHPもしくはメールより」と記載。メール info@kagawa-soleil.co.jp も確認"
+      "note": "Xではなく、問い合わせページから送りましょう",
+      "_note": "Xプロフィールに「こちらでのお問い合わせには返信できかねます…お問い合わせはHPもしくはメールより」と記載。メール info@kagawa-soleil.co.jp も確認"
     },
     {
       "name": "シネマサンシャイン衣山",
@@ -5266,7 +5328,8 @@
         "https://x.com/cs_ehime"
       ],
       "contact": [],
-      "note": "愛媛3館共通"
+      "note": "Xは、愛媛の3館で共通です",
+      "_note": "愛媛3館共通"
     },
     {
       "name": "イオンシネマ今治新都市",
@@ -5287,7 +5350,8 @@
         "https://x.com/cs_ehime"
       ],
       "contact": [],
-      "note": "愛媛3館共通"
+      "note": "Xは、愛媛の3館で共通です",
+      "_note": "愛媛3館共通"
     },
     {
       "name": "シネマサンシャイン エミフルMASAKI",
@@ -5299,7 +5363,8 @@
         "https://x.com/cs_ehime"
       ],
       "contact": [],
-      "note": "愛媛3館共通"
+      "note": "Xは、愛媛の3館で共通です",
+      "_note": "愛媛3館共通"
     },
     {
       "name": "TOHOシネマズ新居浜",
@@ -5329,7 +5394,8 @@
       "contact": [
         "http://neconote.jp/atago/inquiry.php"
       ],
-      "note": "公式サイトに2026年1月23日より休館の案内あり"
+      "note": "2026年1月23日から休館中です。いまはリクエストを控えましょう",
+      "_note": "公式サイトに2026年1月23日より休館の案内あり"
     },
     {
       "name": "T・ジョイ博多",
@@ -5501,7 +5567,7 @@
         "https://x.com/kbccinema"
       ],
       "contact": [],
-      "note": "LINEでは問い合わせを受け付けず電話へ、との案内あり"
+      "_note": "LINEでは問い合わせを受け付けず電話へ、との案内あり"
     },
     {
       "name": "kino cinema 天神",
@@ -5564,7 +5630,7 @@
         "https://x.com/okawa_cinema"
       ],
       "contact": [],
-      "note": "電話のみ確認"
+      "_note": "電話のみ確認"
     },
     {
       "name": "イオンシネマ佐賀大和",
@@ -5594,7 +5660,8 @@
       "contact": [
         "ticket@ciema.info"
       ],
-      "note": "イベント申込・問い合わせ用として掲載"
+      "note": "メールはイベントの申し込み・問い合わせ用です",
+      "_note": "イベント申込・問い合わせ用として掲載"
     },
     {
       "name": "THEATER ENYA",
@@ -5619,7 +5686,7 @@
         "https://x.com/cinemataiyo"
       ],
       "contact": [],
-      "note": "リクエスト上映の実績投稿あり"
+      "_note": "リクエスト上映の実績投稿あり"
     },
     {
       "name": "TOHOシネマズ長崎",
@@ -5651,7 +5718,7 @@
       "contact": [
         "info@cinema-central.com"
       ],
-      "note": "公式サイト掲載のPDFに記載。SNSはInstagramのみ確認"
+      "_note": "公式サイト掲載のPDFに記載。SNSはInstagramのみ確認"
     },
     {
       "name": "熊本ピカデリー",
@@ -5701,7 +5768,8 @@
       "contact": [
         "info@denkikan.com"
       ],
-      "note": "Xプロフィールに「DMやコメントなどでのお問い合わせはお答え出来かねます」と記載"
+      "note": "Xではなく、メールで送りましょう",
+      "_note": "Xプロフィールに「DMやコメントなどでのお問い合わせはお答え出来かねます」と記載"
     },
     {
       "name": "イオンシネマ熊本",
@@ -5729,7 +5797,8 @@
       "chain": null,
       "x": [],
       "contact": [],
-      "note": "リクエスト随時受付の記載はあるが宛先未確認"
+      "note": "公式サイトに、リクエストを受け付けているという案内があります",
+      "_note": "リクエスト随時受付の記載はあるが宛先未確認"
     },
     {
       "name": "小国シネホール",
@@ -5739,7 +5808,7 @@
       "chain": null,
       "x": [],
       "contact": [],
-      "note": "毎日上映ではなくInstagram案内あり"
+      "_note": "毎日上映ではなくInstagram案内あり"
     },
     {
       "name": "T・ジョイパークプレイス大分",
@@ -5789,7 +5858,7 @@
         "https://x.com/cinema5oita"
       ],
       "contact": [],
-      "note": "Xは公式サイトのリンクで確認"
+      "_note": "Xは公式サイトのリンクで確認"
     },
     {
       "name": "シネマ5bis",
@@ -5801,7 +5870,8 @@
         "https://x.com/cinema5oita"
       ],
       "contact": [],
-      "note": "Xはシネマ5と共通（公式サイト共通）"
+      "note": "Xはシネマ5と共通です",
+      "_note": "Xはシネマ5と共通（公式サイト共通）"
     },
     {
       "name": "別府ブルーバード劇場",
@@ -5815,7 +5885,8 @@
       "contact": [
         "beppubluebirdgekijo@gmail.com"
       ],
-      "note": "メールはイベント問い合わせ先として掲載"
+      "note": "メールはイベントの問い合わせ用です",
+      "_note": "メールはイベント問い合わせ先として掲載"
     },
     {
       "name": "日田シネマテーク・リベルテ",
@@ -5867,7 +5938,8 @@
       "contact": [
         "kinema@bunkahonpo.or.jp"
       ],
-      "note": "公式に「リクエストなどご意見は直接メールにて受付」「お問い合わせ/上映作品リクエスト等はメールにて承ります」と記載"
+      "note": "リクエストはメールで受け付けています",
+      "_note": "公式に「リクエストなどご意見は直接メールにて受付」「お問い合わせ/上映作品リクエスト等はメールにて承ります」と記載"
     },
     {
       "name": "延岡シネマ",
@@ -5886,7 +5958,7 @@
       "chain": null,
       "x": [],
       "contact": [],
-      "note": "公式サイト（cineport.jp）は電話のみ確認"
+      "_note": "公式サイト（cineport.jp）は電話のみ確認"
     },
     {
       "name": "鹿児島ミッテ10",
@@ -5900,7 +5972,8 @@
       "contact": [
         "https://help.tjoy.jp/helpdesk?category_id=49&site_domain=default"
       ],
-      "note": "問い合わせはT・ジョイ共通窓口"
+      "note": "T・ジョイ共通のお問い合わせページです",
+      "_note": "問い合わせはT・ジョイ共通窓口"
     },
     {
       "name": "シネマサンシャイン姶良",
@@ -5945,7 +6018,7 @@
       "contact": [
         "https://kagocine.net/contact"
       ],
-      "note": "メール info@kagocine.net も確認"
+      "_note": "メール info@kagocine.net も確認"
     },
     {
       "name": "リナシアター（鹿屋）",
@@ -5957,7 +6030,8 @@
       "contact": [
         "https://www.kanoyashimin.jp/about/contact.html"
       ],
-      "note": "リナシティかのや施設共通のお問い合わせページ。劇場専用メールなし"
+      "note": "施設共通のお問い合わせページです",
+      "_note": "リナシティかのや施設共通のお問い合わせページ。劇場専用メールなし"
     },
     {
       "name": "シネマパニック（奄美）",
@@ -5987,7 +6061,7 @@
       "chain": null,
       "x": [],
       "contact": [],
-      "note": "スターシアターズ系。電話のみ確認"
+      "_note": "スターシアターズ系。電話のみ確認"
     },
     {
       "name": "シネマパレット",
@@ -5997,7 +6071,7 @@
       "chain": null,
       "x": [],
       "contact": [],
-      "note": "スターシアターズ系。電話のみ確認"
+      "_note": "スターシアターズ系。電話のみ確認"
     },
     {
       "name": "サザンプレックス",
@@ -6007,7 +6081,7 @@
       "chain": null,
       "x": [],
       "contact": [],
-      "note": "スターシアターズ系。電話のみ確認"
+      "_note": "スターシアターズ系。電話のみ確認"
     },
     {
       "name": "桜坂劇場ホール",
@@ -6021,7 +6095,7 @@
       "contact": [
         "https://sakura-zaka.com/?page_id=191"
       ],
-      "note": "お問い合わせページにE-mail: main@sakura-zaka.com 記載"
+      "_note": "お問い合わせページにE-mail: main@sakura-zaka.com 記載"
     },
     {
       "name": "シネマプラザハウス 1954",
@@ -6031,7 +6105,7 @@
       "chain": null,
       "x": [],
       "contact": [],
-      "note": "スターシアターズ系。電話のみ確認"
+      "_note": "スターシアターズ系。電話のみ確認"
     },
     {
       "name": "ミハマ7プレックス",
@@ -6041,7 +6115,7 @@
       "chain": null,
       "x": [],
       "contact": [],
-      "note": "スターシアターズ系。電話のみ確認"
+      "_note": "スターシアターズ系。電話のみ確認"
     },
     {
       "name": "シアタードーナツ・オキナワ",
@@ -6055,7 +6129,7 @@
       "contact": [
         "theaterdonut@icloud.com"
       ],
-      "note": "問い合わせ・貸切相談は電話で、との案内あり"
+      "_note": "問い合わせ・貸切相談は電話で、との案内あり"
     },
     {
       "name": "よしもと南の島パニパニシネマ",
@@ -6065,7 +6139,7 @@
       "chain": null,
       "x": [],
       "contact": [],
-      "note": "電話のみ確認"
+      "_note": "電話のみ確認"
     },
     {
       "name": "CINEMA RYCOM",
@@ -6075,7 +6149,7 @@
       "chain": null,
       "x": [],
       "contact": [],
-      "note": "スターシアターズ系。電話のみ確認"
+      "_note": "スターシアターズ系。電話のみ確認"
     }
   ]
 }

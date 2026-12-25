@@ -250,9 +250,9 @@ mark{color:inherit;background:none;font-weight:700;text-decoration:underline;tex
 .ct thead th{background:var(--blue2);font-size:13px;color:var(--sub)}
 .ct tbody th{width:30%;font-weight:700}
 .ct td:last-child{width:22%;white-space:nowrap}
-#ctx .ct td:last-child{width:auto;white-space:normal;font-size:14px;color:var(--sub)}#ctx .ct tbody th{width:24%}#ctx .ct td[data-l="X"]{white-space:nowrap}
+#ctx .ct td:last-child{width:auto;white-space:normal}#ctx .ct td[data-l="備考"]{font-size:14px;color:var(--sub);text-wrap:balance}#ctx .ct tbody th{width:24%}#ctx .ct td[data-l="X"]{white-space:nowrap}
 .ctf{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0}.ctf label{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:700;color:var(--sub)}.ctf select{min-height:44px;min-width:10em;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:inherit;font-size:16px;padding:6px 10px}
-.un{color:var(--sub);font-size:13px}#contact small.cc{display:inline;font-size:12px;color:var(--sub);margin-left:.3em}#ctx .ct tbody th small{font-weight:400}
+#contact small.cc{display:inline;font-size:12px;color:var(--sub);margin-left:.3em}#ctx .ct tbody th small{font-weight:400}
 @media(max-width:700px){.ct thead{display:none}.ct tr,.ct th,.ct td{display:block;width:auto !important}.ct tbody th{border-top:1px solid var(--line);padding-bottom:2px}.ct td{border-top:0;padding-top:4px}.ct td::before{content:attr(data-l);display:block;font-size:12px;color:var(--sub)}}
 /* 英字ラベル：明るい地では黄色チップ＋墨色、暗い地では黄色文字 */
 h2[data-en]::before{content:attr(data-en);display:block;width:max-content;white-space:nowrap;margin-bottom:12px;padding:5px 12px 5px 14px;font:800 12px/1.2 "LINE Seed JP",sans-serif;color:#fff;background:#D81B72;border-radius:3px}
@@ -305,7 +305,9 @@ footer li{font-size:14px;margin:.2em 0}
 #ctx .ct tbody th small::before{content:"（"}#ctx .ct tbody th small::after{content:"）"}
 #ctx .ct td::before{content:none}
 #ctx .ct td[data-l="備考"]{grid-column:1/-1;margin-top:4px;font-size:13px}
-#ctx .ct td[data-l="備考"]:empty{display:none}
+#ctx .ct td:empty{display:none}
+/* 送り先とXの片方しかない劇場は、横幅いっぱいを使う */
+#ctx .ct td[data-l="送り先"]:has(+td:empty),#ctx .ct td[data-l="送り先"]:empty+td{grid-column:1/-1}
 #ctx .ct td[data-l="X"]{white-space:normal;word-break:break-all}
 }
 ul.bl{margin:.4em 0 .9em;padding-left:1.2em}ul.bl li{margin:.25em 0}ul.lead.bl{max-width:none}
@@ -765,7 +767,7 @@ const PH='0\\d{1,4}-\\d{1,4}-\\d{3,4}';
 const nophone=s=>s.replace(new RegExp('(電話|TEL)\\s*'+PH+'(?=\\s*(へ|まで))','g'),'電話').replace(new RegExp('(電話|TEL|ハローダイヤル)?\\s*[:：]?\\s*[（(]?'+PH+'[）)]?','g'),'').replace(/。\s*。/g,'。').replace(/、\s*。/g,'。').replace(/^[。、\s]+|[、\s]+$/g,'');
 function cell(t,kind){
  t=dec(t||'').trim().replace(/\[([^\]]*)\]\((https?:[^)\s]+)\)/g,'$2').replace(/<(https?:[^>\s]+)>/g,'$1');
- if(!t||t==='未確認')return '<span class="un">未確認</span>';
+ if(!t)return '';
  let out='',last=0,m;RE.lastIndex=0;
  while((m=RE.exec(t))){
   out+=esc(t.slice(last,m.index));
@@ -794,7 +796,8 @@ function parse(md){
  return {rows,date:d?d[1]:''};
 }
 function table(rs,showPref){
- return `<table><thead><tr><th>劇場</th><th>送り先</th><th>Xアカウント</th><th>備考</th></tr></thead><tbody>${rs.map(r=>`<tr><th scope="row">${r.u?`<a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.n)}</a>`:esc(r.n)}${r.v===null?'<span class="yk">要確認</span>':''}<small>${esc(r.pref)}</small></th><td data-l="送り先">${cell(r.q,'c')}</td><td data-l="X">${cell(r.x,'x')}</td><td data-l="備考">${r.b?cell(r.b,'b'):''}</td></tr>`).join('')}</tbody></table>`;
+ const nb=rs.some(r=>r.b); // 備考の列は、書くことがある劇場がふくまれるときだけ出す
+ return `<table><thead><tr><th>劇場</th><th>送り先</th><th>Xアカウント</th>${nb?'<th>備考</th>':''}</tr></thead><tbody>${rs.map(r=>`<tr><th scope="row">${r.u?`<a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.n)}</a>`:esc(r.n)}${r.v===null?'<span class="yk">要確認</span>':''}<small>${esc(r.pref)}</small></th><td data-l="送り先">${cell(r.q,'c')}</td><td data-l="X">${cell(r.x,'x')}</td>${nb?`<td data-l="備考">${r.b?cell(r.b,'b'):''}</td>`:''}</tr>`).join('')}</tbody></table>`;
 }
 function md(s){const d=new Date(s+'T00:00:00');return `${d.getMonth()+1}/${d.getDate()}（${'日月火水木金土'[d.getDay()]}）`}
 // ページ上部の「今週の上映は、全国で○館」。今週のデータがないときは、館数を出さず元の文のままにする
@@ -842,9 +845,10 @@ function pickPeriod(o){const ps=(o.periods||[]).slice().sort((a,b)=>a.from<b.fro
  let per=null;try{const s=await fetch('status.json',{cache:'no-store'});if(s.ok)per=pickPeriod(await s.json())}catch(e){}
  const sc=per?per.screening:{};
  const J=a=>(a||[]).join('／');
+ // 調査メモは _note に書く（表示しない）。まちがって note に入っていても、作り手向けの言葉があれば出さない
+ const MEMO=/未確認|未特定|未収録|マスター|確認でき|のみ確認|第三者|採用しない/;
  const rows=j.theaters.map(t=>{const ch=(t.chain&&j.chains[t.chain])||{};const cx=(ch.x||[]).map(u=>u+'（チェーン共通）'),cq=t.contact.length?[]:(ch.contact||[]).map(u=>u+'（チェーン共通）');
-  if(!t.contact.length&&!cq.length&&ch.note){const n=ch.note.find(s=>s.startsWith('問い合わせ: ')&&!s.startsWith('問い合わせ: 未確認'));if(n)cq.push(n.slice(7)+'（チェーン共通）')}
-  return {reg:t.region,pref:t.prefecture,n:t.name,u:/^https?:\/\//.test(t.site||'')?t.site:'',v:t.name in sc?sc[t.name]:null,was:!!per&&per.was.has(t.name),soon:per&&per.soon[t.name]>per.today?per.soon[t.name]:'',k:t.chain||'独立系',x:J([...t.x,...cx]),q:J([...t.contact,...cq]),b:t.note||''}});
+  return {reg:t.region,pref:t.prefecture,n:t.name,u:/^https?:\/\//.test(t.site||'')?t.site:'',v:t.name in sc?sc[t.name]:null,was:!!per&&per.was.has(t.name),soon:per&&per.soon[t.name]>per.today?per.soon[t.name]:'',k:t.chain||'独立系',x:J([...t.x,...cx]),q:J([...t.contact,...cq]),b:MEMO.test(t.note||'')?'':t.note||''}});
  if(rows.length){reqTop(rows,per);render({rows,per});return}}catch(e){}
  box.innerHTML='<p class="note">劇場リストを読み込めませんでした。ページを開き直してみてください。</p>'})();
 })();
